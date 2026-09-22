@@ -1,0 +1,273 @@
+WEB FACT VERIFICATION ENGINE v2.0
+======================================================================
+
+RANK #1
+TITLE: Why Meta’s new AI agents could make sense for small businesses
+STATUS: INSUFFICIENT_EVIDENCE
+CONFIDENCE: 11.5/100
+SOURCES: 1
+INDEPENDENT DOMAINS: 1
+PRIMARY SOURCES: 0
+MAJOR NEWS SOURCES: 0
+ENTITY COVERAGE: 50.0
+
+DOMAINS:
+- bing.com
+
+TOP SOURCES:
+- Meta for Business (formerly Facebook for Business)
+  bing.com
+  Type: OTHER
+  Relevance: 16.67
+  URL: https://www.bing.com/ck/a?!&&p=85b34a5754359c3233c5a47b34d414a0c95ab1cac1c049fa86695468602ddc34JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=28433ccd-9080-6c46-2a5d-2b1891896d0b&u=a1aHR0cHM6Ly9idXNpbmVzcy5mYWNlYm9vay5jb20v&ntb=1
+
+----------------------------------------------------------------------
+
+RANK #2
+TITLE: Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia
+STATUS: INSUFFICIENT_EVIDENCE
+CONFIDENCE: 7.33/100
+SOURCES: 1
+INDEPENDENT DOMAINS: 1
+PRIMARY SOURCES: 0
+MAJOR NEWS SOURCES: 0
+ENTITY COVERAGE: 0.0
+
+DOMAINS:
+- bing.com
+
+TOP SOURCES:
+- Tracker (American TV series) - Wikipedia
+  bing.com
+  Type: OTHER
+  Relevance: 22.22
+  URL: https://www.bing.com/ck/a?!&&p=27d27c180df88c66867d22abac4bdc3cf6f66e716f06f7e685fe19696e374402JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=1ef09b2f-1272-6bee-1bc4-8cfa137b6a0b&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvVHJhY2tlcl8oQW1lcmljYW5fVFZfc2VyaWVzKQ&ntb=1
+
+----------------------------------------------------------------------
+
+RANK #3
+TITLE: The 5 Types of AI Investment–and How to Capture Their Value
+STATUS: INSUFFICIENT_EVIDENCE
+CONFIDENCE: 7.0/100
+SOURCES: 1
+INDEPENDENT DOMAINS: 1
+PRIMARY SOURCES: 0
+MAJOR NEWS SOURCES: 0
+ENTITY COVERAGE: 0
+
+DOMAINS:
+- bing.com
+
+TOP SOURCES:
+- Learn About the Number 5 | Number of the Day: 5 | Five with ... - YouTube
+  bing.com
+  Type: OTHER
+  Relevance: 20.0
+  URL: https://www.bing.com/ck/a?!&&p=11643d848933eb97e07648a491dd46cfe0562dfa36be84187a340d43cdce1e26JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=190fdaaf-30dc-619f-2c08-cd7a31d5606f&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g_dj1jY01kMnZmeTQyUQ&ntb=1
+
+----------------------------------------------------------------------
+
+RANK #4
+TITLE: When an AI Agent Acts for the Company, Who Is Liable?
+STATUS: INSUFFICIENT_EVIDENCE
+CONFIDENCE: 6.5/100
+SOURCES: 1
+INDEPENDENT DOMAINS: 1
+PRIMARY SOURCES: 0
+MAJOR NEWS SOURCES: 0
+ENTITY COVERAGE: 0
+
+DOMAINS:
+- bing.com
+
+TOP SOURCES:
+- WHEN | English meaning - Cambridge Dictionary
+  bing.com
+  Type: OTHER
+  Relevance: 16.67
+  URL: https://www.bing.com/ck/a?!&&p=ea33f05def9d4b61650323f3bebfc00b948e0f66313a25a06e97f4e7e46f9341JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=3c72517c-9b08-6f06-1189-46a99a106ec7&u=a1aHR0cHM6Ly9kaWN0aW9uYXJ5LmNhbWJyaWRnZS5vcmcvZGljdGlvbmFyeS9lbmdsaXNoL3doZW4&ntb=1
+
+----------------------------------------------------------------------
+
+RANK #5
+TITLE: 6 UK enterprise AI startups to watch, according to top VCs
+STATUS: INSUFFICIENT_EVIDENCE
+CONFIDENCE: 6.5/100
+SOURCES: 1
+INDEPENDENT DOMAINS: 1
+PRIMARY SOURCES: 0
+MAJOR NEWS SOURCES: 0
+ENTITY COVERAGE: 0.0
+
+DOMAINS:
+- bing.com
+
+TOP SOURCES:
+- Number 6 - Symbolism - Meaning - Fun Facts - Religion
+  bing.com
+  Type: OTHER
+  Relevance: 16.67
+  URL: https://www.bing.com/ck/a?!&&p=01f0c08954e46b9d80d5bfad2a2a15af8c1524e1964386927b4fcc806d7a3de5JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=0bf910c4-5ca5-6fd1-17e3-07115dac6e97&u=a1aHR0cHM6Ly9teXN0aWNhbG51bWJlcnMuY29tL251bWJlci02Lw&ntb=1
+
+----------------------------------------------------------------------
+
+RANK #6
+TITLE: European AI startups are valued at just one-eighth of their US peers
+STATUS: SEARCH_FAILED
+CONFIDENCE: 0.0/100
+SOURCES: 0
+INDEPENDENT DOMAINS: 0
+PRIMARY SOURCES: 0
+MAJOR NEWS SOURCES: 0
+ENTITY COVERAGE: 0.0
+
+DOMAINS:
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #7
+TITLE: New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend
+STATUS: SEARCH_FAILED
+CONFIDENCE: 0.0/100
+SOURCES: 0
+INDEPENDENT DOMAINS: 0
+PRIMARY SOURCES: 0
+MAJOR NEWS SOURCES: 0
+ENTITY COVERAGE: 0
+
+DOMAINS:
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #8
+TITLE: Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI
+STATUS: SEARCH_FAILED
+CONFIDENCE: 0.0/100
+SOURCES: 0
+INDEPENDENT DOMAINS: 0
+PRIMARY SOURCES: 0
+MAJOR NEWS SOURCES: 0
+ENTITY COVERAGE: 0
+
+DOMAINS:
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #9
+TITLE: EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think
+STATUS: SEARCH_FAILED
+CONFIDENCE: 0.0/100
+SOURCES: 0
+INDEPENDENT DOMAINS: 0
+PRIMARY SOURCES: 0
+MAJOR NEWS SOURCES: 0
+ENTITY COVERAGE: 0.0
+
+DOMAINS:
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #10
+TITLE: Six breakthrough business models reshaping global growth
+STATUS: SEARCH_FAILED
+CONFIDENCE: 0.0/100
+SOURCES: 0
+INDEPENDENT DOMAINS: 0
+PRIMARY SOURCES: 0
+MAJOR NEWS SOURCES: 0
+ENTITY COVERAGE: 0
+
+DOMAINS:
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #11
+TITLE: OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI
+STATUS: SEARCH_FAILED
+CONFIDENCE: 0.0/100
+SOURCES: 0
+INDEPENDENT DOMAINS: 0
+PRIMARY SOURCES: 0
+MAJOR NEWS SOURCES: 0
+ENTITY COVERAGE: 0.0
+
+DOMAINS:
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #12
+TITLE: Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop
+STATUS: SEARCH_FAILED
+CONFIDENCE: 0.0/100
+SOURCES: 0
+INDEPENDENT DOMAINS: 0
+PRIMARY SOURCES: 0
+MAJOR NEWS SOURCES: 0
+ENTITY COVERAGE: 0.0
+
+DOMAINS:
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #13
+TITLE: AI agent startup Sierra valued at $15B in new $950M funding round
+STATUS: SEARCH_FAILED
+CONFIDENCE: 0.0/100
+SOURCES: 0
+INDEPENDENT DOMAINS: 0
+PRIMARY SOURCES: 0
+MAJOR NEWS SOURCES: 0
+ENTITY COVERAGE: 0.0
+
+DOMAINS:
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #14
+TITLE: Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage
+STATUS: SEARCH_FAILED
+CONFIDENCE: 0.0/100
+SOURCES: 0
+INDEPENDENT DOMAINS: 0
+PRIMARY SOURCES: 0
+MAJOR NEWS SOURCES: 0
+ENTITY COVERAGE: 0.0
+
+DOMAINS:
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #15
+TITLE: Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa
+STATUS: SEARCH_FAILED
+CONFIDENCE: 0.0/100
+SOURCES: 0
+INDEPENDENT DOMAINS: 0
+PRIMARY SOURCES: 0
+MAJOR NEWS SOURCES: 0
+ENTITY COVERAGE: 0.0
+
+DOMAINS:
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+

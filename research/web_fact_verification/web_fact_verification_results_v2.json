@@ -1,0 +1,626 @@
+{
+    "engine": "Web Fact Verification Engine v2.0",
+    "generated_at": "2026-09-15T14:39:24.452010+00:00",
+    "search_method": "DuckDuckGo HTML + Bing fallback",
+    "paid_api": false,
+    "ollama_used": false,
+    "search_failure_policy": "Search failure is never treated as proof that a story is false.",
+    "stories_verified": 15,
+    "results": [
+        {
+            "rank": 1,
+            "news_title": "Why Meta’s new AI agents could make sense for small businesses - LinkedIn",
+            "normalized_title": "Why Meta’s new AI agents could make sense for small businesses",
+            "original_opportunity_score": 54.67,
+            "verification_priority": 62.67,
+            "entities": [
+                "Meta",
+                "AI agents"
+            ],
+            "event_types": [
+                "AI_AGENT"
+            ],
+            "money_signals_from_queue": [],
+            "verification": {
+                "status": "INSUFFICIENT_EVIDENCE",
+                "confidence": 11.5,
+                "source_count": 1,
+                "independent_domains": 1,
+                "domains": [
+                    "bing.com"
+                ],
+                "primary_sources": 0,
+                "government_sources": 0,
+                "major_news_sources": 0,
+                "other_sources": 1,
+                "story_entities": [
+                    "Meta",
+                    "AI agents"
+                ],
+                "matched_entities": [
+                    "Meta"
+                ],
+                "entity_coverage": 50.0,
+                "money_signals": [],
+                "money_evidence_sources": 0,
+                "average_relevance": 16.67,
+                "failed_queries": [],
+                "sources": [
+                    {
+                        "title": "Meta for Business (formerly Facebook for Business)",
+                        "url": "https://www.bing.com/ck/a?!&&p=85b34a5754359c3233c5a47b34d414a0c95ab1cac1c049fa86695468602ddc34JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=28433ccd-9080-6c46-2a5d-2b1891896d0b&u=a1aHR0cHM6Ly9idXNpbmVzcy5mYWNlYm9vay5jb20v&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "By logging in, you can navigate to all business tools like Meta Business Suite, Ads Manager and more to help you connect with your …",
+                        "engine": "Bing",
+                        "source_type": "OTHER",
+                        "source_weight": 60,
+                        "relevance": 16.67
+                    }
+                ]
+            }
+        },
+        {
+            "rank": 2,
+            "news_title": "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia - Gadget Review",
+            "normalized_title": "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia",
+            "original_opportunity_score": 56.06,
+            "verification_priority": 68.06,
+            "entities": [
+                "NVIDIA"
+            ],
+            "event_types": [
+                "BUSINESS_STRATEGY"
+            ],
+            "money_signals_from_queue": [],
+            "verification": {
+                "status": "INSUFFICIENT_EVIDENCE",
+                "confidence": 7.33,
+                "source_count": 1,
+                "independent_domains": 1,
+                "domains": [
+                    "bing.com"
+                ],
+                "primary_sources": 0,
+                "government_sources": 0,
+                "major_news_sources": 0,
+                "other_sources": 1,
+                "story_entities": [
+                    "NVIDIA"
+                ],
+                "matched_entities": [],
+                "entity_coverage": 0.0,
+                "money_signals": [
+                    "revenue"
+                ],
+                "money_evidence_sources": 0,
+                "average_relevance": 22.22,
+                "failed_queries": [],
+                "sources": [
+                    {
+                        "title": "Tracker (American TV series) - Wikipedia",
+                        "url": "https://www.bing.com/ck/a?!&&p=27d27c180df88c66867d22abac4bdc3cf6f66e716f06f7e685fe19696e374402JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=1ef09b2f-1272-6bee-1bc4-8cfa137b6a0b&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvVHJhY2tlcl8oQW1lcmljYW5fVFZfc2VyaWVzKQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Tracker premiered on February 11, 2024, on CBS in the United States as the lead-out show following Super Bowl LVIII (except on …",
+                        "engine": "Bing",
+                        "source_type": "OTHER",
+                        "source_weight": 60,
+                        "relevance": 22.22
+                    }
+                ]
+            }
+        },
+        {
+            "rank": 3,
+            "news_title": "The 5 Types of AI Investment–and How to Capture Their Value - Harvard Business Review",
+            "normalized_title": "The 5 Types of AI Investment–and How to Capture Their Value",
+            "original_opportunity_score": 53.5,
+            "verification_priority": 60.5,
+            "entities": [],
+            "event_types": [
+                "FUNDING"
+            ],
+            "money_signals_from_queue": [],
+            "verification": {
+                "status": "INSUFFICIENT_EVIDENCE",
+                "confidence": 7.0,
+                "source_count": 1,
+                "independent_domains": 1,
+                "domains": [
+                    "bing.com"
+                ],
+                "primary_sources": 0,
+                "government_sources": 0,
+                "major_news_sources": 0,
+                "other_sources": 1,
+                "story_entities": [],
+                "matched_entities": [],
+                "entity_coverage": 0,
+                "money_signals": [
+                    "investment"
+                ],
+                "money_evidence_sources": 0,
+                "average_relevance": 20.0,
+                "failed_queries": [],
+                "sources": [
+                    {
+                        "title": "Learn About the Number 5 | Number of the Day: 5 | Five with ... - YouTube",
+                        "url": "https://www.bing.com/ck/a?!&&p=11643d848933eb97e07648a491dd46cfe0562dfa36be84187a340d43cdce1e26JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=190fdaaf-30dc-619f-2c08-cd7a31d5606f&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g_dj1jY01kMnZmeTQyUQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Oct 5, 2021 · Learn to recognize and understand Number 5. Learn to count up to and down from five. Created by teachers, learn how …",
+                        "engine": "Bing",
+                        "source_type": "OTHER",
+                        "source_weight": 60,
+                        "relevance": 20.0
+                    }
+                ]
+            }
+        },
+        {
+            "rank": 4,
+            "news_title": "When an AI Agent Acts for the Company, Who Is Liable? - Mexico Business News",
+            "normalized_title": "When an AI Agent Acts for the Company, Who Is Liable?",
+            "original_opportunity_score": 53.48,
+            "verification_priority": 53.48,
+            "entities": [],
+            "event_types": [
+                "AI_AGENT"
+            ],
+            "money_signals_from_queue": [],
+            "verification": {
+                "status": "INSUFFICIENT_EVIDENCE",
+                "confidence": 6.5,
+                "source_count": 1,
+                "independent_domains": 1,
+                "domains": [
+                    "bing.com"
+                ],
+                "primary_sources": 0,
+                "government_sources": 0,
+                "major_news_sources": 0,
+                "other_sources": 1,
+                "story_entities": [],
+                "matched_entities": [],
+                "entity_coverage": 0,
+                "money_signals": [],
+                "money_evidence_sources": 0,
+                "average_relevance": 16.67,
+                "failed_queries": [],
+                "sources": [
+                    {
+                        "title": "WHEN | English meaning - Cambridge Dictionary",
+                        "url": "https://www.bing.com/ck/a?!&&p=ea33f05def9d4b61650323f3bebfc00b948e0f66313a25a06e97f4e7e46f9341JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=3c72517c-9b08-6f06-1189-46a99a106ec7&u=a1aHR0cHM6Ly9kaWN0aW9uYXJ5LmNhbWJyaWRnZS5vcmcvZGljdGlvbmFyeS9lbmdsaXNoL3doZW4&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "WHEN definition: 1. at what time; at the time at which: 2. what/which time: 3. considering the fact that: . Learn more.",
+                        "engine": "Bing",
+                        "source_type": "OTHER",
+                        "source_weight": 60,
+                        "relevance": 16.67
+                    }
+                ]
+            }
+        },
+        {
+            "rank": 5,
+            "news_title": "6 UK enterprise AI startups to watch, according to top VCs - Tech Funding News",
+            "normalized_title": "6 UK enterprise AI startups to watch, according to top VCs",
+            "original_opportunity_score": 50.21,
+            "verification_priority": 65.21,
+            "entities": [
+                "AI startups"
+            ],
+            "event_types": [
+                "FUNDING"
+            ],
+            "money_signals_from_queue": [],
+            "verification": {
+                "status": "INSUFFICIENT_EVIDENCE",
+                "confidence": 6.5,
+                "source_count": 1,
+                "independent_domains": 1,
+                "domains": [
+                    "bing.com"
+                ],
+                "primary_sources": 0,
+                "government_sources": 0,
+                "major_news_sources": 0,
+                "other_sources": 1,
+                "story_entities": [
+                    "AI startups"
+                ],
+                "matched_entities": [],
+                "entity_coverage": 0.0,
+                "money_signals": [],
+                "money_evidence_sources": 0,
+                "average_relevance": 16.67,
+                "failed_queries": [],
+                "sources": [
+                    {
+                        "title": "Number 6 - Symbolism - Meaning - Fun Facts - Religion",
+                        "url": "https://www.bing.com/ck/a?!&&p=01f0c08954e46b9d80d5bfad2a2a15af8c1524e1964386927b4fcc806d7a3de5JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=0bf910c4-5ca5-6fd1-17e3-07115dac6e97&u=a1aHR0cHM6Ly9teXN0aWNhbG51bWJlcnMuY29tL251bWJlci02Lw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Number 6 meaning and symbolism. Lots of fun facts. Discover why number 6 is the perfect number according to Pythagoreans .",
+                        "engine": "Bing",
+                        "source_type": "OTHER",
+                        "source_weight": 60,
+                        "relevance": 16.67
+                    }
+                ]
+            }
+        },
+        {
+            "rank": 6,
+            "news_title": "European AI startups are valued at just one-eighth of their US peers - Tech Funding News",
+            "normalized_title": "European AI startups are valued at just one-eighth of their US peers",
+            "original_opportunity_score": 56.0,
+            "verification_priority": 71.0,
+            "entities": [
+                "AI startups"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION"
+            ],
+            "money_signals_from_queue": [],
+            "verification": {
+                "status": "SEARCH_FAILED",
+                "confidence": 0.0,
+                "source_count": 0,
+                "independent_domains": 0,
+                "domains": [],
+                "primary_sources": 0,
+                "government_sources": 0,
+                "major_news_sources": 0,
+                "other_sources": 0,
+                "story_entities": [
+                    "AI startups"
+                ],
+                "matched_entities": [],
+                "entity_coverage": 0.0,
+                "money_signals": [],
+                "money_evidence_sources": 0,
+                "average_relevance": 0,
+                "failed_queries": [],
+                "sources": []
+            }
+        },
+        {
+            "rank": 7,
+            "news_title": "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend - Yahoo Finance",
+            "normalized_title": "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend",
+            "original_opportunity_score": 49.7,
+            "verification_priority": 49.7,
+            "entities": [],
+            "event_types": [
+                "PRODUCT_LAUNCH",
+                "COMPANY_LAUNCH"
+            ],
+            "money_signals_from_queue": [],
+            "verification": {
+                "status": "SEARCH_FAILED",
+                "confidence": 0.0,
+                "source_count": 0,
+                "independent_domains": 0,
+                "domains": [],
+                "primary_sources": 0,
+                "government_sources": 0,
+                "major_news_sources": 0,
+                "other_sources": 0,
+                "story_entities": [],
+                "matched_entities": [],
+                "entity_coverage": 0,
+                "money_signals": [],
+                "money_evidence_sources": 0,
+                "average_relevance": 0,
+                "failed_queries": [],
+                "sources": []
+            }
+        },
+        {
+            "rank": 8,
+            "news_title": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+            "normalized_title": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+            "original_opportunity_score": 48.5,
+            "verification_priority": 55.5,
+            "entities": [],
+            "event_types": [
+                "FUNDING",
+                "PRODUCT_LAUNCH"
+            ],
+            "money_signals_from_queue": [],
+            "verification": {
+                "status": "SEARCH_FAILED",
+                "confidence": 0.0,
+                "source_count": 0,
+                "independent_domains": 0,
+                "domains": [],
+                "primary_sources": 0,
+                "government_sources": 0,
+                "major_news_sources": 0,
+                "other_sources": 0,
+                "story_entities": [],
+                "matched_entities": [],
+                "entity_coverage": 0,
+                "money_signals": [],
+                "money_evidence_sources": 0,
+                "average_relevance": 0,
+                "failed_queries": [],
+                "sources": []
+            }
+        },
+        {
+            "rank": 9,
+            "news_title": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think - Yahoo Finance",
+            "normalized_title": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think",
+            "original_opportunity_score": 45.42,
+            "verification_priority": 64.42,
+            "entities": [
+                "Robotics"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION",
+                "BUSINESS_STRATEGY",
+                "ROBOTICS"
+            ],
+            "money_signals_from_queue": [],
+            "verification": {
+                "status": "SEARCH_FAILED",
+                "confidence": 0.0,
+                "source_count": 0,
+                "independent_domains": 0,
+                "domains": [],
+                "primary_sources": 0,
+                "government_sources": 0,
+                "major_news_sources": 0,
+                "other_sources": 0,
+                "story_entities": [
+                    "robotics"
+                ],
+                "matched_entities": [],
+                "entity_coverage": 0.0,
+                "money_signals": [
+                    "revenue"
+                ],
+                "money_evidence_sources": 0,
+                "average_relevance": 0,
+                "failed_queries": [],
+                "sources": []
+            }
+        },
+        {
+            "rank": 10,
+            "news_title": "Six breakthrough business models reshaping global growth - McKinsey & Company",
+            "normalized_title": "Six breakthrough business models reshaping global growth",
+            "original_opportunity_score": 45.16,
+            "verification_priority": 49.16,
+            "entities": [],
+            "event_types": [
+                "BUSINESS_STRATEGY"
+            ],
+            "money_signals_from_queue": [],
+            "verification": {
+                "status": "SEARCH_FAILED",
+                "confidence": 0.0,
+                "source_count": 0,
+                "independent_domains": 0,
+                "domains": [],
+                "primary_sources": 0,
+                "government_sources": 0,
+                "major_news_sources": 0,
+                "other_sources": 0,
+                "story_entities": [],
+                "matched_entities": [],
+                "entity_coverage": 0,
+                "money_signals": [],
+                "money_evidence_sources": 0,
+                "average_relevance": 0,
+                "failed_queries": [],
+                "sources": []
+            }
+        },
+        {
+            "rank": 11,
+            "news_title": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI",
+            "normalized_title": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI",
+            "original_opportunity_score": 37.35,
+            "verification_priority": 45.35,
+            "entities": [
+                "OpenAI"
+            ],
+            "event_types": [
+                "PRODUCT_LAUNCH"
+            ],
+            "money_signals_from_queue": [],
+            "verification": {
+                "status": "SEARCH_FAILED",
+                "confidence": 0.0,
+                "source_count": 0,
+                "independent_domains": 0,
+                "domains": [],
+                "primary_sources": 0,
+                "government_sources": 0,
+                "major_news_sources": 0,
+                "other_sources": 0,
+                "story_entities": [
+                    "OpenAI"
+                ],
+                "matched_entities": [],
+                "entity_coverage": 0.0,
+                "money_signals": [],
+                "money_evidence_sources": 0,
+                "average_relevance": 0,
+                "failed_queries": [],
+                "sources": []
+            }
+        },
+        {
+            "rank": 12,
+            "news_title": "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop - Tech Funding News",
+            "normalized_title": "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop",
+            "original_opportunity_score": 34.05,
+            "verification_priority": 56.05,
+            "entities": [
+                "Google",
+                "Jeff Dean"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION"
+            ],
+            "money_signals_from_queue": [
+                "$50B"
+            ],
+            "verification": {
+                "status": "SEARCH_FAILED",
+                "confidence": 0.0,
+                "source_count": 0,
+                "independent_domains": 0,
+                "domains": [],
+                "primary_sources": 0,
+                "government_sources": 0,
+                "major_news_sources": 0,
+                "other_sources": 0,
+                "story_entities": [
+                    "Google",
+                    "Discovery Loop",
+                    "Jeff Dean"
+                ],
+                "matched_entities": [],
+                "entity_coverage": 0.0,
+                "money_signals": [
+                    "$50b",
+                    "valuation"
+                ],
+                "money_evidence_sources": 0,
+                "average_relevance": 0,
+                "failed_queries": [],
+                "sources": []
+            }
+        },
+        {
+            "rank": 13,
+            "news_title": "AI agent startup Sierra valued at $15B in new $950M funding round - SiliconANGLE",
+            "normalized_title": "AI agent startup Sierra valued at $15B in new $950M funding round",
+            "original_opportunity_score": 29.93,
+            "verification_priority": 51.93,
+            "entities": [
+                "Sierra"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION",
+                "AI_AGENT"
+            ],
+            "money_signals_from_queue": [
+                "$15B",
+                "$950M"
+            ],
+            "verification": {
+                "status": "SEARCH_FAILED",
+                "confidence": 0.0,
+                "source_count": 0,
+                "independent_domains": 0,
+                "domains": [],
+                "primary_sources": 0,
+                "government_sources": 0,
+                "major_news_sources": 0,
+                "other_sources": 0,
+                "story_entities": [
+                    "Sierra"
+                ],
+                "matched_entities": [],
+                "entity_coverage": 0.0,
+                "money_signals": [
+                    "$15b",
+                    "$950m",
+                    "funding"
+                ],
+                "money_evidence_sources": 0,
+                "average_relevance": 0,
+                "failed_queries": [],
+                "sources": []
+            }
+        },
+        {
+            "rank": 14,
+            "news_title": "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage - businesswire.com",
+            "normalized_title": "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage",
+            "original_opportunity_score": 29.7,
+            "verification_priority": 37.7,
+            "entities": [
+                "Faraday Future",
+                "Robotics"
+            ],
+            "event_types": [
+                "PRODUCT_LAUNCH",
+                "REGULATION",
+                "ROBOTICS"
+            ],
+            "money_signals_from_queue": [],
+            "verification": {
+                "status": "SEARCH_FAILED",
+                "confidence": 0.0,
+                "source_count": 0,
+                "independent_domains": 0,
+                "domains": [],
+                "primary_sources": 0,
+                "government_sources": 0,
+                "major_news_sources": 0,
+                "other_sources": 0,
+                "story_entities": [
+                    "Faraday Future",
+                    "robotics"
+                ],
+                "matched_entities": [],
+                "entity_coverage": 0.0,
+                "money_signals": [],
+                "money_evidence_sources": 0,
+                "average_relevance": 0,
+                "failed_queries": [
+                    "\"Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage\"",
+                    "Faraday Future funding valuation revenue"
+                ],
+                "sources": []
+            }
+        },
+        {
+            "rank": 15,
+            "news_title": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa",
+            "normalized_title": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa",
+            "original_opportunity_score": 27.15,
+            "verification_priority": 42.15,
+            "entities": [
+                "AI startups"
+            ],
+            "event_types": [
+                "FUNDING",
+                "PRODUCT_LAUNCH"
+            ],
+            "money_signals_from_queue": [],
+            "verification": {
+                "status": "SEARCH_FAILED",
+                "confidence": 0.0,
+                "source_count": 0,
+                "independent_domains": 0,
+                "domains": [],
+                "primary_sources": 0,
+                "government_sources": 0,
+                "major_news_sources": 0,
+                "other_sources": 0,
+                "story_entities": [
+                    "AI startups"
+                ],
+                "matched_entities": [],
+                "entity_coverage": 0.0,
+                "money_signals": [
+                    "$200,000",
+                    "investment"
+                ],
+                "money_evidence_sources": 0,
+                "average_relevance": 0,
+                "failed_queries": [],
+                "sources": []
+            }
+        }
+    ]
+}

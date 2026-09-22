@@ -1,0 +1,1409 @@
+{
+    "generated_at": "2026-09-15T19:56:12.908205",
+    "engine": "Verified Story Research Engine",
+    "version": "2.0",
+    "source_file": "research/source_verification_v2/source_verification_queue.json",
+    "channel": "AI & Future Technology",
+    "target_market": "United States",
+    "verification_method": "DIRECT_WEB_VERIFICATION_REQUIRED",
+    "total_stories": 15,
+    "research_queue": [
+        {
+            "research_id": "VR-001",
+            "verification_rank": 1,
+            "created_at": "2026-09-15T19:56:12.905000",
+            "story": {
+                "news_title": "European AI startups are valued at just one-eighth of their US peers - Tech Funding News",
+                "normalized_title": "European AI startups are valued at just one-eighth of their US peers",
+                "original_opportunity_score": 56.0,
+                "verification_priority": 71.0
+            },
+            "entities": [
+                "AI startups"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION"
+            ],
+            "financial_signals": [],
+            "research_objective": "Determine whether the central story is factually supported by reliable primary and independent sources.",
+            "source_plan": {
+                "primary_source_targets": [
+                    "Official company newsroom, website or investor-relations page",
+                    "Official funding announcement or investor announcement",
+                    "Official company/investor information confirming valuation context"
+                ],
+                "independent_source_targets": [
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch"
+                ],
+                "original_preferred_source_targets": [
+                    "AI startups official newsroom",
+                    "official company website",
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch",
+                    "The Verge",
+                    "Wired",
+                    "Wall Street Journal",
+                    "Financial Times"
+                ],
+                "minimum_independent_sources": 2
+            },
+            "search_plan": {
+                "queries": [
+                    "\"European AI startups are valued at just one-eighth of their US peers\"",
+                    "European AI startups are valued at just one-eighth of their US peers",
+                    "AI startups FUNDING VALUATION",
+                    "AI startups funding valuation revenue",
+                    "AI startups official announcement",
+                    "\"European AI startups are valued at just one-eighth of their US peers\" Reuters",
+                    "\"European AI startups are valued at just one-eighth of their US peers\" Financial Times",
+                    "\"European AI startups are valued at just one-eighth of their US peers\" Bloomberg",
+                    "\"AI startups\" \"European AI startups are valued at just one-eighth of their US peers\"",
+                    "\"European AI startups are valued at just one-eighth of their US peers\" funding raised investors",
+                    "\"European AI startups are valued at just one-eighth of their US peers\" valuation"
+                ]
+            },
+            "verification_checks": [
+                "Verify that the central event actually happened.",
+                "Verify the main companies, organizations or people involved.",
+                "Verify the event date separately from the article publication date.",
+                "Verify the original claim against a primary source where possible.",
+                "Verify the central claim using at least two independent credible sources.",
+                "Check whether different sources are simply repeating the same original report.",
+                "Check whether the headline exaggerates or simplifies the underlying evidence.",
+                "Check for conflicting numbers, dates or descriptions.",
+                "Verify the exact funding amount.",
+                "Verify whether the amount is equity, debt, grant or another financing type.",
+                "Verify named investors.",
+                "Verify whether the figure is new funding or cumulative funding.",
+                "Verify the valuation figure.",
+                "Verify the date of the valuation.",
+                "Determine whether it is post-money, pre-money, estimated valuation or market capitalization."
+            ],
+            "evidence": {
+                "central_claim": "",
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "source_records": [],
+                "contradictions": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            }
+        },
+        {
+            "research_id": "VR-002",
+            "verification_rank": 2,
+            "created_at": "2026-09-15T19:56:12.905732",
+            "story": {
+                "news_title": "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia - Gadget Review",
+                "normalized_title": "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia",
+                "original_opportunity_score": 56.06,
+                "verification_priority": 68.06
+            },
+            "entities": [
+                "NVIDIA"
+            ],
+            "event_types": [
+                "BUSINESS_STRATEGY"
+            ],
+            "financial_signals": [],
+            "research_objective": "Determine whether the central story is factually supported by reliable primary and independent sources.",
+            "source_plan": {
+                "primary_source_targets": [
+                    "Official company newsroom, website or investor-relations page",
+                    "Company financial results, investor presentation or SEC filing where applicable"
+                ],
+                "independent_source_targets": [
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch"
+                ],
+                "original_preferred_source_targets": [
+                    "NVIDIA official newsroom",
+                    "official company website",
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch",
+                    "The Verge",
+                    "Wired",
+                    "Wall Street Journal",
+                    "Financial Times"
+                ],
+                "minimum_independent_sources": 2
+            },
+            "search_plan": {
+                "queries": [
+                    "\"Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia\"",
+                    "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia",
+                    "NVIDIA BUSINESS_STRATEGY",
+                    "NVIDIA funding valuation revenue",
+                    "NVIDIA official announcement",
+                    "\"Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia\" Reuters",
+                    "\"Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia\" Financial Times",
+                    "\"Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia\" Bloomberg",
+                    "\"NVIDIA\" \"Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia\"",
+                    "\"Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia\" revenue spending financial results"
+                ]
+            },
+            "verification_checks": [
+                "Verify that the central event actually happened.",
+                "Verify the main companies, organizations or people involved.",
+                "Verify the event date separately from the article publication date.",
+                "Verify the original claim against a primary source where possible.",
+                "Verify the central claim using at least two independent credible sources.",
+                "Check whether different sources are simply repeating the same original report.",
+                "Check whether the headline exaggerates or simplifies the underlying evidence.",
+                "Check for conflicting numbers, dates or descriptions.",
+                "Verify revenue, spending, profit or loss figures.",
+                "Determine whether financial figures are actual results, forecasts or estimates."
+            ],
+            "evidence": {
+                "central_claim": "",
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "source_records": [],
+                "contradictions": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            }
+        },
+        {
+            "research_id": "VR-003",
+            "verification_rank": 3,
+            "created_at": "2026-09-15T19:56:12.905951",
+            "story": {
+                "news_title": "6 UK enterprise AI startups to watch, according to top VCs - Tech Funding News",
+                "normalized_title": "6 UK enterprise AI startups to watch, according to top VCs",
+                "original_opportunity_score": 50.21,
+                "verification_priority": 65.21
+            },
+            "entities": [
+                "AI startups"
+            ],
+            "event_types": [
+                "FUNDING"
+            ],
+            "financial_signals": [],
+            "research_objective": "Determine whether the central story is factually supported by reliable primary and independent sources.",
+            "source_plan": {
+                "primary_source_targets": [
+                    "Official company newsroom, website or investor-relations page",
+                    "Official funding announcement or investor announcement"
+                ],
+                "independent_source_targets": [
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch"
+                ],
+                "original_preferred_source_targets": [
+                    "AI startups official newsroom",
+                    "official company website",
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch",
+                    "The Verge",
+                    "Wired",
+                    "Wall Street Journal",
+                    "Financial Times"
+                ],
+                "minimum_independent_sources": 2
+            },
+            "search_plan": {
+                "queries": [
+                    "\"6 UK enterprise AI startups to watch, according to top VCs\"",
+                    "6 UK enterprise AI startups to watch, according to top VCs",
+                    "AI startups FUNDING",
+                    "AI startups funding valuation revenue",
+                    "AI startups official announcement",
+                    "\"6 UK enterprise AI startups to watch, according to top VCs\" Reuters",
+                    "\"6 UK enterprise AI startups to watch, according to top VCs\" Financial Times",
+                    "\"6 UK enterprise AI startups to watch, according to top VCs\" Bloomberg",
+                    "\"AI startups\" \"6 UK enterprise AI startups to watch, according to top VCs\"",
+                    "\"6 UK enterprise AI startups to watch, according to top VCs\" funding raised investors"
+                ]
+            },
+            "verification_checks": [
+                "Verify that the central event actually happened.",
+                "Verify the main companies, organizations or people involved.",
+                "Verify the event date separately from the article publication date.",
+                "Verify the original claim against a primary source where possible.",
+                "Verify the central claim using at least two independent credible sources.",
+                "Check whether different sources are simply repeating the same original report.",
+                "Check whether the headline exaggerates or simplifies the underlying evidence.",
+                "Check for conflicting numbers, dates or descriptions.",
+                "Verify the exact funding amount.",
+                "Verify whether the amount is equity, debt, grant or another financing type.",
+                "Verify named investors.",
+                "Verify whether the figure is new funding or cumulative funding."
+            ],
+            "evidence": {
+                "central_claim": "",
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "source_records": [],
+                "contradictions": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            }
+        },
+        {
+            "research_id": "VR-004",
+            "verification_rank": 4,
+            "created_at": "2026-09-15T19:56:12.906093",
+            "story": {
+                "news_title": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think - Yahoo Finance",
+                "normalized_title": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think",
+                "original_opportunity_score": 45.42,
+                "verification_priority": 64.42
+            },
+            "entities": [
+                "Robotics"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION",
+                "BUSINESS_STRATEGY",
+                "ROBOTICS"
+            ],
+            "financial_signals": [],
+            "research_objective": "Determine whether the central story is factually supported by reliable primary and independent sources.",
+            "source_plan": {
+                "primary_source_targets": [
+                    "Official company newsroom, website or investor-relations page",
+                    "Official funding announcement or investor announcement",
+                    "Official company/investor information confirming valuation context",
+                    "Company financial results, investor presentation or SEC filing where applicable"
+                ],
+                "independent_source_targets": [
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch"
+                ],
+                "original_preferred_source_targets": [
+                    "Robotics official newsroom",
+                    "official company website",
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch",
+                    "The Verge",
+                    "Wired",
+                    "Wall Street Journal",
+                    "Financial Times"
+                ],
+                "minimum_independent_sources": 2
+            },
+            "search_plan": {
+                "queries": [
+                    "\"EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think\"",
+                    "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think",
+                    "Robotics FUNDING VALUATION",
+                    "Robotics funding valuation revenue",
+                    "Robotics official announcement",
+                    "\"EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think\" Reuters",
+                    "\"EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think\" Financial Times",
+                    "\"EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think\" Bloomberg",
+                    "\"Robotics\" \"EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think\"",
+                    "\"EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think\" funding raised investors",
+                    "\"EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think\" valuation",
+                    "\"EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think\" revenue spending financial results"
+                ]
+            },
+            "verification_checks": [
+                "Verify that the central event actually happened.",
+                "Verify the main companies, organizations or people involved.",
+                "Verify the event date separately from the article publication date.",
+                "Verify the original claim against a primary source where possible.",
+                "Verify the central claim using at least two independent credible sources.",
+                "Check whether different sources are simply repeating the same original report.",
+                "Check whether the headline exaggerates or simplifies the underlying evidence.",
+                "Check for conflicting numbers, dates or descriptions.",
+                "Verify the exact funding amount.",
+                "Verify whether the amount is equity, debt, grant or another financing type.",
+                "Verify named investors.",
+                "Verify whether the figure is new funding or cumulative funding.",
+                "Verify the valuation figure.",
+                "Verify the date of the valuation.",
+                "Determine whether it is post-money, pre-money, estimated valuation or market capitalization.",
+                "Verify revenue, spending, profit or loss figures.",
+                "Determine whether financial figures are actual results, forecasts or estimates."
+            ],
+            "evidence": {
+                "central_claim": "",
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "source_records": [],
+                "contradictions": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            }
+        },
+        {
+            "research_id": "VR-005",
+            "verification_rank": 5,
+            "created_at": "2026-09-15T19:56:12.906227",
+            "story": {
+                "news_title": "Why Meta’s new AI agents could make sense for small businesses - LinkedIn",
+                "normalized_title": "Why Meta’s new AI agents could make sense for small businesses",
+                "original_opportunity_score": 54.67,
+                "verification_priority": 62.67
+            },
+            "entities": [
+                "Meta",
+                "AI agents"
+            ],
+            "event_types": [
+                "AI_AGENT"
+            ],
+            "financial_signals": [],
+            "research_objective": "Determine whether the central story is factually supported by reliable primary and independent sources.",
+            "source_plan": {
+                "primary_source_targets": [
+                    "Official company newsroom, website or investor-relations page"
+                ],
+                "independent_source_targets": [
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch"
+                ],
+                "original_preferred_source_targets": [
+                    "Meta official newsroom",
+                    "official company website",
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch",
+                    "The Verge",
+                    "Wired",
+                    "Wall Street Journal",
+                    "Financial Times"
+                ],
+                "minimum_independent_sources": 2
+            },
+            "search_plan": {
+                "queries": [
+                    "\"Why Meta’s new AI agents could make sense for small businesses\"",
+                    "Why Meta’s new AI agents could make sense for small businesses",
+                    "Meta AI_AGENT",
+                    "Meta funding valuation revenue",
+                    "Meta official announcement",
+                    "\"Why Meta’s new AI agents could make sense for small businesses\" Reuters",
+                    "\"Why Meta’s new AI agents could make sense for small businesses\" Financial Times",
+                    "\"Why Meta’s new AI agents could make sense for small businesses\" Bloomberg",
+                    "\"Meta\" \"Why Meta’s new AI agents could make sense for small businesses\"",
+                    "\"AI agents\" \"Why Meta’s new AI agents could make sense for small businesses\""
+                ]
+            },
+            "verification_checks": [
+                "Verify that the central event actually happened.",
+                "Verify the main companies, organizations or people involved.",
+                "Verify the event date separately from the article publication date.",
+                "Verify the original claim against a primary source where possible.",
+                "Verify the central claim using at least two independent credible sources.",
+                "Check whether different sources are simply repeating the same original report.",
+                "Check whether the headline exaggerates or simplifies the underlying evidence.",
+                "Check for conflicting numbers, dates or descriptions."
+            ],
+            "evidence": {
+                "central_claim": "",
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "source_records": [],
+                "contradictions": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            }
+        },
+        {
+            "research_id": "VR-006",
+            "verification_rank": 6,
+            "created_at": "2026-09-15T19:56:12.906309",
+            "story": {
+                "news_title": "The 5 Types of AI Investment–and How to Capture Their Value - Harvard Business Review",
+                "normalized_title": "The 5 Types of AI Investment–and How to Capture Their Value",
+                "original_opportunity_score": 53.5,
+                "verification_priority": 60.5
+            },
+            "entities": [],
+            "event_types": [
+                "FUNDING"
+            ],
+            "financial_signals": [],
+            "research_objective": "Determine whether the central story is factually supported by reliable primary and independent sources.",
+            "source_plan": {
+                "primary_source_targets": [
+                    "Official company newsroom, website or investor-relations page",
+                    "Official funding announcement or investor announcement"
+                ],
+                "independent_source_targets": [
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch"
+                ],
+                "original_preferred_source_targets": [
+                    "official company website",
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch",
+                    "The Verge",
+                    "Wired",
+                    "Wall Street Journal",
+                    "Financial Times"
+                ],
+                "minimum_independent_sources": 2
+            },
+            "search_plan": {
+                "queries": [
+                    "\"The 5 Types of AI Investment–and How to Capture Their Value\"",
+                    "The 5 Types of AI Investment–and How to Capture Their Value",
+                    "\"The 5 Types of AI Investment–and How to Capture Their Value\" Reuters",
+                    "\"The 5 Types of AI Investment–and How to Capture Their Value\" Financial Times",
+                    "\"The 5 Types of AI Investment–and How to Capture Their Value\" Bloomberg",
+                    "\"The 5 Types of AI Investment–and How to Capture Their Value\" funding raised investors"
+                ]
+            },
+            "verification_checks": [
+                "Verify that the central event actually happened.",
+                "Verify the main companies, organizations or people involved.",
+                "Verify the event date separately from the article publication date.",
+                "Verify the original claim against a primary source where possible.",
+                "Verify the central claim using at least two independent credible sources.",
+                "Check whether different sources are simply repeating the same original report.",
+                "Check whether the headline exaggerates or simplifies the underlying evidence.",
+                "Check for conflicting numbers, dates or descriptions.",
+                "Verify the exact funding amount.",
+                "Verify whether the amount is equity, debt, grant or another financing type.",
+                "Verify named investors.",
+                "Verify whether the figure is new funding or cumulative funding."
+            ],
+            "evidence": {
+                "central_claim": "",
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "source_records": [],
+                "contradictions": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            }
+        },
+        {
+            "research_id": "VR-007",
+            "verification_rank": 7,
+            "created_at": "2026-09-15T19:56:12.906407",
+            "story": {
+                "news_title": "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop - Tech Funding News",
+                "normalized_title": "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop",
+                "original_opportunity_score": 34.05,
+                "verification_priority": 56.05
+            },
+            "entities": [
+                "Google",
+                "Jeff Dean"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION"
+            ],
+            "financial_signals": [
+                "$50B"
+            ],
+            "research_objective": "Determine whether the central story is factually supported by reliable primary and independent sources.",
+            "source_plan": {
+                "primary_source_targets": [
+                    "Official company newsroom, website or investor-relations page",
+                    "Official funding announcement or investor announcement",
+                    "Official company/investor information confirming valuation context"
+                ],
+                "independent_source_targets": [
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch"
+                ],
+                "original_preferred_source_targets": [
+                    "Google official newsroom",
+                    "official company website",
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch",
+                    "The Verge",
+                    "Wired",
+                    "Wall Street Journal",
+                    "Financial Times"
+                ],
+                "minimum_independent_sources": 2
+            },
+            "search_plan": {
+                "queries": [
+                    "\"Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop\"",
+                    "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop",
+                    "Google FUNDING VALUATION",
+                    "Google funding valuation revenue",
+                    "Google official announcement",
+                    "\"Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop\" Reuters",
+                    "\"Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop\" Financial Times",
+                    "\"Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop\" Bloomberg",
+                    "\"Google\" \"Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop\"",
+                    "\"Jeff Dean\" \"Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop\"",
+                    "\"Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop\" funding raised investors",
+                    "\"Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop\" valuation"
+                ]
+            },
+            "verification_checks": [
+                "Verify that the central event actually happened.",
+                "Verify the main companies, organizations or people involved.",
+                "Verify the event date separately from the article publication date.",
+                "Verify the original claim against a primary source where possible.",
+                "Verify the central claim using at least two independent credible sources.",
+                "Check whether different sources are simply repeating the same original report.",
+                "Check whether the headline exaggerates or simplifies the underlying evidence.",
+                "Check for conflicting numbers, dates or descriptions.",
+                "Verify the exact funding amount.",
+                "Verify whether the amount is equity, debt, grant or another financing type.",
+                "Verify named investors.",
+                "Verify whether the figure is new funding or cumulative funding.",
+                "Verify the valuation figure.",
+                "Verify the date of the valuation.",
+                "Determine whether it is post-money, pre-money, estimated valuation or market capitalization."
+            ],
+            "evidence": {
+                "central_claim": "",
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "source_records": [],
+                "contradictions": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            }
+        },
+        {
+            "research_id": "VR-008",
+            "verification_rank": 8,
+            "created_at": "2026-09-15T19:56:12.906514",
+            "story": {
+                "news_title": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+                "normalized_title": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+                "original_opportunity_score": 48.5,
+                "verification_priority": 55.5
+            },
+            "entities": [],
+            "event_types": [
+                "FUNDING",
+                "PRODUCT_LAUNCH"
+            ],
+            "financial_signals": [],
+            "research_objective": "Determine whether the central story is factually supported by reliable primary and independent sources.",
+            "source_plan": {
+                "primary_source_targets": [
+                    "Official company newsroom, website or investor-relations page",
+                    "Official funding announcement or investor announcement",
+                    "Official product announcement or documentation"
+                ],
+                "independent_source_targets": [
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch"
+                ],
+                "original_preferred_source_targets": [
+                    "official company website",
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch",
+                    "The Verge",
+                    "Wired",
+                    "Wall Street Journal",
+                    "Financial Times"
+                ],
+                "minimum_independent_sources": 2
+            },
+            "search_plan": {
+                "queries": [
+                    "\"Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI\"",
+                    "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+                    "\"Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI\" Reuters",
+                    "\"Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI\" Financial Times",
+                    "\"Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI\" Bloomberg",
+                    "\"Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI\" funding raised investors",
+                    "\"Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI\" official launch announcement"
+                ]
+            },
+            "verification_checks": [
+                "Verify that the central event actually happened.",
+                "Verify the main companies, organizations or people involved.",
+                "Verify the event date separately from the article publication date.",
+                "Verify the original claim against a primary source where possible.",
+                "Verify the central claim using at least two independent credible sources.",
+                "Check whether different sources are simply repeating the same original report.",
+                "Check whether the headline exaggerates or simplifies the underlying evidence.",
+                "Check for conflicting numbers, dates or descriptions.",
+                "Verify the exact funding amount.",
+                "Verify whether the amount is equity, debt, grant or another financing type.",
+                "Verify named investors.",
+                "Verify whether the figure is new funding or cumulative funding.",
+                "Verify official launch date.",
+                "Verify whether the product is publicly available or only announced."
+            ],
+            "evidence": {
+                "central_claim": "",
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "source_records": [],
+                "contradictions": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            }
+        },
+        {
+            "research_id": "VR-009",
+            "verification_rank": 9,
+            "created_at": "2026-09-15T19:56:12.906594",
+            "story": {
+                "news_title": "When an AI Agent Acts for the Company, Who Is Liable? - Mexico Business News",
+                "normalized_title": "When an AI Agent Acts for the Company, Who Is Liable?",
+                "original_opportunity_score": 53.48,
+                "verification_priority": 53.48
+            },
+            "entities": [],
+            "event_types": [
+                "AI_AGENT"
+            ],
+            "financial_signals": [],
+            "research_objective": "Determine whether the central story is factually supported by reliable primary and independent sources.",
+            "source_plan": {
+                "primary_source_targets": [
+                    "Official company newsroom, website or investor-relations page"
+                ],
+                "independent_source_targets": [
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch"
+                ],
+                "original_preferred_source_targets": [
+                    "official company website",
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch",
+                    "The Verge",
+                    "Wired",
+                    "Wall Street Journal",
+                    "Financial Times"
+                ],
+                "minimum_independent_sources": 2
+            },
+            "search_plan": {
+                "queries": [
+                    "\"When an AI Agent Acts for the Company, Who Is Liable?\"",
+                    "When an AI Agent Acts for the Company, Who Is Liable?",
+                    "\"When an AI Agent Acts for the Company, Who Is Liable?\" Reuters",
+                    "\"When an AI Agent Acts for the Company, Who Is Liable?\" Financial Times",
+                    "\"When an AI Agent Acts for the Company, Who Is Liable?\" Bloomberg"
+                ]
+            },
+            "verification_checks": [
+                "Verify that the central event actually happened.",
+                "Verify the main companies, organizations or people involved.",
+                "Verify the event date separately from the article publication date.",
+                "Verify the original claim against a primary source where possible.",
+                "Verify the central claim using at least two independent credible sources.",
+                "Check whether different sources are simply repeating the same original report.",
+                "Check whether the headline exaggerates or simplifies the underlying evidence.",
+                "Check for conflicting numbers, dates or descriptions."
+            ],
+            "evidence": {
+                "central_claim": "",
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "source_records": [],
+                "contradictions": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            }
+        },
+        {
+            "research_id": "VR-010",
+            "verification_rank": 10,
+            "created_at": "2026-09-15T19:56:12.906665",
+            "story": {
+                "news_title": "AI agent startup Sierra valued at $15B in new $950M funding round - SiliconANGLE",
+                "normalized_title": "AI agent startup Sierra valued at $15B in new $950M funding round",
+                "original_opportunity_score": 29.93,
+                "verification_priority": 51.93
+            },
+            "entities": [
+                "Sierra"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION",
+                "AI_AGENT"
+            ],
+            "financial_signals": [
+                "$15B",
+                "$950M"
+            ],
+            "research_objective": "Determine whether the central story is factually supported by reliable primary and independent sources.",
+            "source_plan": {
+                "primary_source_targets": [
+                    "Official company newsroom, website or investor-relations page",
+                    "Official funding announcement or investor announcement",
+                    "Official company/investor information confirming valuation context"
+                ],
+                "independent_source_targets": [
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch"
+                ],
+                "original_preferred_source_targets": [
+                    "Sierra official newsroom",
+                    "official company website",
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch",
+                    "The Verge",
+                    "Wired",
+                    "Wall Street Journal",
+                    "Financial Times"
+                ],
+                "minimum_independent_sources": 2
+            },
+            "search_plan": {
+                "queries": [
+                    "\"AI agent startup Sierra valued at $15B in new $950M funding round\"",
+                    "AI agent startup Sierra valued at $15B in new $950M funding round",
+                    "Sierra FUNDING VALUATION",
+                    "Sierra funding valuation revenue",
+                    "Sierra official announcement",
+                    "\"AI agent startup Sierra valued at $15B in new $950M funding round\" Reuters",
+                    "\"AI agent startup Sierra valued at $15B in new $950M funding round\" Financial Times",
+                    "\"AI agent startup Sierra valued at $15B in new $950M funding round\" Bloomberg",
+                    "\"Sierra\" \"AI agent startup Sierra valued at $15B in new $950M funding round\"",
+                    "\"AI agent startup Sierra valued at $15B in new $950M funding round\" funding raised investors",
+                    "\"AI agent startup Sierra valued at $15B in new $950M funding round\" valuation"
+                ]
+            },
+            "verification_checks": [
+                "Verify that the central event actually happened.",
+                "Verify the main companies, organizations or people involved.",
+                "Verify the event date separately from the article publication date.",
+                "Verify the original claim against a primary source where possible.",
+                "Verify the central claim using at least two independent credible sources.",
+                "Check whether different sources are simply repeating the same original report.",
+                "Check whether the headline exaggerates or simplifies the underlying evidence.",
+                "Check for conflicting numbers, dates or descriptions.",
+                "Verify the exact funding amount.",
+                "Verify whether the amount is equity, debt, grant or another financing type.",
+                "Verify named investors.",
+                "Verify whether the figure is new funding or cumulative funding.",
+                "Verify the valuation figure.",
+                "Verify the date of the valuation.",
+                "Determine whether it is post-money, pre-money, estimated valuation or market capitalization."
+            ],
+            "evidence": {
+                "central_claim": "",
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "source_records": [],
+                "contradictions": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            }
+        },
+        {
+            "research_id": "VR-011",
+            "verification_rank": 11,
+            "created_at": "2026-09-15T19:56:12.906769",
+            "story": {
+                "news_title": "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend - Yahoo Finance",
+                "normalized_title": "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend",
+                "original_opportunity_score": 49.7,
+                "verification_priority": 49.7
+            },
+            "entities": [],
+            "event_types": [
+                "PRODUCT_LAUNCH",
+                "COMPANY_LAUNCH"
+            ],
+            "financial_signals": [],
+            "research_objective": "Determine whether the central story is factually supported by reliable primary and independent sources.",
+            "source_plan": {
+                "primary_source_targets": [
+                    "Official company newsroom, website or investor-relations page",
+                    "Official product announcement or documentation"
+                ],
+                "independent_source_targets": [
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch"
+                ],
+                "original_preferred_source_targets": [
+                    "official company website",
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch",
+                    "The Verge",
+                    "Wired",
+                    "Wall Street Journal",
+                    "Financial Times"
+                ],
+                "minimum_independent_sources": 2
+            },
+            "search_plan": {
+                "queries": [
+                    "\"New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend\"",
+                    "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend",
+                    "\"New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend\" Reuters",
+                    "\"New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend\" Financial Times",
+                    "\"New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend\" Bloomberg",
+                    "\"New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend\" official launch announcement"
+                ]
+            },
+            "verification_checks": [
+                "Verify that the central event actually happened.",
+                "Verify the main companies, organizations or people involved.",
+                "Verify the event date separately from the article publication date.",
+                "Verify the original claim against a primary source where possible.",
+                "Verify the central claim using at least two independent credible sources.",
+                "Check whether different sources are simply repeating the same original report.",
+                "Check whether the headline exaggerates or simplifies the underlying evidence.",
+                "Check for conflicting numbers, dates or descriptions.",
+                "Verify official launch date.",
+                "Verify whether the product is publicly available or only announced."
+            ],
+            "evidence": {
+                "central_claim": "",
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "source_records": [],
+                "contradictions": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            }
+        },
+        {
+            "research_id": "VR-012",
+            "verification_rank": 12,
+            "created_at": "2026-09-15T19:56:12.906944",
+            "story": {
+                "news_title": "Six breakthrough business models reshaping global growth - McKinsey & Company",
+                "normalized_title": "Six breakthrough business models reshaping global growth",
+                "original_opportunity_score": 45.16,
+                "verification_priority": 49.16
+            },
+            "entities": [],
+            "event_types": [
+                "BUSINESS_STRATEGY"
+            ],
+            "financial_signals": [],
+            "research_objective": "Determine whether the central story is factually supported by reliable primary and independent sources.",
+            "source_plan": {
+                "primary_source_targets": [
+                    "Official company newsroom, website or investor-relations page",
+                    "Company financial results, investor presentation or SEC filing where applicable"
+                ],
+                "independent_source_targets": [
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch"
+                ],
+                "original_preferred_source_targets": [
+                    "official company website",
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch",
+                    "The Verge",
+                    "Wired",
+                    "Wall Street Journal",
+                    "Financial Times"
+                ],
+                "minimum_independent_sources": 2
+            },
+            "search_plan": {
+                "queries": [
+                    "\"Six breakthrough business models reshaping global growth\"",
+                    "Six breakthrough business models reshaping global growth",
+                    "\"Six breakthrough business models reshaping global growth\" Reuters",
+                    "\"Six breakthrough business models reshaping global growth\" Financial Times",
+                    "\"Six breakthrough business models reshaping global growth\" Bloomberg",
+                    "\"Six breakthrough business models reshaping global growth\" revenue spending financial results"
+                ]
+            },
+            "verification_checks": [
+                "Verify that the central event actually happened.",
+                "Verify the main companies, organizations or people involved.",
+                "Verify the event date separately from the article publication date.",
+                "Verify the original claim against a primary source where possible.",
+                "Verify the central claim using at least two independent credible sources.",
+                "Check whether different sources are simply repeating the same original report.",
+                "Check whether the headline exaggerates or simplifies the underlying evidence.",
+                "Check for conflicting numbers, dates or descriptions.",
+                "Verify revenue, spending, profit or loss figures.",
+                "Determine whether financial figures are actual results, forecasts or estimates."
+            ],
+            "evidence": {
+                "central_claim": "",
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "source_records": [],
+                "contradictions": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            }
+        },
+        {
+            "research_id": "VR-013",
+            "verification_rank": 13,
+            "created_at": "2026-09-15T19:56:12.907229",
+            "story": {
+                "news_title": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI",
+                "normalized_title": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI",
+                "original_opportunity_score": 37.35,
+                "verification_priority": 45.35
+            },
+            "entities": [
+                "OpenAI"
+            ],
+            "event_types": [
+                "PRODUCT_LAUNCH"
+            ],
+            "financial_signals": [],
+            "research_objective": "Determine whether the central story is factually supported by reliable primary and independent sources.",
+            "source_plan": {
+                "primary_source_targets": [
+                    "Official company newsroom, website or investor-relations page",
+                    "Official product announcement or documentation"
+                ],
+                "independent_source_targets": [
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch"
+                ],
+                "original_preferred_source_targets": [
+                    "OpenAI official newsroom",
+                    "official company website",
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch",
+                    "The Verge",
+                    "Wired",
+                    "Wall Street Journal",
+                    "Financial Times"
+                ],
+                "minimum_independent_sources": 2
+            },
+            "search_plan": {
+                "queries": [
+                    "\"OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI\"",
+                    "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI",
+                    "OpenAI PRODUCT_LAUNCH",
+                    "OpenAI funding valuation revenue",
+                    "OpenAI official announcement",
+                    "\"OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI\" Reuters",
+                    "\"OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI\" Financial Times",
+                    "\"OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI\" Bloomberg",
+                    "\"OpenAI\" \"OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI\"",
+                    "\"OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI\" official launch announcement"
+                ]
+            },
+            "verification_checks": [
+                "Verify that the central event actually happened.",
+                "Verify the main companies, organizations or people involved.",
+                "Verify the event date separately from the article publication date.",
+                "Verify the original claim against a primary source where possible.",
+                "Verify the central claim using at least two independent credible sources.",
+                "Check whether different sources are simply repeating the same original report.",
+                "Check whether the headline exaggerates or simplifies the underlying evidence.",
+                "Check for conflicting numbers, dates or descriptions.",
+                "Verify official launch date.",
+                "Verify whether the product is publicly available or only announced."
+            ],
+            "evidence": {
+                "central_claim": "",
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "source_records": [],
+                "contradictions": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            }
+        },
+        {
+            "research_id": "VR-014",
+            "verification_rank": 14,
+            "created_at": "2026-09-15T19:56:12.907471",
+            "story": {
+                "news_title": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa",
+                "normalized_title": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa",
+                "original_opportunity_score": 27.15,
+                "verification_priority": 42.15
+            },
+            "entities": [
+                "AI startups"
+            ],
+            "event_types": [
+                "FUNDING",
+                "PRODUCT_LAUNCH"
+            ],
+            "financial_signals": [],
+            "research_objective": "Determine whether the central story is factually supported by reliable primary and independent sources.",
+            "source_plan": {
+                "primary_source_targets": [
+                    "Official company newsroom, website or investor-relations page",
+                    "Official funding announcement or investor announcement",
+                    "Official product announcement or documentation"
+                ],
+                "independent_source_targets": [
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch"
+                ],
+                "original_preferred_source_targets": [
+                    "AI startups official newsroom",
+                    "official company website",
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch",
+                    "The Verge",
+                    "Wired",
+                    "Wall Street Journal",
+                    "Financial Times"
+                ],
+                "minimum_independent_sources": 2
+            },
+            "search_plan": {
+                "queries": [
+                    "\"Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa\"",
+                    "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa",
+                    "AI startups FUNDING PRODUCT_LAUNCH",
+                    "AI startups funding valuation revenue",
+                    "AI startups official announcement",
+                    "\"Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa\" Reuters",
+                    "\"Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa\" Financial Times",
+                    "\"Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa\" Bloomberg",
+                    "\"AI startups\" \"Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa\"",
+                    "\"Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa\" funding raised investors",
+                    "\"Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa\" official launch announcement"
+                ]
+            },
+            "verification_checks": [
+                "Verify that the central event actually happened.",
+                "Verify the main companies, organizations or people involved.",
+                "Verify the event date separately from the article publication date.",
+                "Verify the original claim against a primary source where possible.",
+                "Verify the central claim using at least two independent credible sources.",
+                "Check whether different sources are simply repeating the same original report.",
+                "Check whether the headline exaggerates or simplifies the underlying evidence.",
+                "Check for conflicting numbers, dates or descriptions.",
+                "Verify the exact funding amount.",
+                "Verify whether the amount is equity, debt, grant or another financing type.",
+                "Verify named investors.",
+                "Verify whether the figure is new funding or cumulative funding.",
+                "Verify official launch date.",
+                "Verify whether the product is publicly available or only announced."
+            ],
+            "evidence": {
+                "central_claim": "",
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "source_records": [],
+                "contradictions": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            }
+        },
+        {
+            "research_id": "VR-015",
+            "verification_rank": 15,
+            "created_at": "2026-09-15T19:56:12.907755",
+            "story": {
+                "news_title": "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage - businesswire.com",
+                "normalized_title": "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage",
+                "original_opportunity_score": 29.7,
+                "verification_priority": 37.7
+            },
+            "entities": [
+                "Faraday Future",
+                "Robotics"
+            ],
+            "event_types": [
+                "PRODUCT_LAUNCH",
+                "REGULATION",
+                "ROBOTICS"
+            ],
+            "financial_signals": [],
+            "research_objective": "Determine whether the central story is factually supported by reliable primary and independent sources.",
+            "source_plan": {
+                "primary_source_targets": [
+                    "Official company newsroom, website or investor-relations page",
+                    "Official product announcement or documentation",
+                    "Relevant government, regulator or court record"
+                ],
+                "independent_source_targets": [
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch"
+                ],
+                "original_preferred_source_targets": [
+                    "Faraday Future official newsroom",
+                    "official company website",
+                    "Reuters",
+                    "Associated Press",
+                    "Bloomberg",
+                    "CNBC",
+                    "TechCrunch",
+                    "The Verge",
+                    "Wired",
+                    "Wall Street Journal",
+                    "Financial Times"
+                ],
+                "minimum_independent_sources": 2
+            },
+            "search_plan": {
+                "queries": [
+                    "\"Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage\"",
+                    "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage",
+                    "Faraday Future PRODUCT_LAUNCH REGULATION",
+                    "Faraday Future funding valuation revenue",
+                    "Faraday Future official announcement",
+                    "\"Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage\" Reuters",
+                    "\"Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage\" Financial Times",
+                    "\"Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage\" Bloomberg",
+                    "\"Faraday Future\" \"Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage\"",
+                    "\"Robotics\" \"Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage\"",
+                    "\"Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage\" official launch announcement",
+                    "\"Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage\" regulation legal official"
+                ]
+            },
+            "verification_checks": [
+                "Verify that the central event actually happened.",
+                "Verify the main companies, organizations or people involved.",
+                "Verify the event date separately from the article publication date.",
+                "Verify the original claim against a primary source where possible.",
+                "Verify the central claim using at least two independent credible sources.",
+                "Check whether different sources are simply repeating the same original report.",
+                "Check whether the headline exaggerates or simplifies the underlying evidence.",
+                "Check for conflicting numbers, dates or descriptions.",
+                "Verify official launch date.",
+                "Verify whether the product is publicly available or only announced.",
+                "Determine whether the legal matter is an allegation, investigation, lawsuit, ruling or final decision.",
+                "Verify legal claims against an official record where possible."
+            ],
+            "evidence": {
+                "central_claim": "",
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "source_records": [],
+                "contradictions": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            }
+        }
+    ]
+}

@@ -1,0 +1,257 @@
+WEB FACT VERIFICATION REPORT
+======================================================================
+
+Generated: 2026-09-17T16:38:41.908013
+Stories: 15
+
+VERIFICATION POLICY
+----------------------------------------------------------------------
+Minimum primary sources: 1
+Minimum independent sources: 2
+Unverified claims allowed: NO
+Contradictions must be checked: YES
+Headline accuracy must be checked: YES
+Production requires verified status: YES
+
+STORIES
+----------------------------------------------------------------------
+
+VR-001
+Title: European AI startups are valued at just one-eighth of their US peers
+Status: PENDING_WEB_VERIFICATION
+
+Search Queries:
+  - "European AI startups are valued at just one-eighth of their US peers"
+  - European AI startups are valued at just one-eighth of their US peers Reuters
+  - European AI startups are valued at just one-eighth of their US peers Bloomberg
+  - European AI startups are valued at just one-eighth of their US peers TechCrunch
+
+Claim Checks:
+  - CENTRAL_CLAIM: Is the main claim supported by reliable evidence?
+  - DATE: What is the actual event date, separate from publication date?
+  - ENTITY: Are all major companies, people and organizations correctly identified?
+  - SOURCE_INDEPENDENCE: Are multiple sources genuinely independent?
+
+VR-002
+Title: Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia
+Status: PENDING_WEB_VERIFICATION
+
+Search Queries:
+  - "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia"
+  - Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia Reuters
+  - Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia Bloomberg
+  - Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia TechCrunch
+
+Claim Checks:
+  - CENTRAL_CLAIM: Is the main claim supported by reliable evidence?
+  - DATE: What is the actual event date, separate from publication date?
+  - ENTITY: Are all major companies, people and organizations correctly identified?
+  - SOURCE_INDEPENDENCE: Are multiple sources genuinely independent?
+
+VR-003
+Title: 6 UK enterprise AI startups to watch, according to top VCs
+Status: PENDING_WEB_VERIFICATION
+
+Search Queries:
+  - "6 UK enterprise AI startups to watch, according to top VCs"
+  - 6 UK enterprise AI startups to watch, according to top VCs Reuters
+  - 6 UK enterprise AI startups to watch, according to top VCs Bloomberg
+  - 6 UK enterprise AI startups to watch, according to top VCs TechCrunch
+
+Claim Checks:
+  - CENTRAL_CLAIM: Is the main claim supported by reliable evidence?
+  - DATE: What is the actual event date, separate from publication date?
+  - ENTITY: Are all major companies, people and organizations correctly identified?
+  - SOURCE_INDEPENDENCE: Are multiple sources genuinely independent?
+
+VR-004
+Title: EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think
+Status: PENDING_WEB_VERIFICATION
+
+Search Queries:
+  - "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think"
+  - EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think Reuters
+  - EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think Bloomberg
+  - EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think TechCrunch
+
+Claim Checks:
+  - CENTRAL_CLAIM: Is the main claim supported by reliable evidence?
+  - DATE: What is the actual event date, separate from publication date?
+  - ENTITY: Are all major companies, people and organizations correctly identified?
+  - SOURCE_INDEPENDENCE: Are multiple sources genuinely independent?
+
+VR-005
+Title: Why Meta’s new AI agents could make sense for small businesses
+Status: PENDING_WEB_VERIFICATION
+
+Search Queries:
+  - "Why Meta’s new AI agents could make sense for small businesses"
+  - Why Meta’s new AI agents could make sense for small businesses Reuters
+  - Why Meta’s new AI agents could make sense for small businesses Bloomberg
+  - Why Meta’s new AI agents could make sense for small businesses TechCrunch
+
+Claim Checks:
+  - CENTRAL_CLAIM: Is the main claim supported by reliable evidence?
+  - DATE: What is the actual event date, separate from publication date?
+  - ENTITY: Are all major companies, people and organizations correctly identified?
+  - SOURCE_INDEPENDENCE: Are multiple sources genuinely independent?
+
+VR-006
+Title: The 5 Types of AI Investment–and How to Capture Their Value
+Status: PENDING_WEB_VERIFICATION
+
+Search Queries:
+  - "The 5 Types of AI Investment–and How to Capture Their Value"
+  - The 5 Types of AI Investment–and How to Capture Their Value Reuters
+  - The 5 Types of AI Investment–and How to Capture Their Value Bloomberg
+  - The 5 Types of AI Investment–and How to Capture Their Value TechCrunch
+
+Claim Checks:
+  - CENTRAL_CLAIM: Is the main claim supported by reliable evidence?
+  - DATE: What is the actual event date, separate from publication date?
+  - ENTITY: Are all major companies, people and organizations correctly identified?
+  - SOURCE_INDEPENDENCE: Are multiple sources genuinely independent?
+
+VR-007
+Title: Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop
+Status: PENDING_WEB_VERIFICATION
+
+Search Queries:
+  - "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop"
+  - Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop Reuters
+  - Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop Bloomberg
+  - Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop TechCrunch
+
+Claim Checks:
+  - CENTRAL_CLAIM: Is the main claim supported by reliable evidence?
+  - DATE: What is the actual event date, separate from publication date?
+  - ENTITY: Are all major companies, people and organizations correctly identified?
+  - SOURCE_INDEPENDENCE: Are multiple sources genuinely independent?
+
+VR-008
+Title: Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI
+Status: PENDING_WEB_VERIFICATION
+
+Search Queries:
+  - "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI"
+  - Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI Reuters
+  - Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI Bloomberg
+  - Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI TechCrunch
+
+Claim Checks:
+  - CENTRAL_CLAIM: Is the main claim supported by reliable evidence?
+  - DATE: What is the actual event date, separate from publication date?
+  - ENTITY: Are all major companies, people and organizations correctly identified?
+  - SOURCE_INDEPENDENCE: Are multiple sources genuinely independent?
+
+VR-009
+Title: When an AI Agent Acts for the Company, Who Is Liable?
+Status: PENDING_WEB_VERIFICATION
+
+Search Queries:
+  - "When an AI Agent Acts for the Company, Who Is Liable?"
+  - When an AI Agent Acts for the Company, Who Is Liable? Reuters
+  - When an AI Agent Acts for the Company, Who Is Liable? Bloomberg
+  - When an AI Agent Acts for the Company, Who Is Liable? TechCrunch
+
+Claim Checks:
+  - CENTRAL_CLAIM: Is the main claim supported by reliable evidence?
+  - DATE: What is the actual event date, separate from publication date?
+  - ENTITY: Are all major companies, people and organizations correctly identified?
+  - SOURCE_INDEPENDENCE: Are multiple sources genuinely independent?
+
+VR-010
+Title: AI agent startup Sierra valued at $15B in new $950M funding round
+Status: PENDING_WEB_VERIFICATION
+
+Search Queries:
+  - "AI agent startup Sierra valued at $15B in new $950M funding round"
+  - AI agent startup Sierra valued at $15B in new $950M funding round Reuters
+  - AI agent startup Sierra valued at $15B in new $950M funding round Bloomberg
+  - AI agent startup Sierra valued at $15B in new $950M funding round TechCrunch
+
+Claim Checks:
+  - CENTRAL_CLAIM: Is the main claim supported by reliable evidence?
+  - DATE: What is the actual event date, separate from publication date?
+  - ENTITY: Are all major companies, people and organizations correctly identified?
+  - SOURCE_INDEPENDENCE: Are multiple sources genuinely independent?
+
+VR-011
+Title: New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend
+Status: PENDING_WEB_VERIFICATION
+
+Search Queries:
+  - "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend"
+  - New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend Reuters
+  - New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend Bloomberg
+  - New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend TechCrunch
+
+Claim Checks:
+  - CENTRAL_CLAIM: Is the main claim supported by reliable evidence?
+  - DATE: What is the actual event date, separate from publication date?
+  - ENTITY: Are all major companies, people and organizations correctly identified?
+  - SOURCE_INDEPENDENCE: Are multiple sources genuinely independent?
+
+VR-012
+Title: Six breakthrough business models reshaping global growth
+Status: PENDING_WEB_VERIFICATION
+
+Search Queries:
+  - "Six breakthrough business models reshaping global growth"
+  - Six breakthrough business models reshaping global growth Reuters
+  - Six breakthrough business models reshaping global growth Bloomberg
+  - Six breakthrough business models reshaping global growth TechCrunch
+
+Claim Checks:
+  - CENTRAL_CLAIM: Is the main claim supported by reliable evidence?
+  - DATE: What is the actual event date, separate from publication date?
+  - ENTITY: Are all major companies, people and organizations correctly identified?
+  - SOURCE_INDEPENDENCE: Are multiple sources genuinely independent?
+
+VR-013
+Title: OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI
+Status: PENDING_WEB_VERIFICATION
+
+Search Queries:
+  - "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI"
+  - OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI Reuters
+  - OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI Bloomberg
+  - OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI TechCrunch
+
+Claim Checks:
+  - CENTRAL_CLAIM: Is the main claim supported by reliable evidence?
+  - DATE: What is the actual event date, separate from publication date?
+  - ENTITY: Are all major companies, people and organizations correctly identified?
+  - SOURCE_INDEPENDENCE: Are multiple sources genuinely independent?
+
+VR-014
+Title: Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa
+Status: PENDING_WEB_VERIFICATION
+
+Search Queries:
+  - "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa"
+  - Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa Reuters
+  - Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa Bloomberg
+  - Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa TechCrunch
+
+Claim Checks:
+  - CENTRAL_CLAIM: Is the main claim supported by reliable evidence?
+  - DATE: What is the actual event date, separate from publication date?
+  - ENTITY: Are all major companies, people and organizations correctly identified?
+  - SOURCE_INDEPENDENCE: Are multiple sources genuinely independent?
+
+VR-015
+Title: Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage
+Status: PENDING_WEB_VERIFICATION
+
+Search Queries:
+  - "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage"
+  - Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage Reuters
+  - Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage Bloomberg
+  - Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage TechCrunch
+
+Claim Checks:
+  - CENTRAL_CLAIM: Is the main claim supported by reliable evidence?
+  - DATE: What is the actual event date, separate from publication date?
+  - ENTITY: Are all major companies, people and organizations correctly identified?
+  - SOURCE_INDEPENDENCE: Are multiple sources genuinely independent?

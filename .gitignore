@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Generated media
+*.mp3
+*.wav
+*.m4a
+*.mp4
+*.mov
+*.avi
+*.webm
+
+# Generated images
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Generated research/output data
+output/
+visuals/production/
+visuals/scenes/
+voice/
+music/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local model/cache files
+*.bin
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+
+# Python cache / tools
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+# Old archive
+_archive_old_visuals/
+
+# Generated visual assets
+visuals/

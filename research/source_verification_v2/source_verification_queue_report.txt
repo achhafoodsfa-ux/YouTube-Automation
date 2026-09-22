@@ -1,0 +1,545 @@
+SOURCE VERIFICATION ENGINE v2.0
+======================================================================
+
+Channel: AI & Future Technology
+Target Market: United States
+Method: DIRECT WEB VERIFICATION REQUIRED
+
+RANK #1
+Priority: 71.0
+Title: European AI startups are valued at just one-eighth of their US peers
+Entities: AI startups
+Event Types: FUNDING, VALUATION
+Money Signals: 
+
+SEARCH QUERIES:
+- "European AI startups are valued at just one-eighth of their US peers"
+- European AI startups are valued at just one-eighth of their US peers
+- AI startups FUNDING VALUATION
+- AI startups funding valuation revenue
+- AI startups official announcement
+
+SOURCE TARGETS:
+- AI startups official newsroom
+- official company website
+- Reuters
+- Associated Press
+- Bloomberg
+- CNBC
+- TechCrunch
+- The Verge
+- Wired
+- Wall Street Journal
+- Financial Times
+
+EVIDENCE REQUIREMENTS:
+- Confirm the core event actually happened.
+- Confirm the main company/person involved.
+- Confirm the publication date or event date.
+- Verify funding amount and investors.
+- Verify valuation and valuation date.
+- Determine whether the headline exaggerates the evidence.
+- Find at least two independent credible sources.
+
+----------------------------------------------------------------------
+
+RANK #2
+Priority: 68.06
+Title: Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia
+Entities: NVIDIA
+Event Types: BUSINESS_STRATEGY
+Money Signals: 
+
+SEARCH QUERIES:
+- "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia"
+- Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia
+- NVIDIA BUSINESS_STRATEGY
+- NVIDIA funding valuation revenue
+- NVIDIA official announcement
+
+SOURCE TARGETS:
+- NVIDIA official newsroom
+- official company website
+- Reuters
+- Associated Press
+- Bloomberg
+- CNBC
+- TechCrunch
+- The Verge
+- Wired
+- Wall Street Journal
+- Financial Times
+
+EVIDENCE REQUIREMENTS:
+- Confirm the core event actually happened.
+- Confirm the main company/person involved.
+- Confirm the publication date or event date.
+- Determine whether the headline exaggerates the evidence.
+- Find at least two independent credible sources.
+
+----------------------------------------------------------------------
+
+RANK #3
+Priority: 65.21
+Title: 6 UK enterprise AI startups to watch, according to top VCs
+Entities: AI startups
+Event Types: FUNDING
+Money Signals: 
+
+SEARCH QUERIES:
+- "6 UK enterprise AI startups to watch, according to top VCs"
+- 6 UK enterprise AI startups to watch, according to top VCs
+- AI startups FUNDING
+- AI startups funding valuation revenue
+- AI startups official announcement
+
+SOURCE TARGETS:
+- AI startups official newsroom
+- official company website
+- Reuters
+- Associated Press
+- Bloomberg
+- CNBC
+- TechCrunch
+- The Verge
+- Wired
+- Wall Street Journal
+- Financial Times
+
+EVIDENCE REQUIREMENTS:
+- Confirm the core event actually happened.
+- Confirm the main company/person involved.
+- Confirm the publication date or event date.
+- Verify funding amount and investors.
+- Determine whether the headline exaggerates the evidence.
+- Find at least two independent credible sources.
+
+----------------------------------------------------------------------
+
+RANK #4
+Priority: 64.42
+Title: EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think
+Entities: Robotics
+Event Types: FUNDING, VALUATION, BUSINESS_STRATEGY, ROBOTICS
+Money Signals: 
+
+SEARCH QUERIES:
+- "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think"
+- EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think
+- Robotics FUNDING VALUATION
+- Robotics funding valuation revenue
+- Robotics official announcement
+
+SOURCE TARGETS:
+- Robotics official newsroom
+- official company website
+- Reuters
+- Associated Press
+- Bloomberg
+- CNBC
+- TechCrunch
+- The Verge
+- Wired
+- Wall Street Journal
+- Financial Times
+
+EVIDENCE REQUIREMENTS:
+- Confirm the core event actually happened.
+- Confirm the main company/person involved.
+- Confirm the publication date or event date.
+- Verify funding amount and investors.
+- Verify valuation and valuation date.
+- Determine whether the headline exaggerates the evidence.
+- Find at least two independent credible sources.
+
+----------------------------------------------------------------------
+
+RANK #5
+Priority: 62.67
+Title: Why Meta’s new AI agents could make sense for small businesses
+Entities: Meta, AI agents
+Event Types: AI_AGENT
+Money Signals: 
+
+SEARCH QUERIES:
+- "Why Meta’s new AI agents could make sense for small businesses"
+- Why Meta’s new AI agents could make sense for small businesses
+- Meta AI_AGENT
+- Meta funding valuation revenue
+- Meta official announcement
+
+SOURCE TARGETS:
+- Meta official newsroom
+- official company website
+- Reuters
+- Associated Press
+- Bloomberg
+- CNBC
+- TechCrunch
+- The Verge
+- Wired
+- Wall Street Journal
+- Financial Times
+
+EVIDENCE REQUIREMENTS:
+- Confirm the core event actually happened.
+- Confirm the main company/person involved.
+- Confirm the publication date or event date.
+- Verify what the AI agent actually does.
+- Determine whether the headline exaggerates the evidence.
+- Find at least two independent credible sources.
+
+----------------------------------------------------------------------
+
+RANK #6
+Priority: 60.5
+Title: The 5 Types of AI Investment–and How to Capture Their Value
+Entities: 
+Event Types: FUNDING
+Money Signals: 
+
+SEARCH QUERIES:
+- "The 5 Types of AI Investment–and How to Capture Their Value"
+- The 5 Types of AI Investment–and How to Capture Their Value
+
+SOURCE TARGETS:
+- official company website
+- Reuters
+- Associated Press
+- Bloomberg
+- CNBC
+- TechCrunch
+- The Verge
+- Wired
+- Wall Street Journal
+- Financial Times
+
+EVIDENCE REQUIREMENTS:
+- Confirm the core event actually happened.
+- Confirm the main company/person involved.
+- Confirm the publication date or event date.
+- Verify funding amount and investors.
+- Determine whether the headline exaggerates the evidence.
+- Find at least two independent credible sources.
+
+----------------------------------------------------------------------
+
+RANK #7
+Priority: 56.05
+Title: Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop
+Entities: Google, Jeff Dean
+Event Types: FUNDING, VALUATION
+Money Signals: $50B
+
+SEARCH QUERIES:
+- "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop"
+- Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop
+- Google FUNDING VALUATION
+- Google funding valuation revenue
+- Google official announcement
+
+SOURCE TARGETS:
+- Google official newsroom
+- official company website
+- Reuters
+- Associated Press
+- Bloomberg
+- CNBC
+- TechCrunch
+- The Verge
+- Wired
+- Wall Street Journal
+- Financial Times
+
+EVIDENCE REQUIREMENTS:
+- Confirm the core event actually happened.
+- Confirm the main company/person involved.
+- Confirm the publication date or event date.
+- Verify all financial numbers independently.
+- Verify funding amount and investors.
+- Verify valuation and valuation date.
+- Determine whether the headline exaggerates the evidence.
+- Find at least two independent credible sources.
+
+----------------------------------------------------------------------
+
+RANK #8
+Priority: 55.5
+Title: Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI
+Entities: 
+Event Types: FUNDING, PRODUCT_LAUNCH
+Money Signals: 
+
+SEARCH QUERIES:
+- "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI"
+- Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI
+
+SOURCE TARGETS:
+- official company website
+- Reuters
+- Associated Press
+- Bloomberg
+- CNBC
+- TechCrunch
+- The Verge
+- Wired
+- Wall Street Journal
+- Financial Times
+
+EVIDENCE REQUIREMENTS:
+- Confirm the core event actually happened.
+- Confirm the main company/person involved.
+- Confirm the publication date or event date.
+- Verify funding amount and investors.
+- Determine whether the headline exaggerates the evidence.
+- Find at least two independent credible sources.
+
+----------------------------------------------------------------------
+
+RANK #9
+Priority: 53.48
+Title: When an AI Agent Acts for the Company, Who Is Liable?
+Entities: 
+Event Types: AI_AGENT
+Money Signals: 
+
+SEARCH QUERIES:
+- "When an AI Agent Acts for the Company, Who Is Liable?"
+- When an AI Agent Acts for the Company, Who Is Liable?
+
+SOURCE TARGETS:
+- official company website
+- Reuters
+- Associated Press
+- Bloomberg
+- CNBC
+- TechCrunch
+- The Verge
+- Wired
+- Wall Street Journal
+- Financial Times
+
+EVIDENCE REQUIREMENTS:
+- Confirm the core event actually happened.
+- Confirm the main company/person involved.
+- Confirm the publication date or event date.
+- Verify what the AI agent actually does.
+- Determine whether the headline exaggerates the evidence.
+- Find at least two independent credible sources.
+
+----------------------------------------------------------------------
+
+RANK #10
+Priority: 51.93
+Title: AI agent startup Sierra valued at $15B in new $950M funding round
+Entities: Sierra
+Event Types: FUNDING, VALUATION, AI_AGENT
+Money Signals: $15B, $950M
+
+SEARCH QUERIES:
+- "AI agent startup Sierra valued at $15B in new $950M funding round"
+- AI agent startup Sierra valued at $15B in new $950M funding round
+- Sierra FUNDING VALUATION
+- Sierra funding valuation revenue
+- Sierra official announcement
+
+SOURCE TARGETS:
+- Sierra official newsroom
+- official company website
+- Reuters
+- Associated Press
+- Bloomberg
+- CNBC
+- TechCrunch
+- The Verge
+- Wired
+- Wall Street Journal
+- Financial Times
+
+EVIDENCE REQUIREMENTS:
+- Confirm the core event actually happened.
+- Confirm the main company/person involved.
+- Confirm the publication date or event date.
+- Verify all financial numbers independently.
+- Verify funding amount and investors.
+- Verify valuation and valuation date.
+- Verify what the AI agent actually does.
+- Determine whether the headline exaggerates the evidence.
+- Find at least two independent credible sources.
+
+----------------------------------------------------------------------
+
+RANK #11
+Priority: 49.7
+Title: New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend
+Entities: 
+Event Types: PRODUCT_LAUNCH, COMPANY_LAUNCH
+Money Signals: 
+
+SEARCH QUERIES:
+- "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend"
+- New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend
+
+SOURCE TARGETS:
+- official company website
+- Reuters
+- Associated Press
+- Bloomberg
+- CNBC
+- TechCrunch
+- The Verge
+- Wired
+- Wall Street Journal
+- Financial Times
+
+EVIDENCE REQUIREMENTS:
+- Confirm the core event actually happened.
+- Confirm the main company/person involved.
+- Confirm the publication date or event date.
+- Determine whether the headline exaggerates the evidence.
+- Find at least two independent credible sources.
+
+----------------------------------------------------------------------
+
+RANK #12
+Priority: 49.16
+Title: Six breakthrough business models reshaping global growth
+Entities: 
+Event Types: BUSINESS_STRATEGY
+Money Signals: 
+
+SEARCH QUERIES:
+- "Six breakthrough business models reshaping global growth"
+- Six breakthrough business models reshaping global growth
+
+SOURCE TARGETS:
+- official company website
+- Reuters
+- Associated Press
+- Bloomberg
+- CNBC
+- TechCrunch
+- The Verge
+- Wired
+- Wall Street Journal
+- Financial Times
+
+EVIDENCE REQUIREMENTS:
+- Confirm the core event actually happened.
+- Confirm the main company/person involved.
+- Confirm the publication date or event date.
+- Determine whether the headline exaggerates the evidence.
+- Find at least two independent credible sources.
+
+----------------------------------------------------------------------
+
+RANK #13
+Priority: 45.35
+Title: OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI
+Entities: OpenAI
+Event Types: PRODUCT_LAUNCH
+Money Signals: 
+
+SEARCH QUERIES:
+- "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI"
+- OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI
+- OpenAI PRODUCT_LAUNCH
+- OpenAI funding valuation revenue
+- OpenAI official announcement
+
+SOURCE TARGETS:
+- OpenAI official newsroom
+- official company website
+- Reuters
+- Associated Press
+- Bloomberg
+- CNBC
+- TechCrunch
+- The Verge
+- Wired
+- Wall Street Journal
+- Financial Times
+
+EVIDENCE REQUIREMENTS:
+- Confirm the core event actually happened.
+- Confirm the main company/person involved.
+- Confirm the publication date or event date.
+- Determine whether the headline exaggerates the evidence.
+- Find at least two independent credible sources.
+
+----------------------------------------------------------------------
+
+RANK #14
+Priority: 42.15
+Title: Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa
+Entities: AI startups
+Event Types: FUNDING, PRODUCT_LAUNCH
+Money Signals: 
+
+SEARCH QUERIES:
+- "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa"
+- Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa
+- AI startups FUNDING PRODUCT_LAUNCH
+- AI startups funding valuation revenue
+- AI startups official announcement
+
+SOURCE TARGETS:
+- AI startups official newsroom
+- official company website
+- Reuters
+- Associated Press
+- Bloomberg
+- CNBC
+- TechCrunch
+- The Verge
+- Wired
+- Wall Street Journal
+- Financial Times
+
+EVIDENCE REQUIREMENTS:
+- Confirm the core event actually happened.
+- Confirm the main company/person involved.
+- Confirm the publication date or event date.
+- Verify funding amount and investors.
+- Determine whether the headline exaggerates the evidence.
+- Find at least two independent credible sources.
+
+----------------------------------------------------------------------
+
+RANK #15
+Priority: 37.7
+Title: Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage
+Entities: Faraday Future, Robotics
+Event Types: PRODUCT_LAUNCH, REGULATION, ROBOTICS
+Money Signals: 
+
+SEARCH QUERIES:
+- "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage"
+- Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage
+- Faraday Future PRODUCT_LAUNCH REGULATION
+- Faraday Future funding valuation revenue
+- Faraday Future official announcement
+
+SOURCE TARGETS:
+- Faraday Future official newsroom
+- official company website
+- Reuters
+- Associated Press
+- Bloomberg
+- CNBC
+- TechCrunch
+- The Verge
+- Wired
+- Wall Street Journal
+- Financial Times
+
+EVIDENCE REQUIREMENTS:
+- Confirm the core event actually happened.
+- Confirm the main company/person involved.
+- Confirm the publication date or event date.
+- Verify the relevant government/regulatory action.
+- Determine whether the headline exaggerates the evidence.
+- Find at least two independent credible sources.
+
+----------------------------------------------------------------------
+

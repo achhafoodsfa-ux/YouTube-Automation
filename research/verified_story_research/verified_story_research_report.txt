@@ -1,0 +1,683 @@
+===================================================================
+        VERIFIED STORY RESEARCH REPORT
+===================================================================
+
+Generated: 2026-09-15T19:56:12.913765
+Total stories: 15
+
+IMPORTANT:
+This engine prepares structured research dossiers.
+It does NOT claim that the stories are factually verified.
+
+===================================================================
+VR-001 | Rank 1 | Priority 71.0
+Title: European AI startups are valued at just one-eighth of their US peers
+Opportunity score: 56.0
+Entities: AI startups
+Event types: FUNDING, VALUATION
+Financial signals: None
+
+PRIMARY SOURCE TARGETS:
+  - Official company newsroom, website or investor-relations page
+  - Official funding announcement or investor announcement
+  - Official company/investor information confirming valuation context
+
+INDEPENDENT SOURCE TARGETS:
+  - Reuters
+  - Associated Press
+  - Bloomberg
+  - CNBC
+  - TechCrunch
+
+SEARCH QUERIES:
+  - "European AI startups are valued at just one-eighth of their US peers"
+  - European AI startups are valued at just one-eighth of their US peers
+  - AI startups FUNDING VALUATION
+  - AI startups funding valuation revenue
+  - AI startups official announcement
+  - "European AI startups are valued at just one-eighth of their US peers" Reuters
+  - "European AI startups are valued at just one-eighth of their US peers" Financial Times
+  - "European AI startups are valued at just one-eighth of their US peers" Bloomberg
+
+VERIFICATION CHECKS:
+  - Verify that the central event actually happened.
+  - Verify the main companies, organizations or people involved.
+  - Verify the event date separately from the article publication date.
+  - Verify the original claim against a primary source where possible.
+  - Verify the central claim using at least two independent credible sources.
+  - Check whether different sources are simply repeating the same original report.
+  - Check whether the headline exaggerates or simplifies the underlying evidence.
+  - Check for conflicting numbers, dates or descriptions.
+  - Verify the exact funding amount.
+  - Verify whether the amount is equity, debt, grant or another financing type.
+  - Verify named investors.
+  - Verify whether the figure is new funding or cumulative funding.
+  - Verify the valuation figure.
+  - Verify the date of the valuation.
+  - Determine whether it is post-money, pre-money, estimated valuation or market capitalization.
+
+STATUS: PENDING_WEB_VERIFICATION
+
+===================================================================
+VR-002 | Rank 2 | Priority 68.06
+Title: Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia
+Opportunity score: 56.06
+Entities: NVIDIA
+Event types: BUSINESS_STRATEGY
+Financial signals: None
+
+PRIMARY SOURCE TARGETS:
+  - Official company newsroom, website or investor-relations page
+  - Company financial results, investor presentation or SEC filing where applicable
+
+INDEPENDENT SOURCE TARGETS:
+  - Reuters
+  - Associated Press
+  - Bloomberg
+  - CNBC
+  - TechCrunch
+
+SEARCH QUERIES:
+  - "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia"
+  - Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia
+  - NVIDIA BUSINESS_STRATEGY
+  - NVIDIA funding valuation revenue
+  - NVIDIA official announcement
+  - "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia" Reuters
+  - "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia" Financial Times
+  - "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia" Bloomberg
+
+VERIFICATION CHECKS:
+  - Verify that the central event actually happened.
+  - Verify the main companies, organizations or people involved.
+  - Verify the event date separately from the article publication date.
+  - Verify the original claim against a primary source where possible.
+  - Verify the central claim using at least two independent credible sources.
+  - Check whether different sources are simply repeating the same original report.
+  - Check whether the headline exaggerates or simplifies the underlying evidence.
+  - Check for conflicting numbers, dates or descriptions.
+  - Verify revenue, spending, profit or loss figures.
+  - Determine whether financial figures are actual results, forecasts or estimates.
+
+STATUS: PENDING_WEB_VERIFICATION
+
+===================================================================
+VR-003 | Rank 3 | Priority 65.21
+Title: 6 UK enterprise AI startups to watch, according to top VCs
+Opportunity score: 50.21
+Entities: AI startups
+Event types: FUNDING
+Financial signals: None
+
+PRIMARY SOURCE TARGETS:
+  - Official company newsroom, website or investor-relations page
+  - Official funding announcement or investor announcement
+
+INDEPENDENT SOURCE TARGETS:
+  - Reuters
+  - Associated Press
+  - Bloomberg
+  - CNBC
+  - TechCrunch
+
+SEARCH QUERIES:
+  - "6 UK enterprise AI startups to watch, according to top VCs"
+  - 6 UK enterprise AI startups to watch, according to top VCs
+  - AI startups FUNDING
+  - AI startups funding valuation revenue
+  - AI startups official announcement
+  - "6 UK enterprise AI startups to watch, according to top VCs" Reuters
+  - "6 UK enterprise AI startups to watch, according to top VCs" Financial Times
+  - "6 UK enterprise AI startups to watch, according to top VCs" Bloomberg
+
+VERIFICATION CHECKS:
+  - Verify that the central event actually happened.
+  - Verify the main companies, organizations or people involved.
+  - Verify the event date separately from the article publication date.
+  - Verify the original claim against a primary source where possible.
+  - Verify the central claim using at least two independent credible sources.
+  - Check whether different sources are simply repeating the same original report.
+  - Check whether the headline exaggerates or simplifies the underlying evidence.
+  - Check for conflicting numbers, dates or descriptions.
+  - Verify the exact funding amount.
+  - Verify whether the amount is equity, debt, grant or another financing type.
+  - Verify named investors.
+  - Verify whether the figure is new funding or cumulative funding.
+
+STATUS: PENDING_WEB_VERIFICATION
+
+===================================================================
+VR-004 | Rank 4 | Priority 64.42
+Title: EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think
+Opportunity score: 45.42
+Entities: Robotics
+Event types: FUNDING, VALUATION, BUSINESS_STRATEGY, ROBOTICS
+Financial signals: None
+
+PRIMARY SOURCE TARGETS:
+  - Official company newsroom, website or investor-relations page
+  - Official funding announcement or investor announcement
+  - Official company/investor information confirming valuation context
+  - Company financial results, investor presentation or SEC filing where applicable
+
+INDEPENDENT SOURCE TARGETS:
+  - Reuters
+  - Associated Press
+  - Bloomberg
+  - CNBC
+  - TechCrunch
+
+SEARCH QUERIES:
+  - "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think"
+  - EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think
+  - Robotics FUNDING VALUATION
+  - Robotics funding valuation revenue
+  - Robotics official announcement
+  - "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think" Reuters
+  - "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think" Financial Times
+  - "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think" Bloomberg
+
+VERIFICATION CHECKS:
+  - Verify that the central event actually happened.
+  - Verify the main companies, organizations or people involved.
+  - Verify the event date separately from the article publication date.
+  - Verify the original claim against a primary source where possible.
+  - Verify the central claim using at least two independent credible sources.
+  - Check whether different sources are simply repeating the same original report.
+  - Check whether the headline exaggerates or simplifies the underlying evidence.
+  - Check for conflicting numbers, dates or descriptions.
+  - Verify the exact funding amount.
+  - Verify whether the amount is equity, debt, grant or another financing type.
+  - Verify named investors.
+  - Verify whether the figure is new funding or cumulative funding.
+  - Verify the valuation figure.
+  - Verify the date of the valuation.
+  - Determine whether it is post-money, pre-money, estimated valuation or market capitalization.
+  - Verify revenue, spending, profit or loss figures.
+  - Determine whether financial figures are actual results, forecasts or estimates.
+
+STATUS: PENDING_WEB_VERIFICATION
+
+===================================================================
+VR-005 | Rank 5 | Priority 62.67
+Title: Why Meta’s new AI agents could make sense for small businesses
+Opportunity score: 54.67
+Entities: Meta, AI agents
+Event types: AI_AGENT
+Financial signals: None
+
+PRIMARY SOURCE TARGETS:
+  - Official company newsroom, website or investor-relations page
+
+INDEPENDENT SOURCE TARGETS:
+  - Reuters
+  - Associated Press
+  - Bloomberg
+  - CNBC
+  - TechCrunch
+
+SEARCH QUERIES:
+  - "Why Meta’s new AI agents could make sense for small businesses"
+  - Why Meta’s new AI agents could make sense for small businesses
+  - Meta AI_AGENT
+  - Meta funding valuation revenue
+  - Meta official announcement
+  - "Why Meta’s new AI agents could make sense for small businesses" Reuters
+  - "Why Meta’s new AI agents could make sense for small businesses" Financial Times
+  - "Why Meta’s new AI agents could make sense for small businesses" Bloomberg
+
+VERIFICATION CHECKS:
+  - Verify that the central event actually happened.
+  - Verify the main companies, organizations or people involved.
+  - Verify the event date separately from the article publication date.
+  - Verify the original claim against a primary source where possible.
+  - Verify the central claim using at least two independent credible sources.
+  - Check whether different sources are simply repeating the same original report.
+  - Check whether the headline exaggerates or simplifies the underlying evidence.
+  - Check for conflicting numbers, dates or descriptions.
+
+STATUS: PENDING_WEB_VERIFICATION
+
+===================================================================
+VR-006 | Rank 6 | Priority 60.5
+Title: The 5 Types of AI Investment–and How to Capture Their Value
+Opportunity score: 53.5
+Entities: None
+Event types: FUNDING
+Financial signals: None
+
+PRIMARY SOURCE TARGETS:
+  - Official company newsroom, website or investor-relations page
+  - Official funding announcement or investor announcement
+
+INDEPENDENT SOURCE TARGETS:
+  - Reuters
+  - Associated Press
+  - Bloomberg
+  - CNBC
+  - TechCrunch
+
+SEARCH QUERIES:
+  - "The 5 Types of AI Investment–and How to Capture Their Value"
+  - The 5 Types of AI Investment–and How to Capture Their Value
+  - "The 5 Types of AI Investment–and How to Capture Their Value" Reuters
+  - "The 5 Types of AI Investment–and How to Capture Their Value" Financial Times
+  - "The 5 Types of AI Investment–and How to Capture Their Value" Bloomberg
+  - "The 5 Types of AI Investment–and How to Capture Their Value" funding raised investors
+
+VERIFICATION CHECKS:
+  - Verify that the central event actually happened.
+  - Verify the main companies, organizations or people involved.
+  - Verify the event date separately from the article publication date.
+  - Verify the original claim against a primary source where possible.
+  - Verify the central claim using at least two independent credible sources.
+  - Check whether different sources are simply repeating the same original report.
+  - Check whether the headline exaggerates or simplifies the underlying evidence.
+  - Check for conflicting numbers, dates or descriptions.
+  - Verify the exact funding amount.
+  - Verify whether the amount is equity, debt, grant or another financing type.
+  - Verify named investors.
+  - Verify whether the figure is new funding or cumulative funding.
+
+STATUS: PENDING_WEB_VERIFICATION
+
+===================================================================
+VR-007 | Rank 7 | Priority 56.05
+Title: Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop
+Opportunity score: 34.05
+Entities: Google, Jeff Dean
+Event types: FUNDING, VALUATION
+Financial signals: $50B
+
+PRIMARY SOURCE TARGETS:
+  - Official company newsroom, website or investor-relations page
+  - Official funding announcement or investor announcement
+  - Official company/investor information confirming valuation context
+
+INDEPENDENT SOURCE TARGETS:
+  - Reuters
+  - Associated Press
+  - Bloomberg
+  - CNBC
+  - TechCrunch
+
+SEARCH QUERIES:
+  - "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop"
+  - Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop
+  - Google FUNDING VALUATION
+  - Google funding valuation revenue
+  - Google official announcement
+  - "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop" Reuters
+  - "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop" Financial Times
+  - "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop" Bloomberg
+
+VERIFICATION CHECKS:
+  - Verify that the central event actually happened.
+  - Verify the main companies, organizations or people involved.
+  - Verify the event date separately from the article publication date.
+  - Verify the original claim against a primary source where possible.
+  - Verify the central claim using at least two independent credible sources.
+  - Check whether different sources are simply repeating the same original report.
+  - Check whether the headline exaggerates or simplifies the underlying evidence.
+  - Check for conflicting numbers, dates or descriptions.
+  - Verify the exact funding amount.
+  - Verify whether the amount is equity, debt, grant or another financing type.
+  - Verify named investors.
+  - Verify whether the figure is new funding or cumulative funding.
+  - Verify the valuation figure.
+  - Verify the date of the valuation.
+  - Determine whether it is post-money, pre-money, estimated valuation or market capitalization.
+
+STATUS: PENDING_WEB_VERIFICATION
+
+===================================================================
+VR-008 | Rank 8 | Priority 55.5
+Title: Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI
+Opportunity score: 48.5
+Entities: None
+Event types: FUNDING, PRODUCT_LAUNCH
+Financial signals: None
+
+PRIMARY SOURCE TARGETS:
+  - Official company newsroom, website or investor-relations page
+  - Official funding announcement or investor announcement
+  - Official product announcement or documentation
+
+INDEPENDENT SOURCE TARGETS:
+  - Reuters
+  - Associated Press
+  - Bloomberg
+  - CNBC
+  - TechCrunch
+
+SEARCH QUERIES:
+  - "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI"
+  - Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI
+  - "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI" Reuters
+  - "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI" Financial Times
+  - "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI" Bloomberg
+  - "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI" funding raised investors
+  - "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI" official launch announcement
+
+VERIFICATION CHECKS:
+  - Verify that the central event actually happened.
+  - Verify the main companies, organizations or people involved.
+  - Verify the event date separately from the article publication date.
+  - Verify the original claim against a primary source where possible.
+  - Verify the central claim using at least two independent credible sources.
+  - Check whether different sources are simply repeating the same original report.
+  - Check whether the headline exaggerates or simplifies the underlying evidence.
+  - Check for conflicting numbers, dates or descriptions.
+  - Verify the exact funding amount.
+  - Verify whether the amount is equity, debt, grant or another financing type.
+  - Verify named investors.
+  - Verify whether the figure is new funding or cumulative funding.
+  - Verify official launch date.
+  - Verify whether the product is publicly available or only announced.
+
+STATUS: PENDING_WEB_VERIFICATION
+
+===================================================================
+VR-009 | Rank 9 | Priority 53.48
+Title: When an AI Agent Acts for the Company, Who Is Liable?
+Opportunity score: 53.48
+Entities: None
+Event types: AI_AGENT
+Financial signals: None
+
+PRIMARY SOURCE TARGETS:
+  - Official company newsroom, website or investor-relations page
+
+INDEPENDENT SOURCE TARGETS:
+  - Reuters
+  - Associated Press
+  - Bloomberg
+  - CNBC
+  - TechCrunch
+
+SEARCH QUERIES:
+  - "When an AI Agent Acts for the Company, Who Is Liable?"
+  - When an AI Agent Acts for the Company, Who Is Liable?
+  - "When an AI Agent Acts for the Company, Who Is Liable?" Reuters
+  - "When an AI Agent Acts for the Company, Who Is Liable?" Financial Times
+  - "When an AI Agent Acts for the Company, Who Is Liable?" Bloomberg
+
+VERIFICATION CHECKS:
+  - Verify that the central event actually happened.
+  - Verify the main companies, organizations or people involved.
+  - Verify the event date separately from the article publication date.
+  - Verify the original claim against a primary source where possible.
+  - Verify the central claim using at least two independent credible sources.
+  - Check whether different sources are simply repeating the same original report.
+  - Check whether the headline exaggerates or simplifies the underlying evidence.
+  - Check for conflicting numbers, dates or descriptions.
+
+STATUS: PENDING_WEB_VERIFICATION
+
+===================================================================
+VR-010 | Rank 10 | Priority 51.93
+Title: AI agent startup Sierra valued at $15B in new $950M funding round
+Opportunity score: 29.93
+Entities: Sierra
+Event types: FUNDING, VALUATION, AI_AGENT
+Financial signals: $15B, $950M
+
+PRIMARY SOURCE TARGETS:
+  - Official company newsroom, website or investor-relations page
+  - Official funding announcement or investor announcement
+  - Official company/investor information confirming valuation context
+
+INDEPENDENT SOURCE TARGETS:
+  - Reuters
+  - Associated Press
+  - Bloomberg
+  - CNBC
+  - TechCrunch
+
+SEARCH QUERIES:
+  - "AI agent startup Sierra valued at $15B in new $950M funding round"
+  - AI agent startup Sierra valued at $15B in new $950M funding round
+  - Sierra FUNDING VALUATION
+  - Sierra funding valuation revenue
+  - Sierra official announcement
+  - "AI agent startup Sierra valued at $15B in new $950M funding round" Reuters
+  - "AI agent startup Sierra valued at $15B in new $950M funding round" Financial Times
+  - "AI agent startup Sierra valued at $15B in new $950M funding round" Bloomberg
+
+VERIFICATION CHECKS:
+  - Verify that the central event actually happened.
+  - Verify the main companies, organizations or people involved.
+  - Verify the event date separately from the article publication date.
+  - Verify the original claim against a primary source where possible.
+  - Verify the central claim using at least two independent credible sources.
+  - Check whether different sources are simply repeating the same original report.
+  - Check whether the headline exaggerates or simplifies the underlying evidence.
+  - Check for conflicting numbers, dates or descriptions.
+  - Verify the exact funding amount.
+  - Verify whether the amount is equity, debt, grant or another financing type.
+  - Verify named investors.
+  - Verify whether the figure is new funding or cumulative funding.
+  - Verify the valuation figure.
+  - Verify the date of the valuation.
+  - Determine whether it is post-money, pre-money, estimated valuation or market capitalization.
+
+STATUS: PENDING_WEB_VERIFICATION
+
+===================================================================
+VR-011 | Rank 11 | Priority 49.7
+Title: New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend
+Opportunity score: 49.7
+Entities: None
+Event types: PRODUCT_LAUNCH, COMPANY_LAUNCH
+Financial signals: None
+
+PRIMARY SOURCE TARGETS:
+  - Official company newsroom, website or investor-relations page
+  - Official product announcement or documentation
+
+INDEPENDENT SOURCE TARGETS:
+  - Reuters
+  - Associated Press
+  - Bloomberg
+  - CNBC
+  - TechCrunch
+
+SEARCH QUERIES:
+  - "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend"
+  - New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend
+  - "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend" Reuters
+  - "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend" Financial Times
+  - "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend" Bloomberg
+  - "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend" official launch announcement
+
+VERIFICATION CHECKS:
+  - Verify that the central event actually happened.
+  - Verify the main companies, organizations or people involved.
+  - Verify the event date separately from the article publication date.
+  - Verify the original claim against a primary source where possible.
+  - Verify the central claim using at least two independent credible sources.
+  - Check whether different sources are simply repeating the same original report.
+  - Check whether the headline exaggerates or simplifies the underlying evidence.
+  - Check for conflicting numbers, dates or descriptions.
+  - Verify official launch date.
+  - Verify whether the product is publicly available or only announced.
+
+STATUS: PENDING_WEB_VERIFICATION
+
+===================================================================
+VR-012 | Rank 12 | Priority 49.16
+Title: Six breakthrough business models reshaping global growth
+Opportunity score: 45.16
+Entities: None
+Event types: BUSINESS_STRATEGY
+Financial signals: None
+
+PRIMARY SOURCE TARGETS:
+  - Official company newsroom, website or investor-relations page
+  - Company financial results, investor presentation or SEC filing where applicable
+
+INDEPENDENT SOURCE TARGETS:
+  - Reuters
+  - Associated Press
+  - Bloomberg
+  - CNBC
+  - TechCrunch
+
+SEARCH QUERIES:
+  - "Six breakthrough business models reshaping global growth"
+  - Six breakthrough business models reshaping global growth
+  - "Six breakthrough business models reshaping global growth" Reuters
+  - "Six breakthrough business models reshaping global growth" Financial Times
+  - "Six breakthrough business models reshaping global growth" Bloomberg
+  - "Six breakthrough business models reshaping global growth" revenue spending financial results
+
+VERIFICATION CHECKS:
+  - Verify that the central event actually happened.
+  - Verify the main companies, organizations or people involved.
+  - Verify the event date separately from the article publication date.
+  - Verify the original claim against a primary source where possible.
+  - Verify the central claim using at least two independent credible sources.
+  - Check whether different sources are simply repeating the same original report.
+  - Check whether the headline exaggerates or simplifies the underlying evidence.
+  - Check for conflicting numbers, dates or descriptions.
+  - Verify revenue, spending, profit or loss figures.
+  - Determine whether financial figures are actual results, forecasts or estimates.
+
+STATUS: PENDING_WEB_VERIFICATION
+
+===================================================================
+VR-013 | Rank 13 | Priority 45.35
+Title: OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI
+Opportunity score: 37.35
+Entities: OpenAI
+Event types: PRODUCT_LAUNCH
+Financial signals: None
+
+PRIMARY SOURCE TARGETS:
+  - Official company newsroom, website or investor-relations page
+  - Official product announcement or documentation
+
+INDEPENDENT SOURCE TARGETS:
+  - Reuters
+  - Associated Press
+  - Bloomberg
+  - CNBC
+  - TechCrunch
+
+SEARCH QUERIES:
+  - "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI"
+  - OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI
+  - OpenAI PRODUCT_LAUNCH
+  - OpenAI funding valuation revenue
+  - OpenAI official announcement
+  - "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI" Reuters
+  - "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI" Financial Times
+  - "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI" Bloomberg
+
+VERIFICATION CHECKS:
+  - Verify that the central event actually happened.
+  - Verify the main companies, organizations or people involved.
+  - Verify the event date separately from the article publication date.
+  - Verify the original claim against a primary source where possible.
+  - Verify the central claim using at least two independent credible sources.
+  - Check whether different sources are simply repeating the same original report.
+  - Check whether the headline exaggerates or simplifies the underlying evidence.
+  - Check for conflicting numbers, dates or descriptions.
+  - Verify official launch date.
+  - Verify whether the product is publicly available or only announced.
+
+STATUS: PENDING_WEB_VERIFICATION
+
+===================================================================
+VR-014 | Rank 14 | Priority 42.15
+Title: Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa
+Opportunity score: 27.15
+Entities: AI startups
+Event types: FUNDING, PRODUCT_LAUNCH
+Financial signals: None
+
+PRIMARY SOURCE TARGETS:
+  - Official company newsroom, website or investor-relations page
+  - Official funding announcement or investor announcement
+  - Official product announcement or documentation
+
+INDEPENDENT SOURCE TARGETS:
+  - Reuters
+  - Associated Press
+  - Bloomberg
+  - CNBC
+  - TechCrunch
+
+SEARCH QUERIES:
+  - "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa"
+  - Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa
+  - AI startups FUNDING PRODUCT_LAUNCH
+  - AI startups funding valuation revenue
+  - AI startups official announcement
+  - "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa" Reuters
+  - "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa" Financial Times
+  - "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa" Bloomberg
+
+VERIFICATION CHECKS:
+  - Verify that the central event actually happened.
+  - Verify the main companies, organizations or people involved.
+  - Verify the event date separately from the article publication date.
+  - Verify the original claim against a primary source where possible.
+  - Verify the central claim using at least two independent credible sources.
+  - Check whether different sources are simply repeating the same original report.
+  - Check whether the headline exaggerates or simplifies the underlying evidence.
+  - Check for conflicting numbers, dates or descriptions.
+  - Verify the exact funding amount.
+  - Verify whether the amount is equity, debt, grant or another financing type.
+  - Verify named investors.
+  - Verify whether the figure is new funding or cumulative funding.
+  - Verify official launch date.
+  - Verify whether the product is publicly available or only announced.
+
+STATUS: PENDING_WEB_VERIFICATION
+
+===================================================================
+VR-015 | Rank 15 | Priority 37.7
+Title: Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage
+Opportunity score: 29.7
+Entities: Faraday Future, Robotics
+Event types: PRODUCT_LAUNCH, REGULATION, ROBOTICS
+Financial signals: None
+
+PRIMARY SOURCE TARGETS:
+  - Official company newsroom, website or investor-relations page
+  - Official product announcement or documentation
+  - Relevant government, regulator or court record
+
+INDEPENDENT SOURCE TARGETS:
+  - Reuters
+  - Associated Press
+  - Bloomberg
+  - CNBC
+  - TechCrunch
+
+SEARCH QUERIES:
+  - "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage"
+  - Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage
+  - Faraday Future PRODUCT_LAUNCH REGULATION
+  - Faraday Future funding valuation revenue
+  - Faraday Future official announcement
+  - "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage" Reuters
+  - "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage" Financial Times
+  - "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage" Bloomberg
+
+VERIFICATION CHECKS:
+  - Verify that the central event actually happened.
+  - Verify the main companies, organizations or people involved.
+  - Verify the event date separately from the article publication date.
+  - Verify the original claim against a primary source where possible.
+  - Verify the central claim using at least two independent credible sources.
+  - Check whether different sources are simply repeating the same original report.
+  - Check whether the headline exaggerates or simplifies the underlying evidence.
+  - Check for conflicting numbers, dates or descriptions.
+  - Verify official launch date.
+  - Verify whether the product is publicly available or only announced.
+  - Determine whether the legal matter is an allegation, investigation, lawsuit, ruling or final decision.
+  - Verify legal claims against an official record where possible.
+
+STATUS: PENDING_WEB_VERIFICATION

@@ -1,0 +1,337 @@
+STORY QUALITY & FACT VERIFICATION ENGINE v1.0
+======================================================================
+
+Channel: AI & Future Technology
+Target Market: United States
+Stories Analyzed: 15
+
+RANK #1
+Score: 52.61/100
+Decision: WATCH
+Title: EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think - Yahoo Finance
+Subject: AI Business
+
+QUALITY SCORES
+  niche_relevance: 80
+  entity_strength: 43.0
+  money_impact: 48.0
+  story_depth: 48.0
+  conflict: 28.0
+  curiosity: 44.0
+  us_relevance: 48.0
+  originality: 65.0
+  visual_potential: 55.0
+  documentary_potential: 55.0
+
+Decision reason: Potential story but needs stronger evidence.
+
+----------------------------------------------------------------------
+
+RANK #2
+Score: 46.72/100
+Decision: WATCH
+Title: AI agent startup Sierra valued at $15B in new $950M funding round - SiliconANGLE
+Subject: AI Business
+
+QUALITY SCORES
+  niche_relevance: 90
+  entity_strength: 43.0
+  money_impact: 48.0
+  story_depth: 24.0
+  conflict: 20.0
+  curiosity: 37.0
+  us_relevance: 48.0
+  originality: 40.0
+  visual_potential: 49.0
+  documentary_potential: 40.0
+
+Decision reason: Potential story but needs stronger evidence.
+
+----------------------------------------------------------------------
+
+RANK #3
+Score: 45.67/100
+Decision: WATCH
+Title: Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop - Tech Funding News
+Subject: AI Business
+
+QUALITY SCORES
+  niche_relevance: 80
+  entity_strength: 79.0
+  money_impact: 48.0
+  story_depth: 8.0
+  conflict: 20.0
+  curiosity: 30.0
+  us_relevance: 58.0
+  originality: 35.0
+  visual_potential: 49.0
+  documentary_potential: 30.0
+
+Decision reason: Potential story but needs stronger evidence.
+
+----------------------------------------------------------------------
+
+RANK #4
+Score: 44.67/100
+Decision: REJECT
+Title: Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia - Gadget Review
+Subject: AI Business
+
+QUALITY SCORES
+  niche_relevance: 70
+  entity_strength: 55.0
+  money_impact: 27.0
+  story_depth: 24.0
+  conflict: 28.0
+  curiosity: 51.0
+  us_relevance: 58.0
+  originality: 45.0
+  visual_potential: 37.0
+  documentary_potential: 35.0
+
+Decision reason: Story quality is too weak.
+
+----------------------------------------------------------------------
+
+RANK #5
+Score: 43.77/100
+Decision: REJECT
+Title: Why Meta’s new AI agents could make sense for small businesses - LinkedIn
+Subject: AI Business
+
+QUALITY SCORES
+  niche_relevance: 90
+  entity_strength: 49.0
+  money_impact: 27.0
+  story_depth: 8.0
+  conflict: 20.0
+  curiosity: 44.0
+  us_relevance: 58.0
+  originality: 45.0
+  visual_potential: 37.0
+  documentary_potential: 35.0
+
+Decision reason: Story quality is too weak.
+
+----------------------------------------------------------------------
+
+RANK #6
+Score: 43.51/100
+Decision: REJECT
+Title: European AI startups are valued at just one-eighth of their US peers - Tech Funding News
+Subject: AI Business
+
+QUALITY SCORES
+  niche_relevance: 70
+  entity_strength: 43.0
+  money_impact: 48.0
+  story_depth: 28.0
+  conflict: 28.0
+  curiosity: 37.0
+  us_relevance: 32.0
+  originality: 45.0
+  visual_potential: 55.0
+  documentary_potential: 40.0
+
+Decision reason: Story quality is too weak.
+
+----------------------------------------------------------------------
+
+RANK #7
+Score: 43.5/100
+Decision: REJECT
+Title: Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage - businesswire.com
+Subject: Robotics
+
+QUALITY SCORES
+  niche_relevance: 80
+  entity_strength: 37.0
+  money_impact: 27.0
+  story_depth: 32.0
+  conflict: 20.0
+  curiosity: 37.0
+  us_relevance: 51.0
+  originality: 40.0
+  visual_potential: 49.0
+  documentary_potential: 45.0
+
+Decision reason: Story quality is too weak.
+
+----------------------------------------------------------------------
+
+RANK #8
+Score: 43.32/100
+Decision: REJECT
+Title: OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI
+Subject: AI and Future Technology
+
+QUALITY SCORES
+  niche_relevance: 80
+  entity_strength: 55.0
+  money_impact: 27.0
+  story_depth: 20.0
+  conflict: 20.0
+  curiosity: 30.0
+  us_relevance: 61.0
+  originality: 40.0
+  visual_potential: 37.0
+  documentary_potential: 45.0
+
+Decision reason: Story quality is too weak.
+
+----------------------------------------------------------------------
+
+RANK #9
+Score: 41.81/100
+Decision: REJECT
+Title: When an AI Agent Acts for the Company, Who Is Liable? - Mexico Business News
+Subject: AI Business
+
+QUALITY SCORES
+  niche_relevance: 80
+  entity_strength: 37.0
+  money_impact: 27.0
+  story_depth: 12.0
+  conflict: 52.0
+  curiosity: 30.0
+  us_relevance: 40.0
+  originality: 45.0
+  visual_potential: 43.0
+  documentary_potential: 40.0
+
+Decision reason: Story quality is too weak.
+
+----------------------------------------------------------------------
+
+RANK #10
+Score: 40.52/100
+Decision: REJECT
+Title: New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend - Yahoo Finance
+Subject: AI and Future Technology
+
+QUALITY SCORES
+  niche_relevance: 80
+  entity_strength: 31.0
+  money_impact: 27.0
+  story_depth: 16.0
+  conflict: 28.0
+  curiosity: 37.0
+  us_relevance: 48.0
+  originality: 40.0
+  visual_potential: 37.0
+  documentary_potential: 45.0
+
+Decision reason: Story quality is too weak.
+
+----------------------------------------------------------------------
+
+RANK #11
+Score: 38.42/100
+Decision: REJECT
+Title: The 5 Types of AI Investment–and How to Capture Their Value - Harvard Business Review
+Subject: AI Investment
+
+QUALITY SCORES
+  niche_relevance: 55
+  entity_strength: 31.0
+  money_impact: 34.0
+  story_depth: 36.0
+  conflict: 20.0
+  curiosity: 37.0
+  us_relevance: 48.0
+  originality: 40.0
+  visual_potential: 31.0
+  documentary_potential: 35.0
+
+Decision reason: Story quality is too weak.
+
+----------------------------------------------------------------------
+
+RANK #12
+Score: 38.41/100
+Decision: REJECT
+Title: Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa
+Subject: Artificial Intelligence
+
+QUALITY SCORES
+  niche_relevance: 80
+  entity_strength: 31.0
+  money_impact: 34.0
+  story_depth: 24.0
+  conflict: 20.0
+  curiosity: 30.0
+  us_relevance: 29.0
+  originality: 35.0
+  visual_potential: 37.0
+  documentary_potential: 35.0
+
+Decision reason: Story quality is too weak.
+
+----------------------------------------------------------------------
+
+RANK #13
+Score: 37.89/100
+Decision: REJECT
+Title: 6 UK enterprise AI startups to watch, according to top VCs - Tech Funding News
+Subject: AI Business
+
+QUALITY SCORES
+  niche_relevance: 70
+  entity_strength: 49.0
+  money_impact: 41.0
+  story_depth: 4.0
+  conflict: 20.0
+  curiosity: 30.0
+  us_relevance: 43.0
+  originality: 35.0
+  visual_potential: 43.0
+  documentary_potential: 35.0
+
+Decision reason: Story quality is too weak.
+
+----------------------------------------------------------------------
+
+RANK #14
+Score: 36.21/100
+Decision: REJECT
+Title: Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI
+Subject: AI and Future Technology
+
+QUALITY SCORES
+  niche_relevance: 70
+  entity_strength: 43.0
+  money_impact: 34.0
+  story_depth: 8.0
+  conflict: 20.0
+  curiosity: 30.0
+  us_relevance: 35.0
+  originality: 35.0
+  visual_potential: 37.0
+  documentary_potential: 40.0
+
+Decision reason: Story quality is too weak.
+
+----------------------------------------------------------------------
+
+RANK #15
+Score: 34.57/100
+Decision: REJECT
+Title: Six breakthrough business models reshaping global growth - McKinsey & Company
+Subject: AI Business
+
+QUALITY SCORES
+  niche_relevance: 55
+  entity_strength: 37.0
+  money_impact: 27.0
+  story_depth: 8.0
+  conflict: 20.0
+  curiosity: 30.0
+  us_relevance: 51.0
+  originality: 45.0
+  visual_potential: 37.0
+  documentary_potential: 45.0
+
+Decision reason: Story quality is too weak.
+
+----------------------------------------------------------------------
+

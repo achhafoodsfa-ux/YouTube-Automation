@@ -1,0 +1,723 @@
+{
+    "generated_at": "2026-09-15T14:18:06.087475+00:00",
+    "engine": "Source Verification Engine v2.0",
+    "channel": "AI & Future Technology",
+    "target_market": "United States",
+    "verification_method": "DIRECT_WEB_VERIFICATION_REQUIRED",
+    "stories": 15,
+    "results": [
+        {
+            "news_title": "European AI startups are valued at just one-eighth of their US peers - Tech Funding News",
+            "normalized_title": "European AI startups are valued at just one-eighth of their US peers",
+            "original_opportunity_score": 56.0,
+            "entities": [
+                "AI startups"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION"
+            ],
+            "money_signals": [],
+            "verification_priority": 71.0,
+            "search_queries": [
+                "\"European AI startups are valued at just one-eighth of their US peers\"",
+                "European AI startups are valued at just one-eighth of their US peers",
+                "AI startups FUNDING VALUATION",
+                "AI startups funding valuation revenue",
+                "AI startups official announcement"
+            ],
+            "preferred_source_targets": [
+                "AI startups official newsroom",
+                "official company website",
+                "Reuters",
+                "Associated Press",
+                "Bloomberg",
+                "CNBC",
+                "TechCrunch",
+                "The Verge",
+                "Wired",
+                "Wall Street Journal",
+                "Financial Times"
+            ],
+            "evidence_requirements": [
+                "Confirm the core event actually happened.",
+                "Confirm the main company/person involved.",
+                "Confirm the publication date or event date.",
+                "Verify funding amount and investors.",
+                "Verify valuation and valuation date.",
+                "Determine whether the headline exaggerates the evidence.",
+                "Find at least two independent credible sources."
+            ],
+            "verification_status": "PENDING_WEB_VERIFICATION",
+            "source_count": null,
+            "verified_facts": [],
+            "contradictions": [],
+            "source_urls": [],
+            "final_confidence": null,
+            "verification_rank": 1
+        },
+        {
+            "news_title": "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia - Gadget Review",
+            "normalized_title": "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia",
+            "original_opportunity_score": 56.06,
+            "entities": [
+                "NVIDIA"
+            ],
+            "event_types": [
+                "BUSINESS_STRATEGY"
+            ],
+            "money_signals": [],
+            "verification_priority": 68.06,
+            "search_queries": [
+                "\"Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia\"",
+                "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia",
+                "NVIDIA BUSINESS_STRATEGY",
+                "NVIDIA funding valuation revenue",
+                "NVIDIA official announcement"
+            ],
+            "preferred_source_targets": [
+                "NVIDIA official newsroom",
+                "official company website",
+                "Reuters",
+                "Associated Press",
+                "Bloomberg",
+                "CNBC",
+                "TechCrunch",
+                "The Verge",
+                "Wired",
+                "Wall Street Journal",
+                "Financial Times"
+            ],
+            "evidence_requirements": [
+                "Confirm the core event actually happened.",
+                "Confirm the main company/person involved.",
+                "Confirm the publication date or event date.",
+                "Determine whether the headline exaggerates the evidence.",
+                "Find at least two independent credible sources."
+            ],
+            "verification_status": "PENDING_WEB_VERIFICATION",
+            "source_count": null,
+            "verified_facts": [],
+            "contradictions": [],
+            "source_urls": [],
+            "final_confidence": null,
+            "verification_rank": 2
+        },
+        {
+            "news_title": "6 UK enterprise AI startups to watch, according to top VCs - Tech Funding News",
+            "normalized_title": "6 UK enterprise AI startups to watch, according to top VCs",
+            "original_opportunity_score": 50.21,
+            "entities": [
+                "AI startups"
+            ],
+            "event_types": [
+                "FUNDING"
+            ],
+            "money_signals": [],
+            "verification_priority": 65.21,
+            "search_queries": [
+                "\"6 UK enterprise AI startups to watch, according to top VCs\"",
+                "6 UK enterprise AI startups to watch, according to top VCs",
+                "AI startups FUNDING",
+                "AI startups funding valuation revenue",
+                "AI startups official announcement"
+            ],
+            "preferred_source_targets": [
+                "AI startups official newsroom",
+                "official company website",
+                "Reuters",
+                "Associated Press",
+                "Bloomberg",
+                "CNBC",
+                "TechCrunch",
+                "The Verge",
+                "Wired",
+                "Wall Street Journal",
+                "Financial Times"
+            ],
+            "evidence_requirements": [
+                "Confirm the core event actually happened.",
+                "Confirm the main company/person involved.",
+                "Confirm the publication date or event date.",
+                "Verify funding amount and investors.",
+                "Determine whether the headline exaggerates the evidence.",
+                "Find at least two independent credible sources."
+            ],
+            "verification_status": "PENDING_WEB_VERIFICATION",
+            "source_count": null,
+            "verified_facts": [],
+            "contradictions": [],
+            "source_urls": [],
+            "final_confidence": null,
+            "verification_rank": 3
+        },
+        {
+            "news_title": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think - Yahoo Finance",
+            "normalized_title": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think",
+            "original_opportunity_score": 45.42,
+            "entities": [
+                "Robotics"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION",
+                "BUSINESS_STRATEGY",
+                "ROBOTICS"
+            ],
+            "money_signals": [],
+            "verification_priority": 64.42,
+            "search_queries": [
+                "\"EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think\"",
+                "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think",
+                "Robotics FUNDING VALUATION",
+                "Robotics funding valuation revenue",
+                "Robotics official announcement"
+            ],
+            "preferred_source_targets": [
+                "Robotics official newsroom",
+                "official company website",
+                "Reuters",
+                "Associated Press",
+                "Bloomberg",
+                "CNBC",
+                "TechCrunch",
+                "The Verge",
+                "Wired",
+                "Wall Street Journal",
+                "Financial Times"
+            ],
+            "evidence_requirements": [
+                "Confirm the core event actually happened.",
+                "Confirm the main company/person involved.",
+                "Confirm the publication date or event date.",
+                "Verify funding amount and investors.",
+                "Verify valuation and valuation date.",
+                "Determine whether the headline exaggerates the evidence.",
+                "Find at least two independent credible sources."
+            ],
+            "verification_status": "PENDING_WEB_VERIFICATION",
+            "source_count": null,
+            "verified_facts": [],
+            "contradictions": [],
+            "source_urls": [],
+            "final_confidence": null,
+            "verification_rank": 4
+        },
+        {
+            "news_title": "Why Meta’s new AI agents could make sense for small businesses - LinkedIn",
+            "normalized_title": "Why Meta’s new AI agents could make sense for small businesses",
+            "original_opportunity_score": 54.67,
+            "entities": [
+                "Meta",
+                "AI agents"
+            ],
+            "event_types": [
+                "AI_AGENT"
+            ],
+            "money_signals": [],
+            "verification_priority": 62.67,
+            "search_queries": [
+                "\"Why Meta’s new AI agents could make sense for small businesses\"",
+                "Why Meta’s new AI agents could make sense for small businesses",
+                "Meta AI_AGENT",
+                "Meta funding valuation revenue",
+                "Meta official announcement"
+            ],
+            "preferred_source_targets": [
+                "Meta official newsroom",
+                "official company website",
+                "Reuters",
+                "Associated Press",
+                "Bloomberg",
+                "CNBC",
+                "TechCrunch",
+                "The Verge",
+                "Wired",
+                "Wall Street Journal",
+                "Financial Times"
+            ],
+            "evidence_requirements": [
+                "Confirm the core event actually happened.",
+                "Confirm the main company/person involved.",
+                "Confirm the publication date or event date.",
+                "Verify what the AI agent actually does.",
+                "Determine whether the headline exaggerates the evidence.",
+                "Find at least two independent credible sources."
+            ],
+            "verification_status": "PENDING_WEB_VERIFICATION",
+            "source_count": null,
+            "verified_facts": [],
+            "contradictions": [],
+            "source_urls": [],
+            "final_confidence": null,
+            "verification_rank": 5
+        },
+        {
+            "news_title": "The 5 Types of AI Investment–and How to Capture Their Value - Harvard Business Review",
+            "normalized_title": "The 5 Types of AI Investment–and How to Capture Their Value",
+            "original_opportunity_score": 53.5,
+            "entities": [],
+            "event_types": [
+                "FUNDING"
+            ],
+            "money_signals": [],
+            "verification_priority": 60.5,
+            "search_queries": [
+                "\"The 5 Types of AI Investment–and How to Capture Their Value\"",
+                "The 5 Types of AI Investment–and How to Capture Their Value"
+            ],
+            "preferred_source_targets": [
+                "official company website",
+                "Reuters",
+                "Associated Press",
+                "Bloomberg",
+                "CNBC",
+                "TechCrunch",
+                "The Verge",
+                "Wired",
+                "Wall Street Journal",
+                "Financial Times"
+            ],
+            "evidence_requirements": [
+                "Confirm the core event actually happened.",
+                "Confirm the main company/person involved.",
+                "Confirm the publication date or event date.",
+                "Verify funding amount and investors.",
+                "Determine whether the headline exaggerates the evidence.",
+                "Find at least two independent credible sources."
+            ],
+            "verification_status": "PENDING_WEB_VERIFICATION",
+            "source_count": null,
+            "verified_facts": [],
+            "contradictions": [],
+            "source_urls": [],
+            "final_confidence": null,
+            "verification_rank": 6
+        },
+        {
+            "news_title": "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop - Tech Funding News",
+            "normalized_title": "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop",
+            "original_opportunity_score": 34.05,
+            "entities": [
+                "Google",
+                "Jeff Dean"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION"
+            ],
+            "money_signals": [
+                "$50B"
+            ],
+            "verification_priority": 56.05,
+            "search_queries": [
+                "\"Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop\"",
+                "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop",
+                "Google FUNDING VALUATION",
+                "Google funding valuation revenue",
+                "Google official announcement"
+            ],
+            "preferred_source_targets": [
+                "Google official newsroom",
+                "official company website",
+                "Reuters",
+                "Associated Press",
+                "Bloomberg",
+                "CNBC",
+                "TechCrunch",
+                "The Verge",
+                "Wired",
+                "Wall Street Journal",
+                "Financial Times"
+            ],
+            "evidence_requirements": [
+                "Confirm the core event actually happened.",
+                "Confirm the main company/person involved.",
+                "Confirm the publication date or event date.",
+                "Verify all financial numbers independently.",
+                "Verify funding amount and investors.",
+                "Verify valuation and valuation date.",
+                "Determine whether the headline exaggerates the evidence.",
+                "Find at least two independent credible sources."
+            ],
+            "verification_status": "PENDING_WEB_VERIFICATION",
+            "source_count": null,
+            "verified_facts": [],
+            "contradictions": [],
+            "source_urls": [],
+            "final_confidence": null,
+            "verification_rank": 7
+        },
+        {
+            "news_title": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+            "normalized_title": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+            "original_opportunity_score": 48.5,
+            "entities": [],
+            "event_types": [
+                "FUNDING",
+                "PRODUCT_LAUNCH"
+            ],
+            "money_signals": [],
+            "verification_priority": 55.5,
+            "search_queries": [
+                "\"Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI\"",
+                "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI"
+            ],
+            "preferred_source_targets": [
+                "official company website",
+                "Reuters",
+                "Associated Press",
+                "Bloomberg",
+                "CNBC",
+                "TechCrunch",
+                "The Verge",
+                "Wired",
+                "Wall Street Journal",
+                "Financial Times"
+            ],
+            "evidence_requirements": [
+                "Confirm the core event actually happened.",
+                "Confirm the main company/person involved.",
+                "Confirm the publication date or event date.",
+                "Verify funding amount and investors.",
+                "Determine whether the headline exaggerates the evidence.",
+                "Find at least two independent credible sources."
+            ],
+            "verification_status": "PENDING_WEB_VERIFICATION",
+            "source_count": null,
+            "verified_facts": [],
+            "contradictions": [],
+            "source_urls": [],
+            "final_confidence": null,
+            "verification_rank": 8
+        },
+        {
+            "news_title": "When an AI Agent Acts for the Company, Who Is Liable? - Mexico Business News",
+            "normalized_title": "When an AI Agent Acts for the Company, Who Is Liable?",
+            "original_opportunity_score": 53.48,
+            "entities": [],
+            "event_types": [
+                "AI_AGENT"
+            ],
+            "money_signals": [],
+            "verification_priority": 53.48,
+            "search_queries": [
+                "\"When an AI Agent Acts for the Company, Who Is Liable?\"",
+                "When an AI Agent Acts for the Company, Who Is Liable?"
+            ],
+            "preferred_source_targets": [
+                "official company website",
+                "Reuters",
+                "Associated Press",
+                "Bloomberg",
+                "CNBC",
+                "TechCrunch",
+                "The Verge",
+                "Wired",
+                "Wall Street Journal",
+                "Financial Times"
+            ],
+            "evidence_requirements": [
+                "Confirm the core event actually happened.",
+                "Confirm the main company/person involved.",
+                "Confirm the publication date or event date.",
+                "Verify what the AI agent actually does.",
+                "Determine whether the headline exaggerates the evidence.",
+                "Find at least two independent credible sources."
+            ],
+            "verification_status": "PENDING_WEB_VERIFICATION",
+            "source_count": null,
+            "verified_facts": [],
+            "contradictions": [],
+            "source_urls": [],
+            "final_confidence": null,
+            "verification_rank": 9
+        },
+        {
+            "news_title": "AI agent startup Sierra valued at $15B in new $950M funding round - SiliconANGLE",
+            "normalized_title": "AI agent startup Sierra valued at $15B in new $950M funding round",
+            "original_opportunity_score": 29.93,
+            "entities": [
+                "Sierra"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION",
+                "AI_AGENT"
+            ],
+            "money_signals": [
+                "$15B",
+                "$950M"
+            ],
+            "verification_priority": 51.93,
+            "search_queries": [
+                "\"AI agent startup Sierra valued at $15B in new $950M funding round\"",
+                "AI agent startup Sierra valued at $15B in new $950M funding round",
+                "Sierra FUNDING VALUATION",
+                "Sierra funding valuation revenue",
+                "Sierra official announcement"
+            ],
+            "preferred_source_targets": [
+                "Sierra official newsroom",
+                "official company website",
+                "Reuters",
+                "Associated Press",
+                "Bloomberg",
+                "CNBC",
+                "TechCrunch",
+                "The Verge",
+                "Wired",
+                "Wall Street Journal",
+                "Financial Times"
+            ],
+            "evidence_requirements": [
+                "Confirm the core event actually happened.",
+                "Confirm the main company/person involved.",
+                "Confirm the publication date or event date.",
+                "Verify all financial numbers independently.",
+                "Verify funding amount and investors.",
+                "Verify valuation and valuation date.",
+                "Verify what the AI agent actually does.",
+                "Determine whether the headline exaggerates the evidence.",
+                "Find at least two independent credible sources."
+            ],
+            "verification_status": "PENDING_WEB_VERIFICATION",
+            "source_count": null,
+            "verified_facts": [],
+            "contradictions": [],
+            "source_urls": [],
+            "final_confidence": null,
+            "verification_rank": 10
+        },
+        {
+            "news_title": "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend - Yahoo Finance",
+            "normalized_title": "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend",
+            "original_opportunity_score": 49.7,
+            "entities": [],
+            "event_types": [
+                "PRODUCT_LAUNCH",
+                "COMPANY_LAUNCH"
+            ],
+            "money_signals": [],
+            "verification_priority": 49.7,
+            "search_queries": [
+                "\"New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend\"",
+                "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend"
+            ],
+            "preferred_source_targets": [
+                "official company website",
+                "Reuters",
+                "Associated Press",
+                "Bloomberg",
+                "CNBC",
+                "TechCrunch",
+                "The Verge",
+                "Wired",
+                "Wall Street Journal",
+                "Financial Times"
+            ],
+            "evidence_requirements": [
+                "Confirm the core event actually happened.",
+                "Confirm the main company/person involved.",
+                "Confirm the publication date or event date.",
+                "Determine whether the headline exaggerates the evidence.",
+                "Find at least two independent credible sources."
+            ],
+            "verification_status": "PENDING_WEB_VERIFICATION",
+            "source_count": null,
+            "verified_facts": [],
+            "contradictions": [],
+            "source_urls": [],
+            "final_confidence": null,
+            "verification_rank": 11
+        },
+        {
+            "news_title": "Six breakthrough business models reshaping global growth - McKinsey & Company",
+            "normalized_title": "Six breakthrough business models reshaping global growth",
+            "original_opportunity_score": 45.16,
+            "entities": [],
+            "event_types": [
+                "BUSINESS_STRATEGY"
+            ],
+            "money_signals": [],
+            "verification_priority": 49.16,
+            "search_queries": [
+                "\"Six breakthrough business models reshaping global growth\"",
+                "Six breakthrough business models reshaping global growth"
+            ],
+            "preferred_source_targets": [
+                "official company website",
+                "Reuters",
+                "Associated Press",
+                "Bloomberg",
+                "CNBC",
+                "TechCrunch",
+                "The Verge",
+                "Wired",
+                "Wall Street Journal",
+                "Financial Times"
+            ],
+            "evidence_requirements": [
+                "Confirm the core event actually happened.",
+                "Confirm the main company/person involved.",
+                "Confirm the publication date or event date.",
+                "Determine whether the headline exaggerates the evidence.",
+                "Find at least two independent credible sources."
+            ],
+            "verification_status": "PENDING_WEB_VERIFICATION",
+            "source_count": null,
+            "verified_facts": [],
+            "contradictions": [],
+            "source_urls": [],
+            "final_confidence": null,
+            "verification_rank": 12
+        },
+        {
+            "news_title": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI",
+            "normalized_title": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI",
+            "original_opportunity_score": 37.35,
+            "entities": [
+                "OpenAI"
+            ],
+            "event_types": [
+                "PRODUCT_LAUNCH"
+            ],
+            "money_signals": [],
+            "verification_priority": 45.35,
+            "search_queries": [
+                "\"OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI\"",
+                "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI",
+                "OpenAI PRODUCT_LAUNCH",
+                "OpenAI funding valuation revenue",
+                "OpenAI official announcement"
+            ],
+            "preferred_source_targets": [
+                "OpenAI official newsroom",
+                "official company website",
+                "Reuters",
+                "Associated Press",
+                "Bloomberg",
+                "CNBC",
+                "TechCrunch",
+                "The Verge",
+                "Wired",
+                "Wall Street Journal",
+                "Financial Times"
+            ],
+            "evidence_requirements": [
+                "Confirm the core event actually happened.",
+                "Confirm the main company/person involved.",
+                "Confirm the publication date or event date.",
+                "Determine whether the headline exaggerates the evidence.",
+                "Find at least two independent credible sources."
+            ],
+            "verification_status": "PENDING_WEB_VERIFICATION",
+            "source_count": null,
+            "verified_facts": [],
+            "contradictions": [],
+            "source_urls": [],
+            "final_confidence": null,
+            "verification_rank": 13
+        },
+        {
+            "news_title": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa",
+            "normalized_title": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa",
+            "original_opportunity_score": 27.15,
+            "entities": [
+                "AI startups"
+            ],
+            "event_types": [
+                "FUNDING",
+                "PRODUCT_LAUNCH"
+            ],
+            "money_signals": [],
+            "verification_priority": 42.15,
+            "search_queries": [
+                "\"Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa\"",
+                "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa",
+                "AI startups FUNDING PRODUCT_LAUNCH",
+                "AI startups funding valuation revenue",
+                "AI startups official announcement"
+            ],
+            "preferred_source_targets": [
+                "AI startups official newsroom",
+                "official company website",
+                "Reuters",
+                "Associated Press",
+                "Bloomberg",
+                "CNBC",
+                "TechCrunch",
+                "The Verge",
+                "Wired",
+                "Wall Street Journal",
+                "Financial Times"
+            ],
+            "evidence_requirements": [
+                "Confirm the core event actually happened.",
+                "Confirm the main company/person involved.",
+                "Confirm the publication date or event date.",
+                "Verify funding amount and investors.",
+                "Determine whether the headline exaggerates the evidence.",
+                "Find at least two independent credible sources."
+            ],
+            "verification_status": "PENDING_WEB_VERIFICATION",
+            "source_count": null,
+            "verified_facts": [],
+            "contradictions": [],
+            "source_urls": [],
+            "final_confidence": null,
+            "verification_rank": 14
+        },
+        {
+            "news_title": "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage - businesswire.com",
+            "normalized_title": "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage",
+            "original_opportunity_score": 29.7,
+            "entities": [
+                "Faraday Future",
+                "Robotics"
+            ],
+            "event_types": [
+                "PRODUCT_LAUNCH",
+                "REGULATION",
+                "ROBOTICS"
+            ],
+            "money_signals": [],
+            "verification_priority": 37.7,
+            "search_queries": [
+                "\"Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage\"",
+                "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage",
+                "Faraday Future PRODUCT_LAUNCH REGULATION",
+                "Faraday Future funding valuation revenue",
+                "Faraday Future official announcement"
+            ],
+            "preferred_source_targets": [
+                "Faraday Future official newsroom",
+                "official company website",
+                "Reuters",
+                "Associated Press",
+                "Bloomberg",
+                "CNBC",
+                "TechCrunch",
+                "The Verge",
+                "Wired",
+                "Wall Street Journal",
+                "Financial Times"
+            ],
+            "evidence_requirements": [
+                "Confirm the core event actually happened.",
+                "Confirm the main company/person involved.",
+                "Confirm the publication date or event date.",
+                "Verify the relevant government/regulatory action.",
+                "Determine whether the headline exaggerates the evidence.",
+                "Find at least two independent credible sources."
+            ],
+            "verification_status": "PENDING_WEB_VERIFICATION",
+            "source_count": null,
+            "verified_facts": [],
+            "contradictions": [],
+            "source_urls": [],
+            "final_confidence": null,
+            "verification_rank": 15
+        }
+    ]
+}

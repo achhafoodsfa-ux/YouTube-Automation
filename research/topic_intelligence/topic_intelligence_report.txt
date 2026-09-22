@@ -1,0 +1,183 @@
+TOPIC INTELLIGENCE ENGINE v1.0
+======================================================================
+
+01. European AI startups are valued at just one-eighth of their US peers
+Subject: AI Startups
+Intelligence Score: 67.19/100
+Demand: 73/100
+Competition: 71/100
+Median Views: 37,190
+
+Best angles:
+  - The Problem Nobody Sees in AI Startups (70.42)
+  - How AI Startups Could Change the AI Business (68.42)
+  - How AI Startups Became AI's Next Big Story (68.42)
+
+02. Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia
+Subject: Nvidia & AI Economics
+Intelligence Score: 62.94/100
+Demand: 72/100
+Competition: 68/100
+Median Views: 302,104
+
+Best angles:
+  - The Problem Nobody Sees in Nvidia & AI Economics (67.6)
+  - How Nvidia & AI Economics Could Change the AI Business (65.6)
+  - How Nvidia & AI Economics Became AI's Next Big Story (65.6)
+
+03. Six breakthrough business models reshaping global growth
+Subject: AI Business Models
+Intelligence Score: 61.59/100
+Demand: 53/100
+Competition: 41/100
+Median Views: 13,045
+
+Best angles:
+  - The Problem Nobody Sees in AI Business Models (67.42)
+  - How AI Business Models Could Change the AI Business (65.42)
+  - How AI Business Models Became AI's Next Big Story (65.42)
+
+04. Why Meta’s new AI agents could make sense for small businesses
+Subject: AI Agents
+Intelligence Score: 61.58/100
+Demand: 70/100
+Competition: 72/100
+Median Views: 233,113
+
+Best angles:
+  - The Problem Nobody Sees in AI Agents (65.76)
+  - How AI Agents Could Change the AI Business (63.76)
+  - How AI Agents Became AI's Next Big Story (63.76)
+
+05. 6 UK enterprise AI startups to watch, according to top VCs
+Subject: AI Startups
+Intelligence Score: 60.47/100
+Demand: 63/100
+Competition: 55/100
+Median Views: 72,423
+
+Best angles:
+  - The Problem Nobody Sees in AI Startups (66.14)
+  - How AI Startups Could Change the AI Business (64.14)
+  - How AI Startups Became AI's Next Big Story (64.14)
+
+06. EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think
+Subject: AI Investment & Business
+Intelligence Score: 60.17/100
+Demand: 50/100
+Competition: 40/100
+Median Views: 1,780
+
+Best angles:
+  - The Problem Nobody Sees in AI Investment & Business (66.2)
+  - How AI Investment & Business Could Change the AI Business (64.2)
+  - How AI Investment & Business Became AI's Next Big Story (64.2)
+
+07. Saudi company launches fund to build two data centres
+Subject: AI Investment & Business
+Intelligence Score: 60.06/100
+Demand: 56/100
+Competition: 43/100
+Median Views: 8,657
+
+Best angles:
+  - The Problem Nobody Sees in AI Investment & Business (66.42)
+  - How AI Investment & Business Could Change the AI Business (64.42)
+  - How AI Investment & Business Became AI's Next Big Story (64.42)
+
+08. When an AI Agent Acts for the Company, Who Is Liable?
+Subject: AI Agents
+Intelligence Score: 56.95/100
+Demand: 73/100
+Competition: 77/100
+Median Views: 340,878
+
+Best angles:
+  - The Problem Nobody Sees in AI Agents (62.1)
+  - How AI Agents Could Change the AI Business (60.1)
+  - How AI Agents Became AI's Next Big Story (60.1)
+
+09. OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence
+Subject: OpenAI
+Intelligence Score: 55.76/100
+Demand: 43/100
+Competition: 49/100
+Median Views: 303
+
+Best angles:
+  - The Problem Nobody Sees in OpenAI (60.86)
+  - How OpenAI Could Change the AI Business (58.86)
+  - How OpenAI Became AI's Next Big Story (58.86)
+
+10. New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend
+Subject: AI Automation
+Intelligence Score: 55.41/100
+Demand: 61/100
+Competition: 47/100
+Median Views: 53,220
+
+Best angles:
+  - The Problem Nobody Sees in AI Automation (62.94)
+  - How AI Automation Could Change the AI Business (60.94)
+  - How AI Automation Became AI's Next Big Story (60.94)
+
+11. The 5 Types of AI Investment–and How to Capture Their Value
+Subject: AI Investment & Business
+Intelligence Score: 54.19/100
+Demand: 65/100
+Competition: 68/100
+Median Views: 863,340
+
+Best angles:
+  - The Problem Nobody Sees in AI Investment & Business (60.24)
+  - How AI Investment & Business Could Change the AI Business (58.24)
+  - How AI Investment & Business Became AI's Next Big Story (58.24)
+
+12. Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop
+Subject: AI Startups
+Intelligence Score: 43.37/100
+Demand: 33/100
+Competition: 35/100
+Median Views: 111
+
+Best angles:
+  - The Problem Nobody Sees in AI Startups (52.14)
+  - How AI Startups Could Change the AI Business (50.14)
+  - How AI Startups Became AI's Next Big Story (50.14)
+
+13. Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups
+Subject: AI Startups
+Intelligence Score: 39.55/100
+Demand: 25/100
+Competition: 35/100
+Median Views: 0
+
+Best angles:
+  - The Problem Nobody Sees in AI Startups (48.3)
+  - How AI Startups Could Change the AI Business (46.3)
+  - How AI Startups Became AI's Next Big Story (46.3)
+
+14. AI agent startup Sierra valued at $15B in new $950M funding round
+Subject: AI Agents
+Intelligence Score: 34.06/100
+Demand: 8/100
+Competition: 15/100
+Median Views: 3
+
+Best angles:
+  - The Problem Nobody Sees in AI Agents (44.54)
+  - How AI Agents Could Change the AI Business (42.54)
+  - How AI Agents Became AI's Next Big Story (42.54)
+
+15. Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage
+Subject: AI Robotics
+Intelligence Score: 33.18/100
+Demand: 0/100
+Competition: 0/100
+Median Views: 0
+
+Best angles:
+  - The Problem Nobody Sees in AI Robotics (44.0)
+  - How AI Robotics Could Change the AI Business (42.0)
+  - How AI Robotics Became AI's Next Big Story (42.0)
+

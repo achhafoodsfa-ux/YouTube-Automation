@@ -1,0 +1,333 @@
+YOUTUBE COMPETITION ENGINE v2.0
+======================================================================
+
+1. European AI startups are valued at just one-eighth of their US peers - Tech Funding News
+Opportunity: 64.72/100
+Demand: 73/100
+Competition: 71/100
+Content Gap: 55.4/100
+Originality Opportunity: 85/100
+Highest Views: 10,950,757
+Median Views: 37,190
+Unique Channels: 14
+Recent Videos: 12
+
+2. Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia - Gadget Review
+Opportunity: 61.4/100
+Demand: 72/100
+Competition: 68/100
+Content Gap: 56.0/100
+Originality Opportunity: 70/100
+Highest Views: 49,703,718
+Median Views: 302,104
+Unique Channels: 14
+Recent Videos: 4
+
+3. Why Meta’s new AI agents could make sense for small businesses - LinkedIn
+Opportunity: 60.16/100
+Demand: 70/100
+Competition: 72/100
+Content Gap: 53.2/100
+Originality Opportunity: 70/100
+Highest Views: 4,987,506
+Median Views: 233,113
+Unique Channels: 15
+Recent Videos: 3
+
+4. 6 UK enterprise AI startups to watch, according to top VCs - Tech Funding News
+Opportunity: 58.84/100
+Demand: 63/100
+Competition: 55/100
+Content Gap: 55.8/100
+Originality Opportunity: 70/100
+Highest Views: 6,991,396
+Median Views: 72,423
+Unique Channels: 14
+Recent Videos: 2
+
+5. Six breakthrough business models reshaping global growth - McKinsey & Company
+Opportunity: 58.72/100
+Demand: 53/100
+Competition: 41/100
+Content Gap: 55.4/100
+Originality Opportunity: 85/100
+Highest Views: 1,595,767
+Median Views: 13,045
+Unique Channels: 12
+Recent Videos: 0
+
+6. Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI
+Opportunity: 57.92/100
+Demand: 56/100
+Competition: 43/100
+Content Gap: 56.4/100
+Originality Opportunity: 75/100
+Highest Views: 183,916
+Median Views: 8,657
+Unique Channels: 6
+Recent Videos: 8
+
+7. EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think - Yahoo Finance
+Opportunity: 57.2/100
+Demand: 50/100
+Competition: 40/100
+Content Gap: 54.0/100
+Originality Opportunity: 85/100
+Highest Views: 13,441,181
+Median Views: 1,780
+Unique Channels: 7
+Recent Videos: 3
+
+8. When an AI Agent Acts for the Company, Who Is Liable? - Mexico Business News
+Opportunity: 57.0/100
+Demand: 73/100
+Competition: 77/100
+Content Gap: 53.0/100
+Originality Opportunity: 50/100
+Highest Views: 2,134,186
+Median Views: 340,878
+Unique Channels: 15
+Recent Videos: 5
+
+9. New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend - Yahoo Finance
+Opportunity: 55.24/100
+Demand: 61/100
+Competition: 47/100
+Content Gap: 57.8/100
+Originality Opportunity: 50/100
+Highest Views: 104,026
+Median Views: 53,220
+Unique Channels: 2
+Recent Videos: 1
+
+10. The 5 Types of AI Investment–and How to Capture Their Value - Harvard Business Review
+Opportunity: 54.04/100
+Demand: 65/100
+Competition: 68/100
+Content Gap: 51.8/100
+Originality Opportunity: 50/100
+Highest Views: 15,955,145
+Median Views: 863,340
+Unique Channels: 9
+Recent Videos: 0
+
+11. OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI
+Opportunity: 52.96/100
+Demand: 43/100
+Competition: 49/100
+Content Gap: 46.2/100
+Originality Opportunity: 85/100
+Highest Views: 6,566,922
+Median Views: 303
+Unique Channels: 13
+Recent Videos: 5
+
+12. Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop - Tech Funding News
+Opportunity: 42.84/100
+Demand: 33/100
+Competition: 35/100
+Content Gap: 45.8/100
+Originality Opportunity: 50/100
+Highest Views: 111
+Median Views: 111
+Unique Channels: 1
+Recent Videos: 1
+
+13. Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa
+Opportunity: 39.0/100
+Demand: 25/100
+Competition: 35/100
+Content Gap: 41.0/100
+Originality Opportunity: 50/100
+Highest Views: 0
+Median Views: 0
+Unique Channels: 1
+Recent Videos: 1
+
+14. AI agent startup Sierra valued at $15B in new $950M funding round - SiliconANGLE
+Opportunity: 33.24/100
+Demand: 8/100
+Competition: 15/100
+Content Gap: 38.8/100
+Originality Opportunity: 50/100
+Highest Views: 3
+Median Views: 3
+Unique Channels: 1
+Recent Videos: 0
+
+15. Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage - businesswire.com
+Opportunity: 32.8/100
+Demand: 0/100
+Competition: 0/100
+Content Gap: 40.0/100
+Originality Opportunity: 50/100
+Highest Views: 0
+Median Views: 0
+Unique Channels: 0
+Recent Videos: 0
+
+16. SK Telecom Launches AI Data Center Infrastructure Company ‘SK Horizon’ and Secures Investments from KKR and IMM - businesswire.com
+Opportunity: 32.4/100
+Demand: 0/100
+Competition: 0/100
+Content Gap: 40.0/100
+Originality Opportunity: 50/100
+Highest Views: 0
+Median Views: 0
+Unique Channels: 0
+Recent Videos: 0
+
+17. Saragon Launches as New U.S. Data Center Company Purpose-Built for AI Inference and Edge Colocation - businesswire.com
+Opportunity: 32.0/100
+Demand: 0/100
+Competition: 0/100
+Content Gap: 40.0/100
+Originality Opportunity: 50/100
+Highest Views: 0
+Median Views: 0
+Unique Channels: 0
+Recent Videos: 0
+
+18. Sector Snapshot: AI Takes A Growing Share Of Sales And Marketing Startup Funding - Crunchbase News
+Opportunity: 31.2/100
+Demand: 0/100
+Competition: 0/100
+Content Gap: 40.0/100
+Originality Opportunity: 50/100
+Highest Views: 0
+Median Views: 0
+Unique Channels: 0
+Recent Videos: 0
+
+19. AI is making startup pitches increasingly uniform, and investors say this is costing founders funding — TFN - Tech Funding News
+Opportunity: 31.2/100
+Demand: 0/100
+Competition: 0/100
+Content Gap: 40.0/100
+Originality Opportunity: 50/100
+Highest Views: 0
+Median Views: 0
+Unique Channels: 0
+Recent Videos: 0
+
+20. Cybersecurity startup Exein secures $270M at $1.7B to protect AI-powered machines - Tech Funding News
+Opportunity: 31.2/100
+Demand: 0/100
+Competition: 0/100
+Content Gap: 40.0/100
+Originality Opportunity: 50/100
+Highest Views: 0
+Median Views: 0
+Unique Channels: 0
+Recent Videos: 0
+
+21. Teamily AI Publicly Launches Human+AI Social Platform to Make Building and Growing a Company Easy for Every Team - businesswire.com
+Opportunity: 31.2/100
+Demand: 0/100
+Competition: 0/100
+Content Gap: 40.0/100
+Originality Opportunity: 50/100
+Highest Views: 0
+Median Views: 0
+Unique Channels: 0
+Recent Videos: 0
+
+22. Miami AI company launches travel division, taps cruise industry veteran to lead - The Business Journals
+Opportunity: 31.2/100
+Demand: 0/100
+Competition: 0/100
+Content Gap: 40.0/100
+Originality Opportunity: 50/100
+Highest Views: 0
+Median Views: 0
+Unique Channels: 0
+Recent Videos: 0
+
+23. Battery storage business models explored for AI data centres with Nordic reserve market revenues and US household computing power - Energy-Storage.News
+Opportunity: 31.2/100
+Demand: 0/100
+Competition: 0/100
+Content Gap: 40.0/100
+Originality Opportunity: 50/100
+Highest Views: 0
+Median Views: 0
+Unique Channels: 0
+Recent Videos: 0
+
+24. Juicebox Named “Talent Acquisition Company of the Year” in 2026 HR Tech Breakthrough Awards Program - businesswire.com
+Opportunity: 31.2/100
+Demand: 0/100
+Competition: 0/100
+Content Gap: 40.0/100
+Originality Opportunity: 50/100
+Highest Views: 0
+Median Views: 0
+Unique Channels: 0
+Recent Videos: 0
+
+25. At Underscore's startup showcase, AI agents were all the rage - The Business Journals
+Opportunity: 31.0/100
+Demand: 0/100
+Competition: 0/100
+Content Gap: 40.0/100
+Originality Opportunity: 50/100
+Highest Views: 0
+Median Views: 0
+Unique Channels: 0
+Recent Videos: 0
+
+26. How to Value a Robotics Company Beyond Revenue - RoboStrategy (NASDAQ:BOT) - Benzinga
+Opportunity: 31.0/100
+Demand: 0/100
+Competition: 0/100
+Content Gap: 40.0/100
+Originality Opportunity: 50/100
+Highest Views: 0
+Median Views: 0
+Unique Channels: 0
+Recent Videos: 0
+
+27. Frigade Launches Assist API, Turning a Company's AI Agent Into an Onboarding and Support Specialist - PR Newswire
+Opportunity: 30.8/100
+Demand: 0/100
+Competition: 0/100
+Content Gap: 40.0/100
+Originality Opportunity: 50/100
+Highest Views: 0
+Median Views: 0
+Unique Channels: 0
+Recent Videos: 0
+
+28. Hour9 Launches AI Automation Agency with Process-First Approach, Challenging Assumption That Businesses Should Maximize AI Integration - Yahoo Finance
+Opportunity: 30.8/100
+Demand: 0/100
+Competition: 0/100
+Content Gap: 40.0/100
+Originality Opportunity: 50/100
+Highest Views: 0
+Median Views: 0
+Unique Channels: 0
+Recent Videos: 0
+
+29. Raiffeisen Bank launches ERIC, the first AI Business Coach - Business Review
+Opportunity: 30.8/100
+Demand: 0/100
+Competition: 0/100
+Content Gap: 40.0/100
+Originality Opportunity: 50/100
+Highest Views: 0
+Median Views: 0
+Unique Channels: 0
+Recent Videos: 0
+
+30. J.B. Hunt launches new AI freight support company Overroute - The Arkansas Democrat-Gazette
+Opportunity: 30.8/100
+Demand: 0/100
+Competition: 0/100
+Content Gap: 40.0/100
+Originality Opportunity: 50/100
+Highest Views: 0
+Median Views: 0
+Unique Channels: 0
+Recent Videos: 0
+

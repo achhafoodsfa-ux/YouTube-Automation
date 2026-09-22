@@ -1,0 +1,2678 @@
+{
+    "generated_at": "2026-09-15T14:24:06.949680+00:00",
+    "engine": "Web Fact Verification Engine v1.0",
+    "channel": "AI & Future Technology",
+    "target_market": "United States",
+    "search_method": "DuckDuckGo HTML with Bing fallback",
+    "important_note": "Search failure is not treated as evidence that a story is false.",
+    "stories_verified": 15,
+    "results": [
+        {
+            "verification_rank": 1,
+            "news_title": "Why Meta’s new AI agents could make sense for small businesses - LinkedIn",
+            "normalized_title": "Why Meta’s new AI agents could make sense for small businesses",
+            "original_opportunity_score": 54.67,
+            "verification_priority": 62.67,
+            "entities": [
+                "Meta",
+                "AI agents"
+            ],
+            "event_types": [
+                "AI_AGENT"
+            ],
+            "money_signals": [],
+            "verification": {
+                "verification_status": "NEEDS_REVIEW",
+                "source_count": 40,
+                "independent_domains": 1,
+                "primary_sources": 0,
+                "major_news_sources": 0,
+                "strong_sources": 0,
+                "best_evidence_score": 35.6,
+                "confidence": 5.34,
+                "search_failures": [],
+                "sources": [
+                    {
+                        "title": "Meta AI",
+                        "url": "https://www.bing.com/ck/a?!&&p=2c63731dd9fa0e8d173a2999c27a433071b4ab756715d6cfd62985ebc24a43e0JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=38142d5b-8292-6e98-37fd-3a8e838a6f74&u=a1aHR0cHM6Ly93d3cubWV0YS5haS8&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Use Meta AI assistant to get things done, create AI-generated images for free, and get answers to any of your questions.",
+                        "search_engine": "Bing",
+                        "query": "Meta AI_AGENT",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 12.5,
+                            "event_signal": 33,
+                            "evidence_score": 35.6
+                        }
+                    },
+                    {
+                        "title": "Meta AI",
+                        "url": "https://www.bing.com/ck/a?!&&p=1616d426427ceede4525170be4e5e71a5e8ed614b328c66e3633f77ae9bd776bJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=26c0337c-15ad-60a1-20f2-24a914b56137&u=a1aHR0cHM6Ly93d3cubWV0YS5haS8&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Use Meta AI assistant to get things done, create AI-generated images for free, and get answers to any of your questions.",
+                        "search_engine": "Bing",
+                        "query": "Meta funding valuation revenue",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 12.5,
+                            "event_signal": 33,
+                            "evidence_score": 35.6
+                        }
+                    },
+                    {
+                        "title": "Meta AI",
+                        "url": "https://www.bing.com/ck/a?!&&p=3bf718018c1076a0ccb53b14a47a0befa8fe3462d26ec19d9044db6f914ffb1eJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=19cc843b-abe2-63ef-2b3b-93eeaaeb624c&u=a1aHR0cHM6Ly93d3cubWV0YS5haS8&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Use Meta AI assistant to get things done, create AI-generated images for free, and get answers to any of your questions.",
+                        "search_engine": "Bing",
+                        "query": "Meta official announcement",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 12.5,
+                            "event_signal": 33,
+                            "evidence_score": 35.6
+                        }
+                    },
+                    {
+                        "title": "Meta",
+                        "url": "https://www.bing.com/ck/a?!&&p=ee484df2fd7f8852b04b2d7c2ae26c96f8363dcc84cfcbb6bd012548926376e2JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=38142d5b-8292-6e98-37fd-3a8e838a6f74&u=a1aHR0cHM6Ly9hdXRoLm1ldGEuY29tL2xvZ2lu&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Meta ... Meta",
+                        "search_engine": "Bing",
+                        "query": "Meta AI_AGENT",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 12.5,
+                            "event_signal": 25,
+                            "evidence_score": 34.0
+                        }
+                    },
+                    {
+                        "title": "Meta",
+                        "url": "https://www.bing.com/ck/a?!&&p=8d8b8e69a132c13bb8c74b2ab376a6568bfcb943f0989a24fa1a4e251c4eb5c1JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=26c0337c-15ad-60a1-20f2-24a914b56137&u=a1aHR0cHM6Ly9hdXRoLm1ldGEuY29tL2xvZ2lu&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Meta ... Meta",
+                        "search_engine": "Bing",
+                        "query": "Meta funding valuation revenue",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 12.5,
+                            "event_signal": 25,
+                            "evidence_score": 34.0
+                        }
+                    },
+                    {
+                        "title": "Meta",
+                        "url": "https://www.bing.com/ck/a?!&&p=d0d9881ca0a80b78994c37f9b67ddc2d51334a108ccea980d1ae6a629ea0b5f2JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=19cc843b-abe2-63ef-2b3b-93eeaaeb624c&u=a1aHR0cHM6Ly9hdXRoLm1ldGEuY29tL2xvZ2lu&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Meta ... Meta",
+                        "search_engine": "Bing",
+                        "query": "Meta official announcement",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 12.5,
+                            "event_signal": 25,
+                            "evidence_score": 34.0
+                        }
+                    },
+                    {
+                        "title": "Why - Wikipedia",
+                        "url": "https://www.bing.com/ck/a?!&&p=1816cb828ffc36cea6c4fde11634fdb143ce4a4f0ddc907ae8b7cd99b731b575JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=19310f47-19c8-67e2-387b-189218d066d9&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvV2h5&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "This disambiguation page lists articles associated with the title Why. If an internal link incorrectly led you here, you may wish to …",
+                        "search_engine": "Bing",
+                        "query": "\"Why Meta’s new AI agents could make sense for small businesses\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 11.11,
+                            "event_signal": 25,
+                            "evidence_score": 33.44
+                        }
+                    },
+                    {
+                        "title": "Why - Wikipedia",
+                        "url": "https://www.bing.com/ck/a?!&&p=e2c3a3fa06a02d53cc7c65fe364a03f6117366d65ac8439e3cadd2b1ec3c9fd9JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=0b2ac0f3-7226-67b5-1707-d726732f6669&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvV2h5&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "This disambiguation page lists articles associated with the title Why. If an internal link incorrectly led you here, you may wish to …",
+                        "search_engine": "Bing",
+                        "query": "Why Meta’s new AI agents could make sense for small businesses",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 11.11,
+                            "event_signal": 25,
+                            "evidence_score": 33.44
+                        }
+                    },
+                    {
+                        "title": "Meta - Facebook",
+                        "url": "https://www.bing.com/ck/a?!&&p=f1ac1fe146c3595939a66c933703c572a40311ba064de3de0d0659c4df016cabJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=38142d5b-8292-6e98-37fd-3a8e838a6f74&u=a1aHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL01ldGEvaG9tZS8&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "They film ceremonies in 360 degrees using custom software they developed, creating a VR experience where families can relive the …",
+                        "search_engine": "Bing",
+                        "query": "Meta AI_AGENT",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 11.11,
+                            "event_signal": 25,
+                            "evidence_score": 33.44
+                        }
+                    },
+                    {
+                        "title": "Meta - Facebook",
+                        "url": "https://www.bing.com/ck/a?!&&p=6e40c61925c142d9f9f241e46a5cca08f2643253b13e9872f7be7e0d3c7d28c8JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=26c0337c-15ad-60a1-20f2-24a914b56137&u=a1aHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL01ldGEvaG9tZS8&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "They film ceremonies in 360 degrees using custom software they developed, creating a VR experience where families can relive the …",
+                        "search_engine": "Bing",
+                        "query": "Meta funding valuation revenue",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 11.11,
+                            "event_signal": 25,
+                            "evidence_score": 33.44
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "verification_rank": 2,
+            "news_title": "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop - Tech Funding News",
+            "normalized_title": "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop",
+            "original_opportunity_score": 34.05,
+            "verification_priority": 56.05,
+            "entities": [
+                "Google",
+                "Jeff Dean"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION"
+            ],
+            "money_signals": [
+                "$50B"
+            ],
+            "verification": {
+                "verification_status": "NEEDS_REVIEW",
+                "source_count": 40,
+                "independent_domains": 1,
+                "primary_sources": 0,
+                "major_news_sources": 0,
+                "strong_sources": 0,
+                "best_evidence_score": 34.33,
+                "confidence": 5.15,
+                "search_failures": [],
+                "sources": [
+                    {
+                        "title": "Google Search - A new kind of help",
+                        "url": "https://www.bing.com/ck/a?!&&p=3f4d51eb36538f14e156ae91caa00fcaf522f1c1f00b6c43938c0774580e3f77JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=3a517b9d-458e-65d8-0341-6c48449664da&u=a1aHR0cHM6Ly9zZWFyY2guZ29vZ2xlLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Explore a new kind of help for your everyday with breakthroughs in Search intelligence from Google I/O.",
+                        "search_engine": "Bing",
+                        "query": "Google FUNDING VALUATION",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 13.33,
+                            "event_signal": 25,
+                            "evidence_score": 34.33
+                        }
+                    },
+                    {
+                        "title": "Google Search - A new kind of help",
+                        "url": "https://www.bing.com/ck/a?!&&p=beb17e9a9a9b390656ceaaf20c0cdef83efcca5c18b8220d8da1f0535fee571dJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=10b9b134-60e5-6308-2c96-a6e161ec62c8&u=a1aHR0cHM6Ly9zZWFyY2guZ29vZ2xlLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Explore a new kind of help for your everyday with breakthroughs in Search intelligence from Google I/O.",
+                        "search_engine": "Bing",
+                        "query": "Google funding valuation revenue",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 13.33,
+                            "event_signal": 25,
+                            "evidence_score": 34.33
+                        }
+                    },
+                    {
+                        "title": "Google Search - A new kind of help",
+                        "url": "https://www.bing.com/ck/a?!&&p=ae06f153f96ff5bad79c5332419f534103783d289bfb6d6b023012b98f4558d4JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=0415aeb0-78e1-6567-2f02-b96579e864b2&u=a1aHR0cHM6Ly9zZWFyY2guZ29vZ2xlLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Explore a new kind of help for your everyday with breakthroughs in Search intelligence from Google I/O.",
+                        "search_engine": "Bing",
+                        "query": "Google official announcement",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 13.33,
+                            "event_signal": 25,
+                            "evidence_score": 34.33
+                        }
+                    },
+                    {
+                        "title": "Google",
+                        "url": "https://www.bing.com/ck/a?!&&p=1b142713aff91f8217f3132f73a23db359964a6f26da8daf4cf985d191b0d260JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=3a517b9d-458e-65d8-0341-6c48449664da&u=a1aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS5way9pbmRleC5odG1s&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Search the world's information, including webpages, images, videos and more. Google has many special features to help you find …",
+                        "search_engine": "Bing",
+                        "query": "Google FUNDING VALUATION",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 8.33,
+                            "event_signal": 25,
+                            "evidence_score": 32.33
+                        }
+                    },
+                    {
+                        "title": "Google",
+                        "url": "https://www.bing.com/ck/a?!&&p=6867b8dab407fbfade99029179cf89f5972c591be7e7569050db428965c85068JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=3a517b9d-458e-65d8-0341-6c48449664da&u=a1aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8_IyElMjAvPQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "We would like to show you a description here but the site won’t allow us.",
+                        "search_engine": "Bing",
+                        "query": "Google FUNDING VALUATION",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 8.33,
+                            "event_signal": 25,
+                            "evidence_score": 32.33
+                        }
+                    },
+                    {
+                        "title": "Google",
+                        "url": "https://www.bing.com/ck/a?!&&p=bed0474422f42a58ce5d9ee649bee00ea8fdbcaed9e003f310e6bdb035e914e1JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=3a517b9d-458e-65d8-0341-6c48449664da&u=a1aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS5uZi93ZWJocD9nbD1uZiZobD1lbiZnd3NfcmQ9Y3ImcHdzPTA&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Advertising Business Solutions About Google Google.com © 2026 - Privacy - Terms",
+                        "search_engine": "Bing",
+                        "query": "Google FUNDING VALUATION",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 8.33,
+                            "event_signal": 25,
+                            "evidence_score": 32.33
+                        }
+                    },
+                    {
+                        "title": "Google",
+                        "url": "https://www.bing.com/ck/a?!&&p=ed1ce5bbfcae44444cbf3398b05c57978e9fbf7746e5364f9d8d82266cdee20dJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=10b9b134-60e5-6308-2c96-a6e161ec62c8&u=a1aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS5way9pbmRleC5odG1s&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Search the world's information, including webpages, images, videos and more. Google has many special features to help you find …",
+                        "search_engine": "Bing",
+                        "query": "Google funding valuation revenue",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 8.33,
+                            "event_signal": 25,
+                            "evidence_score": 32.33
+                        }
+                    },
+                    {
+                        "title": "Google",
+                        "url": "https://www.bing.com/ck/a?!&&p=fdfaefc934e738a2a2ab0c8e7c8124cb01dea4d888f275d8c9ea9b0346f9e24fJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=10b9b134-60e5-6308-2c96-a6e161ec62c8&u=a1aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8_IyElMjAvPQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "We would like to show you a description here but the site won’t allow us.",
+                        "search_engine": "Bing",
+                        "query": "Google funding valuation revenue",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 8.33,
+                            "event_signal": 25,
+                            "evidence_score": 32.33
+                        }
+                    },
+                    {
+                        "title": "Google",
+                        "url": "https://www.bing.com/ck/a?!&&p=ebfae707a4ab725de17580b6f24d86c234aa586c97209cda4f16e0948df94d21JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=10b9b134-60e5-6308-2c96-a6e161ec62c8&u=a1aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS5uZi93ZWJocD9nbD1uZiZobD1lbiZnd3NfcmQ9Y3ImcHdzPTA&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Advertising Business Solutions About Google Google.com © 2026 - Privacy - Terms",
+                        "search_engine": "Bing",
+                        "query": "Google funding valuation revenue",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 8.33,
+                            "event_signal": 25,
+                            "evidence_score": 32.33
+                        }
+                    },
+                    {
+                        "title": "Google",
+                        "url": "https://www.bing.com/ck/a?!&&p=9fb7606e3693eb006ce359a5fd911eb21153d84e47313876f16cceb26cb94f1cJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=0415aeb0-78e1-6567-2f02-b96579e864b2&u=a1aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS5way9pbmRleC5odG1s&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Search the world's information, including webpages, images, videos and more. Google has many special features to help you find …",
+                        "search_engine": "Bing",
+                        "query": "Google official announcement",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 8.33,
+                            "event_signal": 25,
+                            "evidence_score": 32.33
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "verification_rank": 3,
+            "news_title": "When an AI Agent Acts for the Company, Who Is Liable? - Mexico Business News",
+            "normalized_title": "When an AI Agent Acts for the Company, Who Is Liable?",
+            "original_opportunity_score": 53.48,
+            "verification_priority": 53.48,
+            "entities": [],
+            "event_types": [
+                "AI_AGENT"
+            ],
+            "money_signals": [],
+            "verification": {
+                "verification_status": "NEEDS_REVIEW",
+                "source_count": 16,
+                "independent_domains": 1,
+                "primary_sources": 0,
+                "major_news_sources": 0,
+                "strong_sources": 0,
+                "best_evidence_score": 33.44,
+                "confidence": 5.02,
+                "search_failures": [],
+                "sources": [
+                    {
+                        "title": "When - definition of when by The Free Dictionary",
+                        "url": "https://www.bing.com/ck/a?!&&p=1540c6cecb77056ffc8d48b59cd23fe79a8308ccb4174a8fe0cd90d8bb355684JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=2c804b3a-6731-622c-0e63-5cef6629634e&u=a1aHR0cHM6Ly93d3cudGhlZnJlZWRpY3Rpb25hcnkuY29tL3doZW4&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Define when. when synonyms, when pronunciation, when translation, English dictionary definition of when. adv. At what time: When …",
+                        "search_engine": "Bing",
+                        "query": "\"When an AI Agent Acts for the Company, Who Is Liable?\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 11.11,
+                            "event_signal": 25,
+                            "evidence_score": 33.44
+                        }
+                    },
+                    {
+                        "title": "WHEN | English meaning - Cambridge Dictionary",
+                        "url": "https://www.bing.com/ck/a?!&&p=65fd1e2aec3cf060c41e5db9a657000381983b7f5404821577b4be259b3a97eeJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=2c804b3a-6731-622c-0e63-5cef6629634e&u=a1aHR0cHM6Ly9kaWN0aW9uYXJ5LmNhbWJyaWRnZS5vcmcvZGljdGlvbmFyeS9lbmdsaXNoL3doZW4&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "WHEN definition: 1. at what time; at the time at which: 2. what/which time: 3. considering the fact that: . Learn more.",
+                        "search_engine": "Bing",
+                        "query": "\"When an AI Agent Acts for the Company, Who Is Liable?\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 10.0,
+                            "event_signal": 25,
+                            "evidence_score": 33.0
+                        }
+                    },
+                    {
+                        "title": "WHEN Definition & Meaning - Merriam-Webster",
+                        "url": "https://www.bing.com/ck/a?!&&p=93a288395216ed65b0d1a4343423179c4a58a1205007f9fac3c83c0520acf557JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=2c804b3a-6731-622c-0e63-5cef6629634e&u=a1aHR0cHM6Ly93d3cubWVycmlhbS13ZWJzdGVyLmNvbS9kaWN0aW9uYXJ5L3doZW4&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Aug 12, 2026 · The meaning of WHEN is at what time. How to use when in a sentence.",
+                        "search_engine": "Bing",
+                        "query": "\"When an AI Agent Acts for the Company, Who Is Liable?\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 10.0,
+                            "event_signal": 25,
+                            "evidence_score": 33.0
+                        }
+                    },
+                    {
+                        "title": "WHEN | definition in the Cambridge English Dictionary",
+                        "url": "https://www.bing.com/ck/a?!&&p=2ef980daa7ea225059e40bfc100d846a328215c121ed77a2a4ab10b808f93261JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=2c804b3a-6731-622c-0e63-5cef6629634e&u=a1aHR0cHM6Ly9kaWN0aW9uYXJ5LmNhbWJyaWRnZS5vcmcvdXMvZGljdGlvbmFyeS9lbmdsaXNoL3doZW4&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "WHEN meaning: 1. at what time; at the time at which: 2. what/which time: 3. considering the fact that: . Learn more.",
+                        "search_engine": "Bing",
+                        "query": "\"When an AI Agent Acts for the Company, Who Is Liable?\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 10.0,
+                            "event_signal": 25,
+                            "evidence_score": 33.0
+                        }
+                    },
+                    {
+                        "title": "WHEN Definition & Meaning | Dictionary .com",
+                        "url": "https://www.bing.com/ck/a?!&&p=c68fe05f7fd61c882edf7c59df2e7abd3e7e716adce8d64c1664ca744a1a243aJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=2c804b3a-6731-622c-0e63-5cef6629634e&u=a1aHR0cHM6Ly93d3cuZGljdGlvbmFyeS5jb20vYnJvd3NlL3doZW4&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "WHEN definition: at what time or period? how long ago? how soon?. See examples of when used in a sentence.",
+                        "search_engine": "Bing",
+                        "query": "\"When an AI Agent Acts for the Company, Who Is Liable?\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 10.0,
+                            "event_signal": 25,
+                            "evidence_score": 33.0
+                        }
+                    },
+                    {
+                        "title": "How to Use \" When \" in the English Grammar LanGeek",
+                        "url": "https://www.bing.com/ck/a?!&&p=13f81f8c39a2c643651b87c4cb605ab7ae045b5a15f3de7d5c2a9b6b484b5d50JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=2c804b3a-6731-622c-0e63-5cef6629634e&u=a1aHR0cHM6Ly9sYW5nZWVrLmNvL2VuL2dyYW1tYXIvY291cnNlLzQzOC93aGVu&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "When is a widely-used vocabulary and a part of the WH-words category. We will learn five functions of when in this lesson:",
+                        "search_engine": "Bing",
+                        "query": "\"When an AI Agent Acts for the Company, Who Is Liable?\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 9.09,
+                            "event_signal": 25,
+                            "evidence_score": 32.64
+                        }
+                    },
+                    {
+                        "title": "when adverb - Definition, pictures, pronunciation and usage notes ...",
+                        "url": "https://www.bing.com/ck/a?!&&p=e2e800c858722c36fa7b891d585f8567c461e04e587eec3aef758297408a5e7dJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=2c804b3a-6731-622c-0e63-5cef6629634e&u=a1aHR0cHM6Ly93d3cub3hmb3JkbGVhcm5lcnNkaWN0aW9uYXJpZXMuY29tL2RlZmluaXRpb24vZW5nbGlzaC93aGVuXzE&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Definition of when adverb in Oxford Advanced Learner's Dictionary. Meaning, pronunciation, picture, example sentences, grammar, …",
+                        "search_engine": "Bing",
+                        "query": "\"When an AI Agent Acts for the Company, Who Is Liable?\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 8.33,
+                            "event_signal": 25,
+                            "evidence_score": 32.33
+                        }
+                    },
+                    {
+                        "title": "How to Use Conjunction ‘ When ’? Check Meaning & Examples",
+                        "url": "https://www.bing.com/ck/a?!&&p=742a052a36ef2804e7601e4487f2c15e21f536f4000ccdb13d0c04db2f7599b6JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=2c804b3a-6731-622c-0e63-5cef6629634e&u=a1aHR0cHM6Ly9sZXZlcmFnZWVkdS5jb20vZXhwbG9yZS9sZWFybi1lbmdsaXNoL2Nvbmp1bmN0aW9uLXdoZW4v&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Mar 6, 2024 · The conjunction when refers to the time or circumstances during which a particular event took place or has happened …",
+                        "search_engine": "Bing",
+                        "query": "\"When an AI Agent Acts for the Company, Who Is Liable?\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 8.33,
+                            "event_signal": 25,
+                            "evidence_score": 32.33
+                        }
+                    },
+                    {
+                        "title": "Artificial intelligence - Wikipedia",
+                        "url": "https://www.bing.com/ck/a?!&&p=9fac6497d1500a19da792ae3f83ebca9704fee0c8ef9993039cefd0e81f2378aJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=33d364cd-7278-6a93-30b7-731873716bef&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQXJ0aWZpY2lhbF9pbnRlbGxpZ2VuY2U&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, …",
+                        "search_engine": "Bing",
+                        "query": "When an AI Agent Acts for the Company, Who Is Liable?",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Artificial intelligence ( AI ) | Definition, Examples, Types ...",
+                        "url": "https://www.bing.com/ck/a?!&&p=8b8004b1a244d44c63b9d646d9dbe3cacb87fda48b3cc4780b929620e83ae436JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=33d364cd-7278-6a93-30b7-731873716bef&u=a1aHR0cHM6Ly93d3cuYnJpdGFubmljYS5jb20vdGVjaG5vbG9neS9hcnRpZmljaWFsLWludGVsbGlnZW5jZQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "13 hours ago · artificial intelligence (AI), the ability of a digital computer or computer-controlled robot to perform tasks commonly …",
+                        "search_engine": "Bing",
+                        "query": "When an AI Agent Acts for the Company, Who Is Liable?",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "verification_rank": 4,
+            "news_title": "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia - Gadget Review",
+            "normalized_title": "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia",
+            "original_opportunity_score": 56.06,
+            "verification_priority": 68.06,
+            "entities": [
+                "NVIDIA"
+            ],
+            "event_types": [
+                "BUSINESS_STRATEGY"
+            ],
+            "money_signals": [],
+            "verification": {
+                "verification_status": "NEEDS_REVIEW",
+                "source_count": 40,
+                "independent_domains": 1,
+                "primary_sources": 0,
+                "major_news_sources": 0,
+                "strong_sources": 0,
+                "best_evidence_score": 32.64,
+                "confidence": 4.9,
+                "search_failures": [],
+                "sources": [
+                    {
+                        "title": "Valorant Tracker App - Valorant Tracker",
+                        "url": "https://www.bing.com/ck/a?!&&p=42a1a71ecfb45bd9824352f01134d122b902c72fe38ffeb064dafadb0ae7be22JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=17f0d60a-977e-6564-3674-c1df96666414&u=a1aHR0cHM6Ly90cmFja2VyLmdnL3ZhbG9yYW50L2FwcA&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Download the ultimate Valorant stats tracker for FREE! An in-game real-time tracking solution for your Valorant stats. We calculate …",
+                        "search_engine": "Bing",
+                        "query": "\"Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 9.09,
+                            "event_signal": 25,
+                            "evidence_score": 32.64
+                        }
+                    },
+                    {
+                        "title": "Tracker Network Apps - Tracker Network",
+                        "url": "https://www.bing.com/ck/a?!&&p=02f902d8892b724db2b011a6620be22ce7b8c8c541e737a67d5178c3ace15df9JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=17f0d60a-977e-6564-3674-c1df96666414&u=a1aHR0cHM6Ly90cmFja2VyLmdnL2FwcHM&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Tracker Network is back better than ever on your mobile iOS and Android devices. Find stats, leaderboards and more for your …",
+                        "search_engine": "Bing",
+                        "query": "\"Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 9.09,
+                            "event_signal": 25,
+                            "evidence_score": 32.64
+                        }
+                    },
+                    {
+                        "title": "Valorant Tracker App - Valorant Tracker",
+                        "url": "https://www.bing.com/ck/a?!&&p=b9686ebe6106799fb2eb8dc80c32df46d8a49259be9550cd406f0db4ccf95bbbJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=00fa63d2-8226-6362-2bc8-7407833e629d&u=a1aHR0cHM6Ly90cmFja2VyLmdnL3ZhbG9yYW50L2FwcA&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Download the ultimate Valorant stats tracker for FREE! An in-game real-time tracking solution for your Valorant stats. We calculate …",
+                        "search_engine": "Bing",
+                        "query": "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 9.09,
+                            "event_signal": 25,
+                            "evidence_score": 32.64
+                        }
+                    },
+                    {
+                        "title": "Tracker Network Apps - Tracker Network",
+                        "url": "https://www.bing.com/ck/a?!&&p=42bc27e49d46b71b1ef698601d423cfbc4c32b3288a82b2786cf83a84c68a9d1JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=00fa63d2-8226-6362-2bc8-7407833e629d&u=a1aHR0cHM6Ly90cmFja2VyLmdnL2FwcHM&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Tracker Network is back better than ever on your mobile iOS and Android devices. Find stats, leaderboards and more for your …",
+                        "search_engine": "Bing",
+                        "query": "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 9.09,
+                            "event_signal": 25,
+                            "evidence_score": 32.64
+                        }
+                    },
+                    {
+                        "title": "Tracker (American TV series) - Wikipedia",
+                        "url": "https://www.bing.com/ck/a?!&&p=edc36d3b02872fe1fd9c7443fe364531930e2847aed463b32f52691c73442d8aJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=17f0d60a-977e-6564-3674-c1df96666414&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvVHJhY2tlcl8oQW1lcmljYW5fVFZfc2VyaWVzKQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Tracker premiered on February 11, 2024, on CBS in the United States as the lead-out show following Super Bowl LVIII (except on …",
+                        "search_engine": "Bing",
+                        "query": "\"Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 8.33,
+                            "event_signal": 25,
+                            "evidence_score": 32.33
+                        }
+                    },
+                    {
+                        "title": "Tracker (TV Series 2024– ) - IMDb",
+                        "url": "https://www.bing.com/ck/a?!&&p=00e21c2dde83e44c687b3def55b79e70cc322fde1f1aeeabaaeb9e004a7a81b1JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=17f0d60a-977e-6564-3674-c1df96666414&u=a1aHR0cHM6Ly93d3cuaW1kYi5jb20vdGl0bGUvdHQxMzg3NTQ5NA&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Tracker: Created by Ben H. Winters. With Justin Hartley, Fiona Rene, Abby McEnany, Chris Lee. Colter Shaw travels the country in …",
+                        "search_engine": "Bing",
+                        "query": "\"Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 8.33,
+                            "event_signal": 25,
+                            "evidence_score": 32.33
+                        }
+                    },
+                    {
+                        "title": "Tracker (American TV series) - Wikipedia",
+                        "url": "https://www.bing.com/ck/a?!&&p=6ddf7431988ad1fe9476bfa6d25d876bbce34b69307b7ec3d3f7eaf76bad4397JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=00fa63d2-8226-6362-2bc8-7407833e629d&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvVHJhY2tlcl8oQW1lcmljYW5fVFZfc2VyaWVzKQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Tracker premiered on February 11, 2024, on CBS in the United States as the lead-out show following Super Bowl LVIII (except on …",
+                        "search_engine": "Bing",
+                        "query": "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 8.33,
+                            "event_signal": 25,
+                            "evidence_score": 32.33
+                        }
+                    },
+                    {
+                        "title": "Tracker (TV Series 2024– ) - IMDb",
+                        "url": "https://www.bing.com/ck/a?!&&p=cb8ea3c713ee8b53cb37ef947f15d36647060533e96463700545096308e30363JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=00fa63d2-8226-6362-2bc8-7407833e629d&u=a1aHR0cHM6Ly93d3cuaW1kYi5jb20vdGl0bGUvdHQxMzg3NTQ5NA&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Tracker: Created by Ben H. Winters. With Justin Hartley, Fiona Rene, Abby McEnany, Chris Lee. Colter Shaw travels the country in …",
+                        "search_engine": "Bing",
+                        "query": "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 8.33,
+                            "event_signal": 25,
+                            "evidence_score": 32.33
+                        }
+                    },
+                    {
+                        "title": "Valorant Stats, Leaderboards & More! - Valorant Tracker",
+                        "url": "https://www.bing.com/ck/a?!&&p=17581e0ff6a19bb4c83e46a2a09a2d6aa072cee9511cb63e71c66ac177b2a410JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=17f0d60a-977e-6564-3674-c1df96666414&u=a1aHR0cHM6Ly90cmFja2VyLmdnL3ZhbG9yYW50Lw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Tracker.gg provides Valorant stats, as well as global and regional leaderboards for players around the world. Use our Valorant stats …",
+                        "search_engine": "Bing",
+                        "query": "\"Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 7.69,
+                            "event_signal": 25,
+                            "evidence_score": 32.08
+                        }
+                    },
+                    {
+                        "title": "Fortnite Tracker - Fortnite Stats, Leaderboards, & More!",
+                        "url": "https://www.bing.com/ck/a?!&&p=a5e904e61271116ed5e53315540dc8a273ddb58848dbd930de4602c5a903b7beJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=17f0d60a-977e-6564-3674-c1df96666414&u=a1aHR0cHM6Ly9mb3J0bml0ZXRyYWNrZXIuY29tLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "1 day ago · Welcome to Fortnite Tracker - Tracking Fortnite Stats and Leaderboards. Find top Fortnite players on our leaderboards. …",
+                        "search_engine": "Bing",
+                        "query": "\"Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 7.69,
+                            "event_signal": 25,
+                            "evidence_score": 32.08
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "verification_rank": 5,
+            "news_title": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI",
+            "normalized_title": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI",
+            "original_opportunity_score": 37.35,
+            "verification_priority": 45.35,
+            "entities": [
+                "OpenAI"
+            ],
+            "event_types": [
+                "PRODUCT_LAUNCH"
+            ],
+            "money_signals": [],
+            "verification": {
+                "verification_status": "NEEDS_REVIEW",
+                "source_count": 40,
+                "independent_domains": 1,
+                "primary_sources": 0,
+                "major_news_sources": 0,
+                "strong_sources": 0,
+                "best_evidence_score": 32.64,
+                "confidence": 4.9,
+                "search_failures": [],
+                "sources": [
+                    {
+                        "title": "Google Earth Help",
+                        "url": "https://www.bing.com/ck/a?!&&p=88e275a1c82c54a5cc9a34d31ab456d784eea249522fa5f51b55d35fd7a244b5JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=19e8fcfb-06b2-6b54-0e70-eb2e07aa6a70&u=a1aHR0cHM6Ly9zdXBwb3J0Lmdvb2dsZS5jb20vZWFydGgvP2hsPWVu&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Official Google Earth Help Center where you can find tips and tutorials on using Google Earth and other answers to frequently asked …",
+                        "search_engine": "Bing",
+                        "query": "OpenAI funding valuation revenue",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 9.09,
+                            "event_signal": 25,
+                            "evidence_score": 32.64
+                        }
+                    },
+                    {
+                        "title": "DuckDuckGo No-AI: Private Search Without AI",
+                        "url": "https://www.bing.com/ck/a?!&&p=d413e6c4df3c2d64676abc2fb8c96b79881810de1dca889f4c40e21c97dddc47JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=374a0c68-4c4e-6d59-0695-1bbd4d476c05&u=a1aHR0cHM6Ly9ub2FpLmR1Y2tkdWNrZ28uY29tLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "DuckDuckGo private search with all AI features turned off. The classic results you expect. Always private.",
+                        "search_engine": "Bing",
+                        "query": "\"OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "DuckDuckGo Search & Tracker Protection - Chrome Web Store",
+                        "url": "https://www.bing.com/ck/a?!&&p=18ccb6f57a42143ef918113be1cd3f138c79b9a8b665738fb4ca4de85978a5ecJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=374a0c68-4c4e-6d59-0695-1bbd4d476c05&u=a1aHR0cHM6Ly9jaHJvbWV3ZWJzdG9yZS5nb29nbGUuY29tL2RldGFpbC9kdWNrZHVja2dvLXNlYXJjaC10cmFja2VyL2JrZGdmbGNsZG5ubmFwYmxraHBoYmdwZ2dkaWlrcHBnP2hsPWVu&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Protects your data. Private search with optional AI, private browsing, and ad blocking.",
+                        "search_engine": "Bing",
+                        "query": "\"OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Cache directive \" no-cache \" | An explaination of the HTTP Cache …",
+                        "url": "https://www.bing.com/ck/a?!&&p=085a1e6187451d6f6e8c3a9a502c5453cd73c91d60e87d24d274d7a942dad1afJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=2d7bcf6d-0e71-674e-31b1-d8b80f69664a&u=a1aHR0cHM6Ly9uby1jYWNoZS5uZXQv&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Cache directive \"no-cache\" An explaination of the HTTP Cache-Control header The Cache-Control header is used to specify …",
+                        "search_engine": "Bing",
+                        "query": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Vitara Vitre électrique - Suzuki - Mécanique / Électronique - Forum ...",
+                        "url": "https://www.bing.com/ck/a?!&&p=6f10cfa364808baf74cbab2e1ab771820b08138bb9be50f5de8ff6bf65f5f9f9JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=37dfb7ba-3ee3-6954-1f77-a06f3ffb686f&u=a1aHR0cHM6Ly9mb3J1bS1hdXRvLmNhcmFkaXNpYWMuY29tL3RvcGljLzY3Mjg5MS12aXRhcmEtdml0cmUtJUMzJUE5bGVjdHJpcXVlLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Mar 16, 2026 · Bonjour j’ai un problème de vitre électrique et j’ai changer les moteurs et les commande et j’ai regardé les fusibles et …",
+                        "search_engine": "Bing",
+                        "query": "OpenAI PRODUCT_LAUNCH",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Forum automobile - Forum auto Caradisiac",
+                        "url": "https://www.bing.com/ck/a?!&&p=99f74faa3b9d9f9c77d798c9bebff4c2d89d0101041bb3364c7dac942c99196eJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=37dfb7ba-3ee3-6954-1f77-a06f3ffb686f&u=a1aHR0cHM6Ly9mb3J1bS1hdXRvLmNhcmFkaXNpYWMuY29tLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Apr 10, 2012 · Forum-Auto : la première communauté française autour de l'automobile et la moto. Retrouvez les débats, les conseils, …",
+                        "search_engine": "Bing",
+                        "query": "OpenAI PRODUCT_LAUNCH",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Fiabilité du suzuki 750 DR - Mécanique moto - Motos - Forum Moto",
+                        "url": "https://www.bing.com/ck/a?!&&p=b6a8220da93f266c76574a2689c6622ea39e32c7c4e4e21d0adb3020d52e873eJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=37dfb7ba-3ee3-6954-1f77-a06f3ffb686f&u=a1aHR0cHM6Ly9mb3J1bS1hdXRvLmNhcmFkaXNpYWMuY29tL3RvcGljLzE1NS1maWFiaWxpdCVDMyVBOS1kdS1zdXp1a2ktNzUwLWRyLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Oct 16, 2002 · Je suis sur une occase 750 DR (the big). QQun connait il la fiabilité de cette machine, comparée au 600-650 par ex. …",
+                        "search_engine": "Bing",
+                        "query": "OpenAI PRODUCT_LAUNCH",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "DuckDuckGo - Protection. Privacy. Peace of mind.",
+                        "url": "https://www.bing.com/ck/a?!&&p=142efb32711f61b6c993731eafa82c04dba89c68f87cda144bb5eeaba8401d2aJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=374a0c68-4c4e-6d59-0695-1bbd4d476c05&u=a1aHR0cHM6Ly9kdWNrZHVja2dvLmNvbS8&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "The Internet privacy company that empowers you to seamlessly take control of your personal information online, without any tradeoffs.",
+                        "search_engine": "Bing",
+                        "query": "\"OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    },
+                    {
+                        "title": "DuckDuckGo — Privacy, simplified.",
+                        "url": "https://www.bing.com/ck/a?!&&p=4e5078d018b1905633fb66c4fd46523752697c6602062983316635a97ddef7b4JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=374a0c68-4c4e-6d59-0695-1bbd4d476c05&u=a1aHR0cHM6Ly9kZDUzanl4bWdjaHU4LmNsb3VkZnJvbnQubmV0Lw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "DuckDuckGo is the independent Internet privacy company for anyone whoâ s tired of being tracked online and wants an easy …",
+                        "search_engine": "Bing",
+                        "query": "\"OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    },
+                    {
+                        "title": "About DuckDuckGo",
+                        "url": "https://www.bing.com/ck/a?!&&p=df9cb5c7dbac5065b626a9146fb3ebc22f7b195a9ec1b8356a951ecaea869e88JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=374a0c68-4c4e-6d59-0695-1bbd4d476c05&u=a1aHR0cHM6Ly9kdWNrZHVja2dvLmNvbS9hYm91dA&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "We're setting the new standard of trust online, empowering people to take control of their personal information.",
+                        "search_engine": "Bing",
+                        "query": "\"OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "verification_rank": 6,
+            "news_title": "European AI startups are valued at just one-eighth of their US peers - Tech Funding News",
+            "normalized_title": "European AI startups are valued at just one-eighth of their US peers",
+            "original_opportunity_score": 56.0,
+            "verification_priority": 71.0,
+            "entities": [
+                "AI startups"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION"
+            ],
+            "money_signals": [],
+            "verification": {
+                "verification_status": "NEEDS_REVIEW",
+                "source_count": 32,
+                "independent_domains": 1,
+                "primary_sources": 0,
+                "major_news_sources": 0,
+                "strong_sources": 0,
+                "best_evidence_score": 32.2,
+                "confidence": 4.83,
+                "search_failures": [
+                    "European AI startups are valued at just one-eighth of their US peers"
+                ],
+                "sources": [
+                    {
+                        "title": "Artificial intelligence - Wikipedia",
+                        "url": "https://www.bing.com/ck/a?!&&p=c86e7c8ddbb32b67131a459a2dffc193cf89c4f0f4e1ad5bf984506734a448d8JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=152801db-b87c-6ac4-3c89-160eb9756bf8&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQXJ0aWZpY2lhbF9pbnRlbGxpZ2VuY2U&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, …",
+                        "search_engine": "Bing",
+                        "query": "AI startups FUNDING VALUATION",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Artificial intelligence ( AI ) | Definition, Examples, Types ...",
+                        "url": "https://www.bing.com/ck/a?!&&p=5c9f0635a3bb0e183300c4b118d2c9279ffd5633a7809ba5894c46c11cba4138JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=152801db-b87c-6ac4-3c89-160eb9756bf8&u=a1aHR0cHM6Ly93d3cuYnJpdGFubmljYS5jb20vdGVjaG5vbG9neS9hcnRpZmljaWFsLWludGVsbGlnZW5jZQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "13 hours ago · artificial intelligence (AI), the ability of a digital computer or computer-controlled robot to perform tasks commonly …",
+                        "search_engine": "Bing",
+                        "query": "AI startups FUNDING VALUATION",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Artificial intelligence - Wikipedia",
+                        "url": "https://www.bing.com/ck/a?!&&p=9f51d8d881422b7e90a583b1814beb164639951df1403bbb391f64974d39b0e3JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=039aacfb-801c-63c1-1c91-bb2e811562e4&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQXJ0aWZpY2lhbF9pbnRlbGxpZ2VuY2U&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, …",
+                        "search_engine": "Bing",
+                        "query": "AI startups funding valuation revenue",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Artificial intelligence ( AI ) | Definition, Examples, Types ...",
+                        "url": "https://www.bing.com/ck/a?!&&p=d1d7b7bff58df25008da623c5af515df40798e55b5172715118f4dfdb3d6e877JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=039aacfb-801c-63c1-1c91-bb2e811562e4&u=a1aHR0cHM6Ly93d3cuYnJpdGFubmljYS5jb20vdGVjaG5vbG9neS9hcnRpZmljaWFsLWludGVsbGlnZW5jZQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "13 hours ago · artificial intelligence (AI), the ability of a digital computer or computer-controlled robot to perform tasks commonly …",
+                        "search_engine": "Bing",
+                        "query": "AI startups funding valuation revenue",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Artificial intelligence - Wikipedia",
+                        "url": "https://www.bing.com/ck/a?!&&p=f789030c889634a3b2a6c8bc2ba09c53128bf766f0c0c8d1448d949f6b315494JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=10eb6176-e32d-69c6-2427-76a3e22468ce&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQXJ0aWZpY2lhbF9pbnRlbGxpZ2VuY2U&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, …",
+                        "search_engine": "Bing",
+                        "query": "AI startups official announcement",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Artificial intelligence ( AI ) | Definition, Examples, Types ...",
+                        "url": "https://www.bing.com/ck/a?!&&p=d92c7eee442ad170d82b9b0150d2743e92eb67e7d41ba753fc392c92a92ceb5bJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=10eb6176-e32d-69c6-2427-76a3e22468ce&u=a1aHR0cHM6Ly93d3cuYnJpdGFubmljYS5jb20vdGVjaG5vbG9neS9hcnRpZmljaWFsLWludGVsbGlnZW5jZQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "13 hours ago · artificial intelligence (AI), the ability of a digital computer or computer-controlled robot to perform tasks commonly …",
+                        "search_engine": "Bing",
+                        "query": "AI startups official announcement",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Why Strength Training Is Important For Soccer Players",
+                        "url": "https://www.bing.com/ck/a?!&&p=3130be024d44b33969fb35e68c4b189a1068c63d4ffe31b43a1f869737b1f414JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=314783ef-30d6-68e0-3af9-943a31df6918&u=a1aHR0cHM6Ly9maXRuZXNzLW4taGVhbHRoLmNvbS93aHktc3RyZW5ndGgtdHJhaW5pbmctaXMtaW1wb3J0YW50LWZvci1zb2NjZXItcGxheWVycy5odG1s&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Jul 27, 2026 · In football, strength underpins not only physical actions but also technical ones, such as sprinting, jumping, and …",
+                        "search_engine": "Bing",
+                        "query": "\"European AI startups are valued at just one-eighth of their US peers\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Strength and Conditioning Training for Football Players",
+                        "url": "https://www.bing.com/ck/a?!&&p=d7c063230f33af7f63f7973b9b503906674f3c76aa43e95869858a79edc17985JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=314783ef-30d6-68e0-3af9-943a31df6918&u=a1aHR0cHM6Ly90aGVmb290YmFsbHBoeXNpby5jby51ay90aGUtcm9sZS1vZi1zdHJlbmd0aC1hbmQtY29uZGl0aW9uaW5nLXRyYWluaW5nLWluLWZvb3RiYWxsLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Jun 9, 2026 · Strength and conditioning (S&C) training is an indispensable part of modern football, playing a pivotal role in both …",
+                        "search_engine": "Bing",
+                        "query": "\"European AI startups are valued at just one-eighth of their US peers\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "OpenAI | Research & Deployment",
+                        "url": "https://www.bing.com/ck/a?!&&p=b99f6f15c610d74aba6a2286d3f4b6885b62fb706d4d1823304e109dd4617b06JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=152801db-b87c-6ac4-3c89-160eb9756bf8&u=a1aHR0cHM6Ly9vcGVuYWkuY29tLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Company Sep 9, 2026 Path to Astra: critical capabilities and frontier safeguards Safety Sep 1, 2026 Jalapeño’s first results show …",
+                        "search_engine": "Bing",
+                        "query": "AI startups FUNDING VALUATION",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "‎Google Gemini",
+                        "url": "https://www.bing.com/ck/a?!&&p=e0b1583995b402e4cdfe714f6b7e3f8375c6db55fbe910dfb5ccc2d26e477f09JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=152801db-b87c-6ac4-3c89-160eb9756bf8&u=a1aHR0cHM6Ly9nZW1pbmkuZ29vZ2xlLmNvbS8&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Meet Gemini, Google’s AI assistant. Get help with writing, planning, brainstorming, and more. Experience the power of generative AI.",
+                        "search_engine": "Bing",
+                        "query": "AI startups FUNDING VALUATION",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "verification_rank": 7,
+            "news_title": "6 UK enterprise AI startups to watch, according to top VCs - Tech Funding News",
+            "normalized_title": "6 UK enterprise AI startups to watch, according to top VCs",
+            "original_opportunity_score": 50.21,
+            "verification_priority": 65.21,
+            "entities": [
+                "AI startups"
+            ],
+            "event_types": [
+                "FUNDING"
+            ],
+            "money_signals": [],
+            "verification": {
+                "verification_status": "NEEDS_REVIEW",
+                "source_count": 40,
+                "independent_domains": 1,
+                "primary_sources": 0,
+                "major_news_sources": 0,
+                "strong_sources": 0,
+                "best_evidence_score": 32.2,
+                "confidence": 4.83,
+                "search_failures": [],
+                "sources": [
+                    {
+                        "title": "Artificial intelligence - Wikipedia",
+                        "url": "https://www.bing.com/ck/a?!&&p=8bcb88fd3b740568f64afcf285cee9dc5fb037bab4a1523620a9ccfc4015dcb7JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=071e8b64-a1b7-652c-02ea-9cb1a0af64d0&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQXJ0aWZpY2lhbF9pbnRlbGxpZ2VuY2U&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, …",
+                        "search_engine": "Bing",
+                        "query": "AI startups FUNDING",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Artificial intelligence ( AI ) | Definition, Examples, Types ...",
+                        "url": "https://www.bing.com/ck/a?!&&p=76a168a8f251073701d03403dddfd3603a83e5d4e6b53cef534078db3b6851caJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=071e8b64-a1b7-652c-02ea-9cb1a0af64d0&u=a1aHR0cHM6Ly93d3cuYnJpdGFubmljYS5jb20vdGVjaG5vbG9neS9hcnRpZmljaWFsLWludGVsbGlnZW5jZQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "13 hours ago · artificial intelligence (AI), the ability of a digital computer or computer-controlled robot to perform tasks commonly …",
+                        "search_engine": "Bing",
+                        "query": "AI startups FUNDING",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Artificial intelligence - Wikipedia",
+                        "url": "https://www.bing.com/ck/a?!&&p=4d77e041f2078088d3c3d0998a5840e9392f42c305fd37ccbb1f101c7b47ff65JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=208c43b3-de76-6124-2626-5466df6e6015&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQXJ0aWZpY2lhbF9pbnRlbGxpZ2VuY2U&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, …",
+                        "search_engine": "Bing",
+                        "query": "AI startups funding valuation revenue",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Artificial intelligence ( AI ) | Definition, Examples, Types ...",
+                        "url": "https://www.bing.com/ck/a?!&&p=17ca95557a5f7f74f3a95816a5c942bb030ea951157a41a41ebf4299d176ecadJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=208c43b3-de76-6124-2626-5466df6e6015&u=a1aHR0cHM6Ly93d3cuYnJpdGFubmljYS5jb20vdGVjaG5vbG9neS9hcnRpZmljaWFsLWludGVsbGlnZW5jZQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "13 hours ago · artificial intelligence (AI), the ability of a digital computer or computer-controlled robot to perform tasks commonly …",
+                        "search_engine": "Bing",
+                        "query": "AI startups funding valuation revenue",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Artificial intelligence - Wikipedia",
+                        "url": "https://www.bing.com/ck/a?!&&p=315f5b44934f73c1e5cea143cf77ba9fa3dc2020bcf41b52a4d4c4d868409f8aJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=15d45b9e-5bbb-6564-2373-4c4b5aa364c0&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQXJ0aWZpY2lhbF9pbnRlbGxpZ2VuY2U&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, …",
+                        "search_engine": "Bing",
+                        "query": "AI startups official announcement",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Artificial intelligence ( AI ) | Definition, Examples, Types ...",
+                        "url": "https://www.bing.com/ck/a?!&&p=fe3946b5f512a696e0a0a2fd23e65895c27c2374ef1a09affc063c6c00ea53c2JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=15d45b9e-5bbb-6564-2373-4c4b5aa364c0&u=a1aHR0cHM6Ly93d3cuYnJpdGFubmljYS5jb20vdGVjaG5vbG9neS9hcnRpZmljaWFsLWludGVsbGlnZW5jZQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "13 hours ago · artificial intelligence (AI), the ability of a digital computer or computer-controlled robot to perform tasks commonly …",
+                        "search_engine": "Bing",
+                        "query": "AI startups official announcement",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "OpenAI | Research & Deployment",
+                        "url": "https://www.bing.com/ck/a?!&&p=549b78debba7c12e401a4904b651d7b635874aaf52768b00a8c142a570557a4dJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=071e8b64-a1b7-652c-02ea-9cb1a0af64d0&u=a1aHR0cHM6Ly9vcGVuYWkuY29tLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Company Sep 9, 2026 Path to Astra: critical capabilities and frontier safeguards Safety Sep 1, 2026 Jalapeño’s first results show …",
+                        "search_engine": "Bing",
+                        "query": "AI startups FUNDING",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "‎Google Gemini",
+                        "url": "https://www.bing.com/ck/a?!&&p=fc49daa27acdc6fee4a990179611fe3f2e49ac2cc14bb51e375bab18f02da0e6JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=071e8b64-a1b7-652c-02ea-9cb1a0af64d0&u=a1aHR0cHM6Ly9nZW1pbmkuZ29vZ2xlLmNvbS8&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Meet Gemini, Google’s AI assistant. Get help with writing, planning, brainstorming, and more. Experience the power of generative AI.",
+                        "search_engine": "Bing",
+                        "query": "AI startups FUNDING",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "ChatGPT: Chat, Work, Create & Code with AI",
+                        "url": "https://www.bing.com/ck/a?!&&p=ef087369e78103b13d7aca029d171f1465be15675b503a4cad3107f1de67e205JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=071e8b64-a1b7-652c-02ea-9cb1a0af64d0&u=a1aHR0cHM6Ly9jaGF0Z3B0LmNvbS8&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "What’s on the agenda today? ChatGPT is AI. By using it, you agree to our Terms & Privacy Policy. Chats may be reviewed and used …",
+                        "search_engine": "Bing",
+                        "query": "AI startups FUNDING",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Google AI - How we're making AI helpful for everyone",
+                        "url": "https://www.bing.com/ck/a?!&&p=c944afb9a2415ff97524842608f3d773a64aa86c04becb24882a28e589193dc0JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=071e8b64-a1b7-652c-02ea-9cb1a0af64d0&u=a1aHR0cHM6Ly9haS5nb29nbGUv&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Discover how Google AI is committed to enriching knowledge, solving complex challenges and helping people grow by building …",
+                        "search_engine": "Bing",
+                        "query": "AI startups FUNDING",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "verification_rank": 8,
+            "news_title": "AI agent startup Sierra valued at $15B in new $950M funding round - SiliconANGLE",
+            "normalized_title": "AI agent startup Sierra valued at $15B in new $950M funding round",
+            "original_opportunity_score": 29.93,
+            "verification_priority": 51.93,
+            "entities": [
+                "Sierra"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION",
+                "AI_AGENT"
+            ],
+            "money_signals": [
+                "$15B",
+                "$950M"
+            ],
+            "verification": {
+                "verification_status": "NEEDS_REVIEW",
+                "source_count": 37,
+                "independent_domains": 1,
+                "primary_sources": 0,
+                "major_news_sources": 0,
+                "strong_sources": 0,
+                "best_evidence_score": 32.2,
+                "confidence": 4.83,
+                "search_failures": [],
+                "sources": [
+                    {
+                        "title": "Artificial intelligence - Wikipedia",
+                        "url": "https://www.bing.com/ck/a?!&&p=04fccf78e9a9184cd44ce8be43e5134859735aacebb6a350122a1876fc04af8cJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=087ba68c-1b05-68fe-1404-b1591a0c6933&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQXJ0aWZpY2lhbF9pbnRlbGxpZ2VuY2U&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, …",
+                        "search_engine": "Bing",
+                        "query": "\"AI agent startup Sierra valued at $15B in new $950M funding round\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Artificial intelligence ( AI ) | Definition, Examples, Types ...",
+                        "url": "https://www.bing.com/ck/a?!&&p=ae475fd510da7baf9bcb7cffdde7d7327ee8afccf4dd3d8517510f96392f3874JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=087ba68c-1b05-68fe-1404-b1591a0c6933&u=a1aHR0cHM6Ly93d3cuYnJpdGFubmljYS5jb20vdGVjaG5vbG9neS9hcnRpZmljaWFsLWludGVsbGlnZW5jZQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "13 hours ago · artificial intelligence (AI), the ability of a digital computer or computer-controlled robot to perform tasks commonly …",
+                        "search_engine": "Bing",
+                        "query": "\"AI agent startup Sierra valued at $15B in new $950M funding round\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Artificial intelligence - Wikipedia",
+                        "url": "https://www.bing.com/ck/a?!&&p=0d4fa20318a16eb2988f5882bead96ba58ab2d268c57fc131625933faa50cb9aJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=3f795793-4b35-6247-16bd-40464a2d63f9&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQXJ0aWZpY2lhbF9pbnRlbGxpZ2VuY2U&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, …",
+                        "search_engine": "Bing",
+                        "query": "AI agent startup Sierra valued at $15B in new $950M funding round",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Artificial intelligence ( AI ) | Definition, Examples, Types ...",
+                        "url": "https://www.bing.com/ck/a?!&&p=2c91f8cf146cdb6163045284eca5ce7713afbed7d1a252e8a843b443d1b47cd7JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=3f795793-4b35-6247-16bd-40464a2d63f9&u=a1aHR0cHM6Ly93d3cuYnJpdGFubmljYS5jb20vdGVjaG5vbG9neS9hcnRpZmljaWFsLWludGVsbGlnZW5jZQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "13 hours ago · artificial intelligence (AI), the ability of a digital computer or computer-controlled robot to perform tasks commonly …",
+                        "search_engine": "Bing",
+                        "query": "AI agent startup Sierra valued at $15B in new $950M funding round",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "OpenAI | Research & Deployment",
+                        "url": "https://www.bing.com/ck/a?!&&p=39522fcf6cccb2e34690e8bffb3273ec25290e563602a41c782f0cc9eb42fb1dJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=087ba68c-1b05-68fe-1404-b1591a0c6933&u=a1aHR0cHM6Ly9vcGVuYWkuY29tLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Company Sep 9, 2026 Path to Astra: critical capabilities and frontier safeguards Safety Sep 1, 2026 Jalapeño’s first results show …",
+                        "search_engine": "Bing",
+                        "query": "\"AI agent startup Sierra valued at $15B in new $950M funding round\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "‎Google Gemini",
+                        "url": "https://www.bing.com/ck/a?!&&p=811e4f4698761c804baac41fb23f6f70f0c77c3635a71bb297c944967641d0ccJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=087ba68c-1b05-68fe-1404-b1591a0c6933&u=a1aHR0cHM6Ly9nZW1pbmkuZ29vZ2xlLmNvbS8&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Meet Gemini, Google’s AI assistant. Get help with writing, planning, brainstorming, and more. Experience the power of generative AI.",
+                        "search_engine": "Bing",
+                        "query": "\"AI agent startup Sierra valued at $15B in new $950M funding round\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "ChatGPT: Chat, Work, Create & Code with AI",
+                        "url": "https://www.bing.com/ck/a?!&&p=ff54b070c8433b1556bc63711c610e7524c6daacd9d35e7f424b5bdb00661facJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=087ba68c-1b05-68fe-1404-b1591a0c6933&u=a1aHR0cHM6Ly9jaGF0Z3B0LmNvbS8&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "What’s on the agenda today? ChatGPT is AI. By using it, you agree to our Terms & Privacy Policy. Chats may be reviewed and used …",
+                        "search_engine": "Bing",
+                        "query": "\"AI agent startup Sierra valued at $15B in new $950M funding round\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Google AI - How we're making AI helpful for everyone",
+                        "url": "https://www.bing.com/ck/a?!&&p=3ed5b02ebb38079942bf9411c6d4dfc126df031c1407314d47db2be5191cd033JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=087ba68c-1b05-68fe-1404-b1591a0c6933&u=a1aHR0cHM6Ly9haS5nb29nbGUv&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Discover how Google AI is committed to enriching knowledge, solving complex challenges and helping people grow by building …",
+                        "search_engine": "Bing",
+                        "query": "\"AI agent startup Sierra valued at $15B in new $950M funding round\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "DeepAI",
+                        "url": "https://www.bing.com/ck/a?!&&p=236c3ce09c5d3563f811520fd2939488e99a2e8c4953dc9c31d9cda5aa806c05JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=087ba68c-1b05-68fe-1404-b1591a0c6933&u=a1aHR0cHM6Ly9kZWVwYWkub3JnLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Whether you are a hobbyist, a professional artist, or a developer integrating AI into your product, DeepAI delivers advanced …",
+                        "search_engine": "Bing",
+                        "query": "\"AI agent startup Sierra valued at $15B in new $950M funding round\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Gemini – Your AI assistant from Google",
+                        "url": "https://www.bing.com/ck/a?!&&p=ff70ca3e89db226058ae5293cf661d261a8c7f69ae3c83f42e93181c171095e1JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=087ba68c-1b05-68fe-1404-b1591a0c6933&u=a1aHR0cHM6Ly9nZW1pbmkuZ29vZ2xlL3VzL2Fib3V0Lz9obD1lbg&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Supercharge your creativity and productivity with Google’s AI assistant. Brainstorm ideas, simplify complex topics, and rehearse for …",
+                        "search_engine": "Bing",
+                        "query": "\"AI agent startup Sierra valued at $15B in new $950M funding round\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "verification_rank": 9,
+            "news_title": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa",
+            "normalized_title": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa",
+            "original_opportunity_score": 27.15,
+            "verification_priority": 42.15,
+            "entities": [
+                "AI startups"
+            ],
+            "event_types": [
+                "FUNDING",
+                "PRODUCT_LAUNCH"
+            ],
+            "money_signals": [],
+            "verification": {
+                "verification_status": "NEEDS_REVIEW",
+                "source_count": 40,
+                "independent_domains": 1,
+                "primary_sources": 0,
+                "major_news_sources": 0,
+                "strong_sources": 0,
+                "best_evidence_score": 32.2,
+                "confidence": 4.83,
+                "search_failures": [],
+                "sources": [
+                    {
+                        "title": "Artificial intelligence - Wikipedia",
+                        "url": "https://www.bing.com/ck/a?!&&p=6741e871444c7b2421530d972887436c31d300172701ee96d94ba9c31de8c1d4JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=35edafb6-9bd5-6c07-100b-b8639acd6d7c&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQXJ0aWZpY2lhbF9pbnRlbGxpZ2VuY2U&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, …",
+                        "search_engine": "Bing",
+                        "query": "AI startups FUNDING PRODUCT_LAUNCH",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Artificial intelligence ( AI ) | Definition, Examples, Types ...",
+                        "url": "https://www.bing.com/ck/a?!&&p=8736a94372525066fd5137327da580ea7822e28538d58dce92f5174288b9c25cJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=35edafb6-9bd5-6c07-100b-b8639acd6d7c&u=a1aHR0cHM6Ly93d3cuYnJpdGFubmljYS5jb20vdGVjaG5vbG9neS9hcnRpZmljaWFsLWludGVsbGlnZW5jZQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "13 hours ago · artificial intelligence (AI), the ability of a digital computer or computer-controlled robot to perform tasks commonly …",
+                        "search_engine": "Bing",
+                        "query": "AI startups FUNDING PRODUCT_LAUNCH",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Artificial intelligence - Wikipedia",
+                        "url": "https://www.bing.com/ck/a?!&&p=9ae71c15fdb8b51de000580c3e7a4373fdc7e13ff3ce7bc2d1c9edec075a48dcJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=0ddec472-0caa-6a4d-1987-d3a70da36bbf&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQXJ0aWZpY2lhbF9pbnRlbGxpZ2VuY2U&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, …",
+                        "search_engine": "Bing",
+                        "query": "AI startups funding valuation revenue",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Artificial intelligence ( AI ) | Definition, Examples, Types ...",
+                        "url": "https://www.bing.com/ck/a?!&&p=d0ddd66c98bb39792587cd6ca0213e226be6f2919c538b68ba04d562d80d3e76JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=0ddec472-0caa-6a4d-1987-d3a70da36bbf&u=a1aHR0cHM6Ly93d3cuYnJpdGFubmljYS5jb20vdGVjaG5vbG9neS9hcnRpZmljaWFsLWludGVsbGlnZW5jZQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "13 hours ago · artificial intelligence (AI), the ability of a digital computer or computer-controlled robot to perform tasks commonly …",
+                        "search_engine": "Bing",
+                        "query": "AI startups funding valuation revenue",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Artificial intelligence - Wikipedia",
+                        "url": "https://www.bing.com/ck/a?!&&p=f87e72c38fb0a0680102765b62169a7534c127976a75d5ff8f4c42afd9de89aeJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=1b3242f6-6fe8-672e-3bca-55236ee166ae&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQXJ0aWZpY2lhbF9pbnRlbGxpZ2VuY2U&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, …",
+                        "search_engine": "Bing",
+                        "query": "AI startups official announcement",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Artificial intelligence ( AI ) | Definition, Examples, Types ...",
+                        "url": "https://www.bing.com/ck/a?!&&p=cb0e91a210db3e2deb89cac90af715a937c444cc26256fc79ca4ef73a89127ddJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=1b3242f6-6fe8-672e-3bca-55236ee166ae&u=a1aHR0cHM6Ly93d3cuYnJpdGFubmljYS5jb20vdGVjaG5vbG9neS9hcnRpZmljaWFsLWludGVsbGlnZW5jZQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "13 hours ago · artificial intelligence (AI), the ability of a digital computer or computer-controlled robot to perform tasks commonly …",
+                        "search_engine": "Bing",
+                        "query": "AI startups official announcement",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 41,
+                            "evidence_score": 32.2
+                        }
+                    },
+                    {
+                        "title": "Giochi per Bambini-Giocare Giochi per Bambini online su Gioco.it",
+                        "url": "https://www.bing.com/ck/a?!&&p=ae120ec83cd52e4330fe7d8c28954c5deaae20a16a238c062078b11213790ec1JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=2dbf39ea-90e2-66e0-1e2b-2e3f91eb6765&u=a1aHR0cHM6Ly93d3cuZ2lvY28uaXQvZ2lvY2hpL2JhbWJpbmk_cGFnZT0x&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Parti all'avventura, ripassa la matematica e molto altro ancora con i nostri giochi per bambini. Troverai di tutto, dai giochi educativi a …",
+                        "search_engine": "Bing",
+                        "query": "\"Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "OpenAI | Research & Deployment",
+                        "url": "https://www.bing.com/ck/a?!&&p=b502ebd8794fce549127d1f40d53c34e976f938fdd270d5f85ecb165da50370bJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=35edafb6-9bd5-6c07-100b-b8639acd6d7c&u=a1aHR0cHM6Ly9vcGVuYWkuY29tLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Company Sep 9, 2026 Path to Astra: critical capabilities and frontier safeguards Safety Sep 1, 2026 Jalapeño’s first results show …",
+                        "search_engine": "Bing",
+                        "query": "AI startups FUNDING PRODUCT_LAUNCH",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "‎Google Gemini",
+                        "url": "https://www.bing.com/ck/a?!&&p=b0a5ac8a19888183d9d24b5b1bf323a736331e9999caf59ebba61756b4b521feJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=35edafb6-9bd5-6c07-100b-b8639acd6d7c&u=a1aHR0cHM6Ly9nZW1pbmkuZ29vZ2xlLmNvbS8&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Meet Gemini, Google’s AI assistant. Get help with writing, planning, brainstorming, and more. Experience the power of generative AI.",
+                        "search_engine": "Bing",
+                        "query": "AI startups FUNDING PRODUCT_LAUNCH",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "ChatGPT: Chat, Work, Create & Code with AI",
+                        "url": "https://www.bing.com/ck/a?!&&p=bccea2d4106d3e7b4225fc194cdfd74e7733919afc2b2c7ee04f2a41bbd14622JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=35edafb6-9bd5-6c07-100b-b8639acd6d7c&u=a1aHR0cHM6Ly9jaGF0Z3B0LmNvbS8&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "What’s on the agenda today? ChatGPT is AI. By using it, you agree to our Terms & Privacy Policy. Chats may be reviewed and used …",
+                        "search_engine": "Bing",
+                        "query": "AI startups FUNDING PRODUCT_LAUNCH",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "verification_rank": 10,
+            "news_title": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think - Yahoo Finance",
+            "normalized_title": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think",
+            "original_opportunity_score": 45.42,
+            "verification_priority": 64.42,
+            "entities": [
+                "Robotics"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION",
+                "BUSINESS_STRATEGY",
+                "ROBOTICS"
+            ],
+            "money_signals": [],
+            "verification": {
+                "verification_status": "NEEDS_REVIEW",
+                "source_count": 40,
+                "independent_domains": 1,
+                "primary_sources": 0,
+                "major_news_sources": 0,
+                "strong_sources": 0,
+                "best_evidence_score": 31.86,
+                "confidence": 4.78,
+                "search_failures": [],
+                "sources": [
+                    {
+                        "title": "UPS Locations Near You",
+                        "url": "https://www.bing.com/ck/a?!&&p=370852ad696d2226d1ba8685f1957712f7c6550c2a20da5291b5e16ecec886dfJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=2855e742-1e67-6416-0b2b-f0971f6e652b&u=a1aHR0cHM6Ly9sb2NhdGlvbnMudXBzLmNvbS91cy9lbi8&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "UPS Access Point® locations are convenient for customers looking for a quick and simple stop in any neighborhood. Drop off pre …",
+                        "search_engine": "Bing",
+                        "query": "Robotics official announcement",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 7.14,
+                            "event_signal": 25,
+                            "evidence_score": 31.86
+                        }
+                    },
+                    {
+                        "title": "Ara chloroptère — Wikipédia",
+                        "url": "https://www.bing.com/ck/a?!&&p=923a18d13c9188fcc9367ff0f7a1fcca18454a5c90aec30c7e11bf762bf8fe3dJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=1295b4fa-5c07-67b6-0e00-a32f5d1f663a&u=a1aHR0cHM6Ly9mci53aWtpcGVkaWEub3JnL3dpa2kvQXJhX2NobG9yb3B0JUMzJUE4cmU&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "L' Ara chloroptère (Ara chloropterus), parfois dit Ara à ailes vertes, est une espèce de grands oiseaux de la famille des Psittacidae. …",
+                        "search_engine": "Bing",
+                        "query": "\"EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Ara chloroptère - Ara chloropterus - Oiseaux.net",
+                        "url": "https://www.bing.com/ck/a?!&&p=7f765bff0ebaff14dc85cdc48ffcf3bd357cdb9142a2dbc3583c008a0b42d7bfJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=1295b4fa-5c07-67b6-0e00-a32f5d1f663a&u=a1aHR0cHM6Ly93d3cub2lzZWF1eC5uZXQvb2lzZWF1eC9hcmEuY2hsb3JvcHRlcmUuaHRtbA&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "L'Ara chloroptère est endémique du nord et du centre de l'Amérique du Sud. Son aire de distribution est découpée en deux parties …",
+                        "search_engine": "Bing",
+                        "query": "\"EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Ara Chloroptère - Un amour de perroquet",
+                        "url": "https://www.bing.com/ck/a?!&&p=55e6382468b5ffd24158c9beadf867f204ed4303912826a036cee934b4175d67JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=1295b4fa-5c07-67b6-0e00-a32f5d1f663a&u=a1aHR0cHM6Ly93d3cuZWxldmFnZS11bi1hbW91ci1kZS1wZXJyb3F1ZXQuY29tL3Byb2R1Y3QvYXJhLWNobG9yb3B0ZXJlLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Mar 22, 2025 · Le plus grand ara de la famille, vie en maison obligatoire (pas d’appartement). Calme et très doux, il est très apprécié …",
+                        "search_engine": "Bing",
+                        "query": "\"EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Ara Chloroptère : Guide Complet, Soins et Caractère",
+                        "url": "https://www.bing.com/ck/a?!&&p=05e9c6e509e8849816913c4a479aca6387c6e5aaec2691be84cf642243589f2dJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=1295b4fa-5c07-67b6-0e00-a32f5d1f663a&u=a1aHR0cHM6Ly93d3cucGFyYWlzb2RlYXZlcy5jb20vZnIvZXNwZWNpZXMvYXJhLWNobG9yb3B0ZXJlLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "L'ara chloroptère (Ara chloropterus), également connu sous le nom d'ara à ailes vertes ou green-winged macaw en anglais, est l'un …",
+                        "search_engine": "Bing",
+                        "query": "\"EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Ara chloroptère - eBird",
+                        "url": "https://www.bing.com/ck/a?!&&p=89c17a32fc4703d5da3362a751f0b53ba697d70a4978a5dfe38f85c6690cfdcbJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=1295b4fa-5c07-67b6-0e00-a32f5d1f663a&u=a1aHR0cHM6Ly9lYmlyZC5vcmcvc3BlY2llcy9yYWdtYWMxP3NpdGVMYW5ndWFnZT1mcg&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Face blanche à rayures rouges distinctes. On ne pourrait le confondre qu’avec l’Ara rouge, dont les couvertures sus-alaires sont …",
+                        "search_engine": "Bing",
+                        "query": "\"EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Ara Chloroptère - Mode de vie et alimentation",
+                        "url": "https://www.bing.com/ck/a?!&&p=db6d8dc86559c965dbdd0fe0c8230ca6595fb0d8a3dddca615c86ec73c07fc76JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=1295b4fa-5c07-67b6-0e00-a32f5d1f663a&u=a1aHR0cHM6Ly9wYXJjLWFyZ29ubmUtZGVjb3V2ZXJ0ZS5mci9hbmltYXV4L2FyYS1jaGxvcm9wdGVyZQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Le ara chloroptère est l’un des perroquets les plus impressionnants et majestueux au monde. Reconnu pour sa taille imposante, il …",
+                        "search_engine": "Bing",
+                        "query": "\"EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "ForgeGUI - AI Roblox Scripting Tool Feature",
+                        "url": "https://www.bing.com/ck/a?!&&p=a4675e8679852e4d8c6c5ec0f3a4ace8cf49a637014d1ed9107614d672384384JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=1352f027-e7d0-6e75-164a-e7f2e6c86f4c&u=a1aHR0cHM6Ly9kZXZmb3J1bS5yb2Jsb3guY29tL3QvZm9yZ2VndWktYWktcm9ibG94LXNjcmlwdGluZy10b29sLWZlYXR1cmUvNDczNDUzNQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Jul 13, 2026 · Hey Yall devs 👋 ForgeGUI’s AI scripting tool is a Roblox Studio plugin that turns plain-English descriptions into working …",
+                        "search_engine": "Bing",
+                        "query": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "abonnements skype - Communauté Microsoft",
+                        "url": "https://www.bing.com/ck/a?!&&p=83e207e2b3756c1753beb965da2ff2866ddc60ffeb79c059f101fc3dc1253c30JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=03ecd658-c87b-6011-1d01-c18dc97261c2&u=a1aHR0cHM6Ly9hbnN3ZXJzLm1pY3Jvc29mdC5jb20vZnItZnIvc2t5cGUvZm9ydW0vYWxsL2Fib25uZW1lbnRzLXNreXBlLzJjYmZlNTc3LTlkZTQtNDllNy05YjQ5LWJmZmFjYWU3YjExMA&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Bonjour, J'utilise peu skype et je n'avais pas eu de paiement à effectuer jusqu'alors. Existe-t-il une solution gratuite pour des …",
+                        "search_engine": "Bing",
+                        "query": "Robotics FUNDING VALUATION",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Why someone instantly see WhatsApp message? - Lowyat.NET",
+                        "url": "https://www.bing.com/ck/a?!&&p=109cd103f00d75493758699a6d54c1fcc2da6b4217eb6e0da60a15d72b5c2d80JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=03ecd658-c87b-6011-1d01-c18dc97261c2&u=a1aHR0cHM6Ly9mb3J1bS5sb3d5YXQubmV0L3RvcGljLzU1NjgyMDc&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Jun 18, 2026 · My friend said her gf see his WhatsApp message instantly after replied or new message.I just confused, don't …",
+                        "search_engine": "Bing",
+                        "query": "Robotics FUNDING VALUATION",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "verification_rank": 11,
+            "news_title": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+            "normalized_title": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+            "original_opportunity_score": 48.5,
+            "verification_priority": 55.5,
+            "entities": [],
+            "event_types": [
+                "FUNDING",
+                "PRODUCT_LAUNCH"
+            ],
+            "money_signals": [],
+            "verification": {
+                "verification_status": "NEEDS_REVIEW",
+                "source_count": 16,
+                "independent_domains": 1,
+                "primary_sources": 0,
+                "major_news_sources": 0,
+                "strong_sources": 0,
+                "best_evidence_score": 31.67,
+                "confidence": 4.75,
+                "search_failures": [],
+                "sources": [
+                    {
+                        "title": "Amazon Business Login",
+                        "url": "https://www.bing.com/ck/a?!&&p=4b2da3189d9fc8d9a412402e3cb743058c1eb17e8edb3f1bfea404b0dbf7abb7JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=328f5f94-e942-6350-01f0-4841e85a621a&u=a1aHR0cHM6Ly9idXNpbmVzcy5hbWF6b24uY28udWsvZW4vbG9naW4&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Access exclusive deals & bulk discounts! Log in to your Amazon Business account for instant savings on a vast selection of supplies.",
+                        "search_engine": "Bing",
+                        "query": "\"Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 6.67,
+                            "event_signal": 25,
+                            "evidence_score": 31.67
+                        }
+                    },
+                    {
+                        "title": "Orange - Forum - Assistance - Communauté Orange - Livebox",
+                        "url": "https://www.bing.com/ck/a?!&&p=92608bb1424bbb517fc7547c5c95452c1112bf6f33ff7708c820365b7dc95c70JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=11141bb2-7e0e-6cdc-282e-0c677f166de3&u=a1aHR0cHM6Ly9jb21tdW5hdXRlLm9yYW5nZS5mci8&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Trouvez les réponses sur le forum Orange et bénéficiez de l'entraide et des conseils des utilisateurs de services Orange.",
+                        "search_engine": "Bing",
+                        "query": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Accéder à mon mail Orange - Communauté Orange",
+                        "url": "https://www.bing.com/ck/a?!&&p=0129ae5f64f208da27acc6306b68f8c5e427f81499f5540c694ac64c3742eac8JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=11141bb2-7e0e-6cdc-282e-0c677f166de3&u=a1aHR0cHM6Ly9jb21tdW5hdXRlLm9yYW5nZS5mci90NS9XZWJtYWlsLU9yYW5nZS9BY2MlQzMlQTlkZXItJUMzJUEwLW1vbi1tYWlsLU9yYW5nZS90ZC1wLzM2&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Aug 2, 2013 · Voici quelques infos utiles à préciser lorsque vous rencontrez un soucis de messagerie Comment consultez-vous vos …",
+                        "search_engine": "Bing",
+                        "query": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Consultation de ses SMS sur son espace client",
+                        "url": "https://www.bing.com/ck/a?!&&p=c0e45c061cc3b1a503d5d3e17c70d634697620cb9e7b4d041cff3dd28707fdacJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=11141bb2-7e0e-6cdc-282e-0c677f166de3&u=a1aHR0cHM6Ly9jb21tdW5hdXRlLm9yYW5nZS5mci90NS9tZXMtc2VydmljZXMtT3JhbmdlL0NvbnN1bHRhdGlvbi1kZS1zZXMtU01TLXN1ci1zb24tZXNwYWNlLWNsaWVudC90ZC1wLzE1MTA4MjM&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Feb 27, 2018 · Bonjour, Mon smartphone est en panne. J'ai voulu aller consulter mes sms sur le site d'orange. Mais, ce message …",
+                        "search_engine": "Bing",
+                        "query": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Espace client - Communauté Orange",
+                        "url": "https://www.bing.com/ck/a?!&&p=33e7befe271f715616f92ab3bdb6d74cf8b546fac571e1d17faa430655833c24JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=11141bb2-7e0e-6cdc-282e-0c677f166de3&u=a1aHR0cHM6Ly9jb21tdW5hdXRlLm9yYW5nZS5mci90NS9tZXMtc2VydmljZXMtT3JhbmdlL0VzcGFjZS1jbGllbnQvdGQtcC8yODg1NDk1&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Jan 6, 2023 · Bonjour, impossible d accéder à mon espace client , chargement en cours mais rien la mire tourne , je suis sur un …",
+                        "search_engine": "Bing",
+                        "query": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Résolu : Code PUK - Communauté Orange",
+                        "url": "https://www.bing.com/ck/a?!&&p=7f5c61725e5e17b5e42efa8f313816e24a243ba0d99e9eda5b72423574055c0cJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=11141bb2-7e0e-6cdc-282e-0c677f166de3&u=a1aHR0cHM6Ly9jb21tdW5hdXRlLm9yYW5nZS5mci90NS9tb24tdGVsZXBob25lLXBhci1pbnRlcm5ldC1ldC9Db2RlLVBVSy90ZC1wLzk4MDQ1OA&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Jun 1, 2016 · Bonjour ! J'ai acheté un Iphone à une amie et je désirerais obtenir le code PUK qu'elle n'a pas pu me donner. …",
+                        "search_engine": "Bing",
+                        "query": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Mise en place prélèvement automatique sans espace client",
+                        "url": "https://www.bing.com/ck/a?!&&p=c3f8c5cd70732c16b6915adf9867d00345104714a0759d6e8c8ff6fec02db975JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=11141bb2-7e0e-6cdc-282e-0c677f166de3&u=a1aHR0cHM6Ly9jb21tdW5hdXRlLm9yYW5nZS5mci90NS9tb24tdGVsZXBob25lLXBhci1pbnRlcm5ldC1ldC9NaXNlLWVuLXBsYWNlLXByJUMzJUE5bCVDMyVBOHZlbWVudC1hdXRvbWF0aXF1ZS1zYW5zLWVzcGFjZS1jbGllbnQvdGQtcC8yODA3NTI0&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Aug 12, 2022 · Bonjour, Comment mettre en place un prélèvement automatique sans espace client ni adresse email pour une offre …",
+                        "search_engine": "Bing",
+                        "query": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Amazon.co.uk: Low Prices in Electronics, Books, Sports Equipment",
+                        "url": "https://www.bing.com/ck/a?!&&p=242c2ff2748a850ecbd8df275d87217d09b0b75d024f01f6d0c03d10313f06b0JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=328f5f94-e942-6350-01f0-4841e85a621a&u=a1aHR0cHM6Ly93d3cuYW1hem9uLmNvLnVrLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Amazon Currency Converter Payment Methods Help Shop with Points Top Up Your Account Top Up Your Account in Store Let Us …",
+                        "search_engine": "Bing",
+                        "query": "\"Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    },
+                    {
+                        "title": "Your Account - Amazon.co.uk",
+                        "url": "https://www.bing.com/ck/a?!&&p=bbd0d6adcfc7ab7aae10f0f8480ecff4095c90e121ee8f853f418c1f056b2883JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=328f5f94-e942-6350-01f0-4841e85a621a&u=a1aHR0cHM6Ly93d3cuYW1hem9uLmNvLnVrL2dwL2Nzcy9ob21lcGFnZS5odG1s&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Manage your Amazon.co.uk account, track orders, view purchase history, and update payment methods.",
+                        "search_engine": "Bing",
+                        "query": "\"Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    },
+                    {
+                        "title": "Amazon Luna: Gaming Service",
+                        "url": "https://www.bing.com/ck/a?!&&p=50fd9ed013c17e6a2e6ac273ca82686903fbccd4325eb4a9b8504c6fd0b9f9cbJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=328f5f94-e942-6350-01f0-4841e85a621a&u=a1aHR0cHM6Ly9sdW5hLmFtYXpvbi5jby51ay8_Zz1z&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Amazon Luna is a gaming service where you can play a rotating library of games, plus party games with GameNight. No downloads, …",
+                        "search_engine": "Bing",
+                        "query": "\"Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "verification_rank": 12,
+            "news_title": "The 5 Types of AI Investment–and How to Capture Their Value - Harvard Business Review",
+            "normalized_title": "The 5 Types of AI Investment–and How to Capture Their Value",
+            "original_opportunity_score": 53.5,
+            "verification_priority": 60.5,
+            "entities": [],
+            "event_types": [
+                "FUNDING"
+            ],
+            "money_signals": [],
+            "verification": {
+                "verification_status": "NEEDS_REVIEW",
+                "source_count": 11,
+                "independent_domains": 1,
+                "primary_sources": 0,
+                "major_news_sources": 0,
+                "strong_sources": 0,
+                "best_evidence_score": 30.6,
+                "confidence": 4.59,
+                "search_failures": [],
+                "sources": [
+                    {
+                        "title": "Google Tradutor",
+                        "url": "https://www.bing.com/ck/a?!&&p=d35daaf8050ca5c1f0e6af00ba5a1b0721f5a29a557d5e42a5548cb9823e0212JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=22504136-9515-64c3-0ea9-56e3941c6515&u=a1aHR0cHM6Ly90cmFuc2xhdGUuZ29vZ2xlLnB0Lw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "O Google Tradutor traduz palavras, frases e páginas da web instantaneamente entre mais de 100 idiomas de forma gratuita.",
+                        "search_engine": "Bing",
+                        "query": "\"The 5 Types of AI Investment–and How to Capture Their Value\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Google Tradutor",
+                        "url": "https://www.bing.com/ck/a?!&&p=320c2fef78905136c59314d5297e0d8ffd7b85ba44f3e36d833b49796cd784f1JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=22504136-9515-64c3-0ea9-56e3941c6515&u=a1aHR0cHM6Ly90cmFuc2xhdGUuZ29vZ2xlLnB0L2RldGFpbHM&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "É necessário o texto de partida para obter informações de tradução adicionais",
+                        "search_engine": "Bing",
+                        "query": "\"The 5 Types of AI Investment–and How to Capture Their Value\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Google Tradutor",
+                        "url": "https://www.bing.com/ck/a?!&&p=ab05a38338f10f61c77a17d5906d5a286cf0fe7b0a3b5f9f8b59c86c6ff1b7ecJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=22504136-9515-64c3-0ea9-56e3941c6515&u=a1aHR0cHM6Ly90cmFuc2xhdGUuZ29vZ2xlLnB0L20&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Traduzir Detetar idioma → Português (Portugal) Página inicial do Google Enviar feedback e opiniões Privacidade e Termos Mudar …",
+                        "search_engine": "Bing",
+                        "query": "\"The 5 Types of AI Investment–and How to Capture Their Value\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    },
+                    {
+                        "title": "5 - Wikipedia",
+                        "url": "https://www.bing.com/ck/a?!&&p=4cadcaedc6e2c1ce3c208043f4b29c18207c73ed5c7e2f13dfd49129c4033c38JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=3bd8531c-c0f7-6df2-10c3-44c9c1ef6c16&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvNQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "5 (five) is a number, numeral and digit. It is the natural number, and cardinal number, following 4 and preceding 6, and is a prime …",
+                        "search_engine": "Bing",
+                        "query": "The 5 Types of AI Investment–and How to Capture Their Value",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    },
+                    {
+                        "title": "37 Amazing Facts About The Number 5 - Kidadl",
+                        "url": "https://www.bing.com/ck/a?!&&p=643fe28d43743ad08cc8ee9e3d0e5441a4a65f4e2de6bedd421ac2905fc0855eJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=3bd8531c-c0f7-6df2-10c3-44c9c1ef6c16&u=a1aHR0cHM6Ly9raWRhZGwuY29tL2ZhY3RzL21hdGgtc2NpZW5jZS9mYWN0cy1hYm91dC10aGUtbnVtYmVyLTU&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Mar 11, 2024 · Curious about some unique facts about the number 5? Dive into an array of characteristics, from its prime status to its …",
+                        "search_engine": "Bing",
+                        "query": "The 5 Types of AI Investment–and How to Capture Their Value",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    },
+                    {
+                        "title": "5th Class All Subject Books 2026 - ilmkidunya",
+                        "url": "https://www.bing.com/ck/a?!&&p=78262dcb8bc2b4c058b4082b9ec46a6e95599596186ef265766ae9d5c10dc980JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=3bd8531c-c0f7-6df2-10c3-44c9c1ef6c16&u=a1aHR0cHM6Ly93d3cuaWxta2lkdW55YS5jb20vNXRoLWNsYXNzLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Mar 31, 2026 · Punjab Education Commission is one of Pakistan's most popular educational boards, with the most students. The …",
+                        "search_engine": "Bing",
+                        "query": "The 5 Types of AI Investment–and How to Capture Their Value",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    },
+                    {
+                        "title": "Welcome to Punjab Portal | Punjab Portal",
+                        "url": "https://www.bing.com/ck/a?!&&p=23cb6c6148ec914b6f92ed074f47b2f9fab95f4a80b34ec30bb34caa1b350ff9JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=3bd8531c-c0f7-6df2-10c3-44c9c1ef6c16&u=a1aHR0cHM6Ly9wdW5qYWIuZ292LnBrLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Aug 6, 2026 · The Punjab Government met with a senior delegation from the Japan International Cooperation Agency (JICA), led by …",
+                        "search_engine": "Bing",
+                        "query": "The 5 Types of AI Investment–and How to Capture Their Value",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    },
+                    {
+                        "title": "Punjab Education Commission 5th Class, Primary, Grade 5 , Fifth Past ...",
+                        "url": "https://www.bing.com/ck/a?!&&p=6ed613585bdd64bc4655edc21e7bdb7de5104c0c8ffc38a3c594541c239a9447JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=3bd8531c-c0f7-6df2-10c3-44c9c1ef6c16&u=a1aHR0cHM6Ly9wZWMucmVzdWx0LnBrL3Bhc3RwYXBlci81dGgtY2xhc3Mv&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Punjab Education Commission past paper 2026 and previous years of class 5th, Fifth, Grade 5, Primary. Download annual and …",
+                        "search_engine": "Bing",
+                        "query": "The 5 Types of AI Investment–and How to Capture Their Value",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    },
+                    {
+                        "title": "5 ( number ) - Simple English Wikipedia , the free encyclopedia",
+                        "url": "https://www.bing.com/ck/a?!&&p=d4973da16135ec220e7c6c5fae8009f054dbb5935695732441566a83840b9d00JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=3bd8531c-c0f7-6df2-10c3-44c9c1ef6c16&u=a1aHR0cHM6Ly9zaW1wbGUud2lraXBlZGlhLm9yZy93aWtpLzVfKG51bWJlcik&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Five is the third prime number, after two and three, and before seven. The number five is also an odd number. Most people have five …",
+                        "search_engine": "Bing",
+                        "query": "The 5 Types of AI Investment–and How to Capture Their Value",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    },
+                    {
+                        "title": "5th Class Result 2026 Result.pk",
+                        "url": "https://www.bing.com/ck/a?!&&p=1bd1beecbb11e24eee21de6ee8ed06af8fb8b2382c8a9ac9e4d0b4122e3daed2JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=3bd8531c-c0f7-6df2-10c3-44c9c1ef6c16&u=a1aHR0cHM6Ly93d3cucmVzdWx0LnBrLzV0aC1jbGFzcy1yZXN1bHQuaHRtbA&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Federal board students can check their result online here soon after the release. 5th class result 2026 is announed by Punjab …",
+                        "search_engine": "Bing",
+                        "query": "The 5 Types of AI Investment–and How to Capture Their Value",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "verification_rank": 13,
+            "news_title": "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend - Yahoo Finance",
+            "normalized_title": "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend",
+            "original_opportunity_score": 49.7,
+            "verification_priority": 49.7,
+            "entities": [],
+            "event_types": [
+                "PRODUCT_LAUNCH",
+                "COMPANY_LAUNCH"
+            ],
+            "money_signals": [],
+            "verification": {
+                "verification_status": "NEEDS_REVIEW",
+                "source_count": 16,
+                "independent_domains": 1,
+                "primary_sources": 0,
+                "major_news_sources": 0,
+                "strong_sources": 0,
+                "best_evidence_score": 30.6,
+                "confidence": 4.59,
+                "search_failures": [],
+                "sources": [
+                    {
+                        "title": "Latest Urdu News, Breaking News - تازہ ترین Daily Pakistan",
+                        "url": "https://www.bing.com/ck/a?!&&p=7b0e78aa802694d136c2eab30b6d5c9b62283979563e0fafa8469428fa96a6d3JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=2745d4fd-691d-6f04-2921-c32868146e9b&u=a1aHR0cHM6Ly9kYWlseXBha2lzdGFuLmNvbS5way9sYXRlc3Q&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Latest News & Breaking News in Urdu - تازہ ترین Daily Pakistan",
+                        "search_engine": "Bing",
+                        "query": "\"New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Google News - Headlines",
+                        "url": "https://www.bing.com/ck/a?!&&p=e63eb16a8293d6a165604367402f76e94b1dbdce5ef6f15c903be3dd8322384fJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=2745d4fd-691d-6f04-2921-c32868146e9b&u=a1aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vdG9waWNzL0NBQXFKZ2dLSWlCRFFrRlRSV2R2U1V3eU1IWk5SRlp4WVVkalUwRnRVbXhIWjBwRlVsTm5RVkFC&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Supreme Court blocks sweeping mail ballot restrictions for midterm elections 1 hour ago By Justin Jouvenal, Patrick Marley & Mark …",
+                        "search_engine": "Bing",
+                        "query": "\"New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Latest Urdu News, Breaking News - تازہ ترین Daily Pakistan",
+                        "url": "https://www.bing.com/ck/a?!&&p=a83ba741191a7884bca38bf0058e6d10f206f0ad93b03e100c58eea3784dbd96JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=1022257c-34d6-635e-2eda-32a935df6295&u=a1aHR0cHM6Ly9kYWlseXBha2lzdGFuLmNvbS5way9sYXRlc3Q&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Latest News & Breaking News in Urdu - تازہ ترین Daily Pakistan",
+                        "search_engine": "Bing",
+                        "query": "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Google News - Headlines",
+                        "url": "https://www.bing.com/ck/a?!&&p=584960161ed3812320b2b9388cb3cbdaf546a44c4485c48d8ebd04809cf2b3a3JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=1022257c-34d6-635e-2eda-32a935df6295&u=a1aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vdG9waWNzL0NBQXFKZ2dLSWlCRFFrRlRSV2R2U1V3eU1IWk5SRlp4WVVkalUwRnRVbXhIWjBwRlVsTm5RVkFC&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Supreme Court blocks sweeping mail ballot restrictions for midterm elections 1 hour ago By Justin Jouvenal, Patrick Marley & Mark …",
+                        "search_engine": "Bing",
+                        "query": "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Google News",
+                        "url": "https://www.bing.com/ck/a?!&&p=6e6f63bd5a429da56d07ae1d8c34665a7d2e273430c96807b779f38739b7ebf5JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=2745d4fd-691d-6f04-2921-c32868146e9b&u=a1aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20v&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Kennedy Center board to propose new options for honoring Trump, according to court filing 8 hours ago See more",
+                        "search_engine": "Bing",
+                        "query": "\"New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    },
+                    {
+                        "title": "YouTube - YouTube",
+                        "url": "https://www.bing.com/ck/a?!&&p=8f33de5171b9aa792eb4eef0c7ecab7e444e5f8cc6a44636f941ee34725317b6JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=2745d4fd-691d-6f04-2921-c32868146e9b&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20veW91dHViZS9uZXc&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "YouTube's official YouTube channel You found us. Welcome to the official YouTube channel – a home for the biggest moments, the …",
+                        "search_engine": "Bing",
+                        "query": "\"New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    },
+                    {
+                        "title": "Latest - DAWN.COM",
+                        "url": "https://www.bing.com/ck/a?!&&p=ace25a834c517fec15a86be2523c5003653336afed6dd709d1e713a5f64dd068JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=2745d4fd-691d-6f04-2921-c32868146e9b&u=a1aHR0cHM6Ly93d3cuZGF3bi5jb20vbGF0ZXN0LW5ld3M&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Pakistan’s most trusted outlet for the breaking, latest and top news across the country and the world.",
+                        "search_engine": "Bing",
+                        "query": "\"New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    },
+                    {
+                        "title": "Home - DAWN.COM",
+                        "url": "https://www.bing.com/ck/a?!&&p=ca88ba64b7223e17bf84fe37bbfe01dbffbf9fb65d23c174c5e4cfec96bb96daJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=2745d4fd-691d-6f04-2921-c32868146e9b&u=a1aHR0cHM6Ly93d3cuZGF3bi5jb20vJg&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Pakistan’s most trusted outlet for the breaking, latest and top news across the country and the world.",
+                        "search_engine": "Bing",
+                        "query": "\"New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    },
+                    {
+                        "title": "The Current - Latest Breaking News, Pakistan, and World News",
+                        "url": "https://www.bing.com/ck/a?!&&p=340cc96ed5f91d18f342ccc682d5b4077f2d3282a57580970967d74ee44e4e93JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=2745d4fd-691d-6f04-2921-c32868146e9b&u=a1aHR0cHM6Ly90aGVjdXJyZW50LnBrLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Get real-time updates, breaking news, and top stories from Pakistan and beyond. Stay informed with The Current, your source for …",
+                        "search_engine": "Bing",
+                        "query": "\"New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    },
+                    {
+                        "title": "Fox News - Breaking News Updates | Latest News Headlines | Photos ...",
+                        "url": "https://www.bing.com/ck/a?!&&p=5a09feedafb6146a32510cc5f0d02810b898c2a4467bb3a1dcbcaa5c4c1456deJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=2745d4fd-691d-6f04-2921-c32868146e9b&u=a1aHR0cHM6Ly93d3cuZm94bmV3cy5jb20vP21zb2NraWQ9Mjc0NWQ0ZmQ2OTFkNmYwNDI5MjFjMzI4NjgxNDZlOWI&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Judge Adam Levy previews his ‘nitty-gritty’ new show – and how his style compares to his mom Judge Judy",
+                        "search_engine": "Bing",
+                        "query": "\"New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "verification_rank": 14,
+            "news_title": "Six breakthrough business models reshaping global growth - McKinsey & Company",
+            "normalized_title": "Six breakthrough business models reshaping global growth",
+            "original_opportunity_score": 45.16,
+            "verification_priority": 49.16,
+            "entities": [],
+            "event_types": [
+                "BUSINESS_STRATEGY"
+            ],
+            "money_signals": [],
+            "verification": {
+                "verification_status": "NEEDS_REVIEW",
+                "source_count": 16,
+                "independent_domains": 1,
+                "primary_sources": 0,
+                "major_news_sources": 0,
+                "strong_sources": 0,
+                "best_evidence_score": 30.6,
+                "confidence": 4.59,
+                "search_failures": [],
+                "sources": [
+                    {
+                        "title": "Gametwist - Jeux en ligne - CommentCaMarche",
+                        "url": "https://www.bing.com/ck/a?!&&p=839713f18cc10b6dbc2b27bfb2130283766f8d276ff1dd6ee1299edbd8916267JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=1f4e43ce-7f39-6632-1630-541b7e216769&u=a1aHR0cHM6Ly9mb3J1bXMuY29tbWVudGNhbWFyY2hlLm5ldC9mb3J1bS9hZmZpY2gtMjk1MTM4NTEtZ2FtZXR3aXN0&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Bonjour, j'ai mis java à jour et depuis je ne peux plus jouer sur gametwist paramètres bloqués? Configuration: Windows 7 / Firefox …",
+                        "search_engine": "Bing",
+                        "query": "\"Six breakthrough business models reshaping global growth\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Problèmes avec le nouveau site de GameTwist - beloter.com",
+                        "url": "https://www.bing.com/ck/a?!&&p=579388088defb02bde435417227a48ceaacfc797420635f0fd6c45b1f0006753JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=1f4e43ce-7f39-6632-1630-541b7e216769&u=a1aHR0cDovL3d3dy5iZWxvdGVyLmNvbS85MzMvcHJvYmwlQzMlQThtZXMtYXZlYy1sZS1ub3V2ZWF1LXNpdGUtZGUtZ2FtZXR3aXN0P3N0YXJ0PTEwMA&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Problèmes avec le nouveau site de GameTwist Je n'aime pas du tout cette nouvelle présentation, de plus : Impossible de rentrer …",
+                        "search_engine": "Bing",
+                        "query": "\"Six breakthrough business models reshaping global growth\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Gametwist - Jeux en ligne",
+                        "url": "https://www.bing.com/ck/a?!&&p=9be7ae74e35a78f21745aba78bf534c796e84344ea838d3d631728d060e44717JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=1f4e43ce-7f39-6632-1630-541b7e216769&u=a1aHR0cHM6Ly9mb3J1bXMuY29tbWVudGNhbWFyY2hlLm5ldC9mb3J1bS9hZmZpY2gtMzQ4MjE5ODEtZ2FtZXR3aXN0&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Aug 26, 2017 · Gametwist danimang - Modifié le 26 août 2017 à 14:51 piquesous - 26 août 2017 à 15:09 j ai 1probleme pour jouer a …",
+                        "search_engine": "Bing",
+                        "query": "\"Six breakthrough business models reshaping global growth\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "GitHub - 0xk1h0/ChatGPT_DAN: ChatGPT DAN, Jailbreaks prompt",
+                        "url": "https://www.bing.com/ck/a?!&&p=7430c1dd904f0089978efd8fd16c66398cbf72eb9ba1d7d030032bb7e4924163JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=121346fa-766d-68ef-017f-512f776469fa&u=a1aHR0cHM6Ly9naXRodWIuY29tLzB4azFoMC9DaGF0R1BUX0RBTg&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "ChatGPT DAN, Jailbreaks prompt. Contribute to 0xk1h0/ChatGPT_DAN development by creating an account on GitHub.",
+                        "search_engine": "Bing",
+                        "query": "Six breakthrough business models reshaping global growth",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "GitHub Copilotでサポートされている AI モデル - GitHubドキュメント",
+                        "url": "https://www.bing.com/ck/a?!&&p=6a14b2ba50d886233b6fe30178eb615c3cf58116fbbc5ae742d4cbdbe688afedJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=121346fa-766d-68ef-017f-512f776469fa&u=a1aHR0cHM6Ly9kb2NzLmdpdGh1Yi5jb20vamEvY29waWxvdC9yZWZlcmVuY2UvYWktbW9kZWxzL3N1cHBvcnRlZC1tb2RlbHM&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "メモ Visual Studio Codeでは、Copilot サブスクリプションで既定で使用できるモデルよりも多くのモデルを追加できます。 …",
+                        "search_engine": "Bing",
+                        "query": "Six breakthrough business models reshaping global growth",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "GitHub - RVC-Boss/GPT-SoVITS: 1 min voice data can also be used …",
+                        "url": "https://www.bing.com/ck/a?!&&p=e18763177a9f8d1db0811a8000afd8edc18dad1ee1ec546c728dbda8d4c0c943JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=121346fa-766d-68ef-017f-512f776469fa&u=a1aHR0cHM6Ly9naXRodWIuY29tL1JWQy1Cb3NzL0dQVC1Tb1ZJVFM&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "1 min voice data can also be used to train a good TTS model! (few shot voice cloning) - RVC-Boss/GPT-SoVITS",
+                        "search_engine": "Bing",
+                        "query": "Six breakthrough business models reshaping global growth",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Top 16+ Chat AI tiếng Việt miễn phí, tốt nhất 2026 - CellphoneS",
+                        "url": "https://www.bing.com/ck/a?!&&p=a89c8aee19d8a210aca60cbc132bf0b7321a95c12df5c2f4f75e7f0f05bfe1acJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=121346fa-766d-68ef-017f-512f776469fa&u=a1aHR0cHM6Ly9jZWxscGhvbmVzLmNvbS52bi9zZm9ydW0vdG9wLXBoYW4tbWVtLWNoYXQtYWktdG90LW5oYXQ&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Feb 9, 2026 · Top các phần mềm chat AI tiếng Việt tốt và được nhiều người sử dụng nhất 2026, phần mềm chatbot AI online đem …",
+                        "search_engine": "Bing",
+                        "query": "Six breakthrough business models reshaping global growth",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Plans for GitHub Copilot - GitHub Enterprise Cloud Docs",
+                        "url": "https://www.bing.com/ck/a?!&&p=0b6184263858ddb3de884a0dae60575d0dabf3babee92ab3ccf7e39fb0fd8f42JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=121346fa-766d-68ef-017f-512f776469fa&u=a1aHR0cHM6Ly9kb2NzLmdpdGh1Yi5jb20vZW4vZW50ZXJwcmlzZS1jbG91ZEBsYXRlc3QvY29waWxvdC9nZXQtc3RhcnRlZC9wbGFucw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Copilot Chat features available include: Copilot Chat in IDEs Inline chat Slash commands Copilot Chat in GitHub Mobile Copilot Chat …",
+                        "search_engine": "Bing",
+                        "query": "Six breakthrough business models reshaping global growth",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "不是说chat gpt是免费的吗，怎么只能免费问一次? - 知乎",
+                        "url": "https://www.bing.com/ck/a?!&&p=00810e780a3c9c7259888c1459d9c10649c9253fff007bfa5378b83465271fd9JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=121346fa-766d-68ef-017f-512f776469fa&u=a1aHR0cHM6Ly93d3cuemhpaHUuY29tL3F1ZXN0aW9uLzYwNjc1MDc1OA&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "后来自己注册gpt账号，能免费使用GPT-3.5，每月20刀的Gpt-4还是不大舍得去搞，3.5基本也够用了，搭配chatpdf等其他AI工具，用 …",
+                        "search_engine": "Bing",
+                        "query": "Six breakthrough business models reshaping global growth",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Gametwist: confirmation de pseudo - Loisirs / Divertissements",
+                        "url": "https://www.bing.com/ck/a?!&&p=03a4ec77f0ad23a0edacf7e8a078c91573490660b3d4060812dd2fe29bf925b0JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=1f4e43ce-7f39-6632-1630-541b7e216769&u=a1aHR0cHM6Ly9mb3J1bXMuY29tbWVudGNhbWFyY2hlLm5ldC9mb3J1bS9hZmZpY2gtMTU5OTI3NzctZ2FtZXR3aXN0LWNvbmZpcm1hdGlvbi1kZS1wc2V1ZG8&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Jan 4, 2010 · Gametwist: confirmation de pseudo jerome5252- paradis1822 Messages postés1StatutMembre- 29 juin 2014 à 11:29 …",
+                        "search_engine": "Bing",
+                        "query": "\"Six breakthrough business models reshaping global growth\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "verification_rank": 15,
+            "news_title": "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage - businesswire.com",
+            "normalized_title": "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage",
+            "original_opportunity_score": 29.7,
+            "verification_priority": 37.7,
+            "entities": [
+                "Faraday Future",
+                "Robotics"
+            ],
+            "event_types": [
+                "PRODUCT_LAUNCH",
+                "REGULATION",
+                "ROBOTICS"
+            ],
+            "money_signals": [],
+            "verification": {
+                "verification_status": "NEEDS_REVIEW",
+                "source_count": 33,
+                "independent_domains": 1,
+                "primary_sources": 0,
+                "major_news_sources": 0,
+                "strong_sources": 0,
+                "best_evidence_score": 30.6,
+                "confidence": 4.59,
+                "search_failures": [],
+                "sources": [
+                    {
+                        "title": "Play Chess Online Against the Computer - Chess.com",
+                        "url": "https://www.bing.com/ck/a?!&&p=824dcf55c378749075ce2871e708aef9ad574c017adaf63181a1875004fe32c8JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=02625410-08e8-6d14-2d79-43c509f06c9d&u=a1aHR0cHM6Ly93d3cuY2hlc3MuY29tL3BsYXkvY29tcHV0ZXI&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Play chess vs. computer opponents of all skill levels. Practice with coach bots or take on a roster of unique characters with new …",
+                        "search_engine": "Bing",
+                        "query": "\"Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Released – the Office Customization Tool | Microsoft Community Hub",
+                        "url": "https://www.bing.com/ck/a?!&&p=d114d9311e8063eb88afeed09e37cc064f426378d4f04d4626e45e7c176c579bJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=315d07ff-c2a0-672f-355c-102ac3b866b8&u=a1aHR0cHM6Ly90ZWNoY29tbXVuaXR5Lm1pY3Jvc29mdC5jb20vZGlzY3Vzc2lvbnMvZGVwbG95bWVudG5ldHdvcmtpbmcvcmVsZWFzZWQtJUUyJTgwJTkzLXRoZS1vZmZpY2UtY3VzdG9taXphdGlvbi10b29sLzI4MDM1Mg&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Oct 30, 2018 · Today, the Office engineering team is announcing the general availability of the Office Customization Tool. With this …",
+                        "search_engine": "Bing",
+                        "query": "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Detailed customized installation for Office 2019 possible?",
+                        "url": "https://www.bing.com/ck/a?!&&p=7279938cdd78b35ed4dfaf08af61bb2112edcab6b1873341c194df9dc85a5e53JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=315d07ff-c2a0-672f-355c-102ac3b866b8&u=a1aHR0cHM6Ly93d3cudGVuZm9ydW1zLmNvbS9taWNyb3NvZnQtb2ZmaWNlLTM2NS8xMjE0OTEtZGV0YWlsZWQtY3VzdG9taXplZC1pbnN0YWxsYXRpb24tb2ZmaWNlLTIwMTktcG9zc2libGUuaHRtbA&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Nov 12, 2018 · There is luckily an Office Customization Tool that makes customization possible for Office 2019 as well. However, it …",
+                        "search_engine": "Bing",
+                        "query": "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Criar uma Conta do Google para o Gmail",
+                        "url": "https://www.bing.com/ck/a?!&&p=62ae48bfff582c4c86918e311bdec46d328cc2edf6ffbb26d170a558631736f7JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=3391101a-89f0-6e33-0e5f-07cf88e86f2a&u=a1aHR0cHM6Ly9zdXBwb3J0Lmdvb2dsZS5jb20vbWFpbC9hbnN3ZXIvNTYyNTY_aGw9cHQtQlI&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Importante: antes de criar uma nova Conta do Google, saia da conta atual. Saiba como sair do Gmail. No dispositivo, acesse a …",
+                        "search_engine": "Bing",
+                        "query": "Faraday Future PRODUCT_LAUNCH REGULATION",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Gmail にログインする - パソコン - Gmail ヘルプ",
+                        "url": "https://www.bing.com/ck/a?!&&p=5ae2bf379239311bfc5e77c259f7fb8a39935a5f3214a6a1c84bbf767d19f162JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=3391101a-89f0-6e33-0e5f-07cf88e86f2a&u=a1aHR0cHM6Ly9zdXBwb3J0Lmdvb2dsZS5jb20vbWFpbC9hbnN3ZXIvODQ5ND9obD1qYSZjbz1HRU5JRS5QbGF0Zm9ybSUzRERlc2t0b3A&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "パソコンで Gmail にアクセスします。 Google アカウントのメールアドレスまたは電話番号と、パスワードを入力します。 情報が …",
+                        "search_engine": "Bing",
+                        "query": "Faraday Future PRODUCT_LAUNCH REGULATION",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "node.js - npm install hangs - Stack Overflow",
+                        "url": "https://www.bing.com/ck/a?!&&p=763b1b9659f14559c64f307ae43cb39d307feea156b234f1b0014c8989767debJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=3391101a-89f0-6e33-0e5f-07cf88e86f2a&u=a1aHR0cHM6Ly9zdGFja292ZXJmbG93LmNvbS9xdWVzdGlvbnMvMTY4NzM5NzMvbnBtLWluc3RhbGwtaGFuZ3M&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Jun 1, 2013 · npm cache clear --force has fixed this issue for me in the past. Furthermore, when running npm install on an air-gapped …",
+                        "search_engine": "Bing",
+                        "query": "Faraday Future PRODUCT_LAUNCH REGULATION",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Fazer login no Gmail - Computador - Ajuda do Gmail",
+                        "url": "https://www.bing.com/ck/a?!&&p=d227af2c3bcaaaf0f1591759716b819abdadd181816121b7f1407793f36fa152JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=3391101a-89f0-6e33-0e5f-07cf88e86f2a&u=a1aHR0cHM6Ly9zdXBwb3J0Lmdvb2dsZS5jb20vbWFpbC9hbnN3ZXIvODQ5ND9obD1wdC1iciZjbz1HRU5JRS5QbGF0Zm9ybSUzRERlc2t0b3A&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Fazer login no Gmail Dica: se você fizer login em um computador público, não se esqueça de sair do Gmail antes de sair do …",
+                        "search_engine": "Bing",
+                        "query": "Faraday Future PRODUCT_LAUNCH REGULATION",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Sign in to Gmail - Computer - Gmail Help - Google Help",
+                        "url": "https://www.bing.com/ck/a?!&&p=93592cf2fe8463c2cea24401d51e01ce41eda3f515bcaf85e96728d81ce09b6cJmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=3391101a-89f0-6e33-0e5f-07cf88e86f2a&u=a1aHR0cHM6Ly9zdXBwb3J0Lmdvb2dsZS5jb20vbWFpbC9hbnN3ZXIvODQ5ND9obD1lbiZjbz1HRU5JRS5QbGF0Zm9ybSUzRERlc2t0b3A&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Sign in to Gmail Tip: If you sign in to a public computer, make sure to sign out before you leave the computer. Learn how to sign in …",
+                        "search_engine": "Bing",
+                        "query": "Faraday Future PRODUCT_LAUNCH REGULATION",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 33,
+                            "evidence_score": 30.6
+                        }
+                    },
+                    {
+                        "title": "Custom install or change Microsoft Office with Office Deployment Tool",
+                        "url": "https://www.bing.com/ck/a?!&&p=ef9df1ac5472d8699717af1e180321ec292fdbd1cfa43e5c17782c6f773927f0JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=315d07ff-c2a0-672f-355c-102ac3b866b8&u=a1aHR0cHM6Ly93d3cudGVuZm9ydW1zLmNvbS90dXRvcmlhbHMvMTIzMjMzLWN1c3RvbS1pbnN0YWxsLWNoYW5nZS1taWNyb3NvZnQtb2ZmaWNlLW9mZmljZS1kZXBsb3ltZW50LXRvb2wuaHRtbA&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Aug 27, 2019 · How to use Office Deployment Tool to custom install Microsoft Office 365, or change existing Office installation.",
+                        "search_engine": "Bing",
+                        "query": "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 3.33,
+                            "event_signal": 25,
+                            "evidence_score": 30.33
+                        }
+                    },
+                    {
+                        "title": "Chess.com - Play Chess Online - Free Games",
+                        "url": "https://www.bing.com/ck/a?!&&p=00bc6c8e56f23cd5eed5191fe4669d5f527f6c10c479d7ba6ff50678080804b3JmltdHM9MTc4OTQzMDQwMA&ptn=3&ver=2&hsh=4&fclid=02625410-08e8-6d14-2d79-43c509f06c9d&u=a1aHR0cHM6Ly93d3cuY2hlc3MuY29tLw&ntb=1",
+                        "domain": "bing.com",
+                        "snippet": "Play chess online for free on Chess.com with over 250 million members from around the world. Have fun playing with friends or …",
+                        "search_engine": "Bing",
+                        "query": "\"Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage\"",
+                        "source_type": "OTHER",
+                        "signals": {
+                            "credibility": 60,
+                            "title_similarity": 0.0,
+                            "event_signal": 25,
+                            "evidence_score": 29.0
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

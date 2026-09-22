@@ -1,0 +1,1308 @@
+{
+    "generated_at": "2026-09-18T15:27:26.829036",
+    "engine": "Web Evidence Collector",
+    "version": "4.0",
+    "source_queue": "verified_story_research_queue.json",
+    "total_stories": 15,
+    "stories": [
+        {
+            "research_id": "VR-001",
+            "verification_rank": 1,
+            "story": {
+                "news_title": "European AI startups are valued at just one-eighth of their US peers - Tech Funding News",
+                "normalized_title": "European AI startups are valued at just one-eighth of their US peers",
+                "original_opportunity_score": 56.0,
+                "verification_priority": 71.0
+            },
+            "entities": [
+                "AI startups"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION"
+            ],
+            "search_queries": [
+                "\"European AI startups are valued at just one-eighth of their US peers\"",
+                "European AI startups are valued at just one-eighth of their US peers",
+                "AI startups FUNDING VALUATION",
+                "AI startups funding valuation revenue",
+                "AI startups official announcement"
+            ],
+            "source_summary": {
+                "search_results": 49,
+                "publisher_urls": 1,
+                "fetched_articles": 1,
+                "primary_sources": 0,
+                "independent_sources": 0,
+                "other_sources": 1
+            },
+            "collection_status": "OTHER_SOURCE_COVERAGE",
+            "sources": [
+                {
+                    "rss_title": "European AI startups are valued at just one-eighth of their US peers - Tech Funding News",
+                    "google_news_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTkZHVklCbExKYXhIV0hMOUQ4dWtlSEN4RFFMVHZ6WFBxalUtWWxzdl8zUjR3SGt1T2NhUWN3NDJiSHN6UzBqUEszU3l5Z0RfZlBTdXA3N3ktQUFCREVnWm1YQW9PeGRCUXQzYU92cHNTVHlia3lOSk54QlF2SWRtNTlSM2FaVURWclNtdg?oc=5",
+                    "published": "Tue, 15 Sep 2026 06:02:30 GMT",
+                    "rss_source": "Tech Funding News",
+                    "url": "https://www.google-analytics.com/analytics.js",
+                    "domain": "google-analytics.com",
+                    "source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "Tech Funding News",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "Tech Funding News",
+                        "domain": "google-analytics.com"
+                    },
+                    "source_type": "OTHER",
+                    "source_name": "Tech Funding News",
+                    "metadata": {
+                        "fetch_status": "SUCCESS",
+                        "final_url": "https://www.google-analytics.com/analytics.js",
+                        "title": "",
+                        "description": "",
+                        "published_date": "",
+                        "author": "",
+                        "text_excerpt": ""
+                    },
+                    "final_url": "https://www.google-analytics.com/analytics.js",
+                    "final_domain": "google-analytics.com",
+                    "final_source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "Tech Funding News",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "Tech Funding News",
+                        "domain": "google-analytics.com"
+                    },
+                    "final_source_type": "OTHER",
+                    "final_source_name": "Tech Funding News"
+                }
+            ],
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "EVIDENCE_COLLECTED_NOT_VERIFIED"
+            }
+        },
+        {
+            "research_id": "VR-002",
+            "verification_rank": 2,
+            "story": {
+                "news_title": "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia - Gadget Review",
+                "normalized_title": "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia",
+                "original_opportunity_score": 56.06,
+                "verification_priority": 68.06
+            },
+            "entities": [
+                "NVIDIA"
+            ],
+            "event_types": [
+                "BUSINESS_STRATEGY"
+            ],
+            "search_queries": [
+                "\"Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia\"",
+                "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia",
+                "NVIDIA BUSINESS_STRATEGY",
+                "NVIDIA funding valuation revenue",
+                "NVIDIA official announcement"
+            ],
+            "source_summary": {
+                "search_results": 27,
+                "publisher_urls": 1,
+                "fetched_articles": 1,
+                "primary_sources": 0,
+                "independent_sources": 1,
+                "other_sources": 0
+            },
+            "collection_status": "PARTIAL_SOURCE_COVERAGE",
+            "sources": [
+                {
+                    "rss_title": "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia - Yahoo Finance",
+                    "google_news_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWcxMWptaE0tRUtzOFBiUS1lT0sxQXJqTFpaUWc3WjJwQlBIeGMzcnNjRTVsREMwZzdiUEoxRklXZTZDTkVYeE1TYWRwZmRGVmJpaVpGZHdRXzhXSllONEJRaG1OM0ZDOHZoclp2ZDZSdVFQcVg1Z0MwalVITGVxSXNBZERGWmVMUzI0SmFoSFFybVNSNlFlQWlOUWs?oc=5",
+                    "published": "Wed, 20 May 2026 07:00:00 GMT",
+                    "rss_source": "Yahoo Finance",
+                    "url": "https://www.google-analytics.com/analytics.js",
+                    "domain": "google-analytics.com",
+                    "source_identification": {
+                        "source_type": "INDEPENDENT",
+                        "source_key": "yahoo finance",
+                        "source_name": "Yahoo Finance",
+                        "match_method": "RSS_SOURCE",
+                        "rss_source": "Yahoo Finance",
+                        "domain": "google-analytics.com",
+                        "domain_match": false
+                    },
+                    "source_type": "INDEPENDENT",
+                    "source_name": "Yahoo Finance",
+                    "metadata": {
+                        "fetch_status": "SUCCESS",
+                        "final_url": "https://www.google-analytics.com/analytics.js",
+                        "title": "",
+                        "description": "",
+                        "published_date": "",
+                        "author": "",
+                        "text_excerpt": ""
+                    },
+                    "final_url": "https://www.google-analytics.com/analytics.js",
+                    "final_domain": "google-analytics.com",
+                    "final_source_identification": {
+                        "source_type": "INDEPENDENT",
+                        "source_key": "yahoo finance",
+                        "source_name": "Yahoo Finance",
+                        "match_method": "RSS_SOURCE",
+                        "rss_source": "Yahoo Finance",
+                        "domain": "google-analytics.com",
+                        "domain_match": false
+                    },
+                    "final_source_type": "INDEPENDENT",
+                    "final_source_name": "Yahoo Finance"
+                }
+            ],
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": true,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "EVIDENCE_COLLECTED_NOT_VERIFIED"
+            }
+        },
+        {
+            "research_id": "VR-003",
+            "verification_rank": 3,
+            "story": {
+                "news_title": "6 UK enterprise AI startups to watch, according to top VCs - Tech Funding News",
+                "normalized_title": "6 UK enterprise AI startups to watch, according to top VCs",
+                "original_opportunity_score": 50.21,
+                "verification_priority": 65.21
+            },
+            "entities": [
+                "AI startups"
+            ],
+            "event_types": [
+                "FUNDING"
+            ],
+            "search_queries": [
+                "\"6 UK enterprise AI startups to watch, according to top VCs\"",
+                "6 UK enterprise AI startups to watch, according to top VCs",
+                "AI startups FUNDING",
+                "AI startups funding valuation revenue",
+                "AI startups official announcement"
+            ],
+            "source_summary": {
+                "search_results": 60,
+                "publisher_urls": 1,
+                "fetched_articles": 1,
+                "primary_sources": 0,
+                "independent_sources": 0,
+                "other_sources": 1
+            },
+            "collection_status": "OTHER_SOURCE_COVERAGE",
+            "sources": [
+                {
+                    "rss_title": "Three structural forces that are holding back VC’s next generation, and AI isn’t one of them - Tech Funding News",
+                    "google_news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZE5kcGJpUFpwb2FQNTBYVEh6TGNSdGFzbGhHeHZTNXZucS1EeGNOVGdUeVZOSVhjdjFWNk5mVzVUeVphRnlFS3kteG1kTkpPTVRaaVJqSXpXV25qS2doTkVyZkRGekNqZWYyNUplWTRnR0tHdEs0ZFZyaG5aWWRicUMtTU8yVlV3OE1wRGFLY3M?oc=5",
+                    "published": "Fri, 01 May 2026 07:00:00 GMT",
+                    "rss_source": "Tech Funding News",
+                    "url": "https://www.google-analytics.com/analytics.js",
+                    "domain": "google-analytics.com",
+                    "source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "Tech Funding News",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "Tech Funding News",
+                        "domain": "google-analytics.com"
+                    },
+                    "source_type": "OTHER",
+                    "source_name": "Tech Funding News",
+                    "metadata": {
+                        "fetch_status": "SUCCESS",
+                        "final_url": "https://www.google-analytics.com/analytics.js",
+                        "title": "",
+                        "description": "",
+                        "published_date": "",
+                        "author": "",
+                        "text_excerpt": ""
+                    },
+                    "final_url": "https://www.google-analytics.com/analytics.js",
+                    "final_domain": "google-analytics.com",
+                    "final_source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "Tech Funding News",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "Tech Funding News",
+                        "domain": "google-analytics.com"
+                    },
+                    "final_source_type": "OTHER",
+                    "final_source_name": "Tech Funding News"
+                }
+            ],
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "EVIDENCE_COLLECTED_NOT_VERIFIED"
+            }
+        },
+        {
+            "research_id": "VR-004",
+            "verification_rank": 4,
+            "story": {
+                "news_title": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think - Yahoo Finance",
+                "normalized_title": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think",
+                "original_opportunity_score": 45.42,
+                "verification_priority": 64.42
+            },
+            "entities": [
+                "Robotics"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION",
+                "BUSINESS_STRATEGY",
+                "ROBOTICS"
+            ],
+            "search_queries": [
+                "\"EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think\"",
+                "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think",
+                "Robotics FUNDING VALUATION",
+                "Robotics funding valuation revenue",
+                "Robotics official announcement"
+            ],
+            "source_summary": {
+                "search_results": 51,
+                "publisher_urls": 1,
+                "fetched_articles": 1,
+                "primary_sources": 0,
+                "independent_sources": 1,
+                "other_sources": 0
+            },
+            "collection_status": "PARTIAL_SOURCE_COVERAGE",
+            "sources": [
+                {
+                    "rss_title": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think - Yahoo Finance",
+                    "google_news_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa1NBTGdLdndrWi0xSnNUQkdFeFVzQUlhdEV3aHh6NnpfT3NrQVVJUTJqbF9fN29xbFpVQjRUeWpfeGxndmNfNUVGandSUXAyVWF5THhLdVNjQXRQLUdidUdVbHVNVXhXbEZ0bVVyNUhJeG1rMEhiUXJtTHZpV1BNeUxsS1NzdjVfRkg5QkNoNUhhbXFpdUI4VlZEaHBkbDZrSkZHVUhnRQ?oc=5",
+                    "published": "Thu, 27 Aug 2026 07:00:00 GMT",
+                    "rss_source": "Yahoo Finance",
+                    "url": "https://www.google-analytics.com/analytics.js",
+                    "domain": "google-analytics.com",
+                    "source_identification": {
+                        "source_type": "INDEPENDENT",
+                        "source_key": "yahoo finance",
+                        "source_name": "Yahoo Finance",
+                        "match_method": "RSS_SOURCE",
+                        "rss_source": "Yahoo Finance",
+                        "domain": "google-analytics.com",
+                        "domain_match": false
+                    },
+                    "source_type": "INDEPENDENT",
+                    "source_name": "Yahoo Finance",
+                    "metadata": {
+                        "fetch_status": "SUCCESS",
+                        "final_url": "https://www.google-analytics.com/analytics.js",
+                        "title": "",
+                        "description": "",
+                        "published_date": "",
+                        "author": "",
+                        "text_excerpt": ""
+                    },
+                    "final_url": "https://www.google-analytics.com/analytics.js",
+                    "final_domain": "google-analytics.com",
+                    "final_source_identification": {
+                        "source_type": "INDEPENDENT",
+                        "source_key": "yahoo finance",
+                        "source_name": "Yahoo Finance",
+                        "match_method": "RSS_SOURCE",
+                        "rss_source": "Yahoo Finance",
+                        "domain": "google-analytics.com",
+                        "domain_match": false
+                    },
+                    "final_source_type": "INDEPENDENT",
+                    "final_source_name": "Yahoo Finance"
+                }
+            ],
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": true,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "EVIDENCE_COLLECTED_NOT_VERIFIED"
+            }
+        },
+        {
+            "research_id": "VR-005",
+            "verification_rank": 5,
+            "story": {
+                "news_title": "Why Meta’s new AI agents could make sense for small businesses - LinkedIn",
+                "normalized_title": "Why Meta’s new AI agents could make sense for small businesses",
+                "original_opportunity_score": 54.67,
+                "verification_priority": 62.67
+            },
+            "entities": [
+                "Meta",
+                "AI agents"
+            ],
+            "event_types": [
+                "AI_AGENT"
+            ],
+            "search_queries": [
+                "\"Why Meta’s new AI agents could make sense for small businesses\"",
+                "Why Meta’s new AI agents could make sense for small businesses",
+                "Meta AI_AGENT",
+                "Meta funding valuation revenue",
+                "Meta official announcement"
+            ],
+            "source_summary": {
+                "search_results": 37,
+                "publisher_urls": 1,
+                "fetched_articles": 1,
+                "primary_sources": 0,
+                "independent_sources": 0,
+                "other_sources": 1
+            },
+            "collection_status": "OTHER_SOURCE_COVERAGE",
+            "sources": [
+                {
+                    "rss_title": "Why Meta’s new AI agents could make sense for small businesses - fastcompany.com",
+                    "google_news_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOUhNNkxFV011bjBXQmdtMDF2V05lamJyWk9Pa21iSTY4RXZ4OXdzUmhFYXpJTDI5NHkyQ2stRG9vWGd2My1HVUxUR2UzbXlfVjJHa0FKbk4tMkxnXzdBTHhtdDBUR2ViU0hpZVlxeGk5YkpiMkVJcUQ5c2plcEEzUGJQMmJSUzhLWFFxM2NVcmtOMXBnd0s2Yk1ocU8tSG8?oc=5",
+                    "published": "Thu, 04 Jun 2026 07:00:00 GMT",
+                    "rss_source": "fastcompany.com",
+                    "url": "https://www.google-analytics.com/analytics.js",
+                    "domain": "google-analytics.com",
+                    "source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "fastcompany.com",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "fastcompany.com",
+                        "domain": "google-analytics.com"
+                    },
+                    "source_type": "OTHER",
+                    "source_name": "fastcompany.com",
+                    "metadata": {
+                        "fetch_status": "SUCCESS",
+                        "final_url": "https://www.google-analytics.com/analytics.js",
+                        "title": "",
+                        "description": "",
+                        "published_date": "",
+                        "author": "",
+                        "text_excerpt": ""
+                    },
+                    "final_url": "https://www.google-analytics.com/analytics.js",
+                    "final_domain": "google-analytics.com",
+                    "final_source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "fastcompany.com",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "fastcompany.com",
+                        "domain": "google-analytics.com"
+                    },
+                    "final_source_type": "OTHER",
+                    "final_source_name": "fastcompany.com"
+                }
+            ],
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "EVIDENCE_COLLECTED_NOT_VERIFIED"
+            }
+        },
+        {
+            "research_id": "VR-006",
+            "verification_rank": 6,
+            "story": {
+                "news_title": "The 5 Types of AI Investment–and How to Capture Their Value - Harvard Business Review",
+                "normalized_title": "The 5 Types of AI Investment–and How to Capture Their Value",
+                "original_opportunity_score": 53.5,
+                "verification_priority": 60.5
+            },
+            "entities": [],
+            "event_types": [
+                "FUNDING"
+            ],
+            "search_queries": [
+                "\"The 5 Types of AI Investment–and How to Capture Their Value\"",
+                "The 5 Types of AI Investment–and How to Capture Their Value",
+                "\"The 5 Types of AI Investment–and How to Capture Their Value\" Reuters",
+                "\"The 5 Types of AI Investment–and How to Capture Their Value\" Financial Times",
+                "\"The 5 Types of AI Investment–and How to Capture Their Value\" Bloomberg"
+            ],
+            "source_summary": {
+                "search_results": 13,
+                "publisher_urls": 1,
+                "fetched_articles": 1,
+                "primary_sources": 0,
+                "independent_sources": 0,
+                "other_sources": 1
+            },
+            "collection_status": "OTHER_SOURCE_COVERAGE",
+            "sources": [
+                {
+                    "rss_title": "The 5 Types of AI Investment–and How to Capture Their Value - Harvard Business Review",
+                    "google_news_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT2dVeGdoeTlTMFY4MF9QVkV5VGxkQWREd0lrV09YX3kyNFNZWGV1N2k3Q3NsVkNoXzZRY1IyWlh1X3l5N3hoY0UxRVFlSW1IdnVuUnRuN0Uxc3ZNN1VhS0FDSGVZaFhadDVUWFRrVVpOUjdWOGEyNnVPS2Z1YlBZYjZGLVlEY3NNNGM0?oc=5",
+                    "published": "Tue, 23 Jun 2026 07:00:00 GMT",
+                    "rss_source": "Harvard Business Review",
+                    "url": "https://www.google-analytics.com/analytics.js",
+                    "domain": "google-analytics.com",
+                    "source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "Harvard Business Review",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "Harvard Business Review",
+                        "domain": "google-analytics.com"
+                    },
+                    "source_type": "OTHER",
+                    "source_name": "Harvard Business Review",
+                    "metadata": {
+                        "fetch_status": "SUCCESS",
+                        "final_url": "https://www.google-analytics.com/analytics.js",
+                        "title": "",
+                        "description": "",
+                        "published_date": "",
+                        "author": "",
+                        "text_excerpt": ""
+                    },
+                    "final_url": "https://www.google-analytics.com/analytics.js",
+                    "final_domain": "google-analytics.com",
+                    "final_source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "Harvard Business Review",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "Harvard Business Review",
+                        "domain": "google-analytics.com"
+                    },
+                    "final_source_type": "OTHER",
+                    "final_source_name": "Harvard Business Review"
+                }
+            ],
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "EVIDENCE_COLLECTED_NOT_VERIFIED"
+            }
+        },
+        {
+            "research_id": "VR-007",
+            "verification_rank": 7,
+            "story": {
+                "news_title": "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop - Tech Funding News",
+                "normalized_title": "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop",
+                "original_opportunity_score": 34.05,
+                "verification_priority": 56.05
+            },
+            "entities": [
+                "Google",
+                "Jeff Dean"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION"
+            ],
+            "search_queries": [
+                "\"Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop\"",
+                "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop",
+                "Google FUNDING VALUATION",
+                "Google funding valuation revenue",
+                "Google official announcement"
+            ],
+            "source_summary": {
+                "search_results": 42,
+                "publisher_urls": 1,
+                "fetched_articles": 1,
+                "primary_sources": 0,
+                "independent_sources": 0,
+                "other_sources": 1
+            },
+            "collection_status": "OTHER_SOURCE_COVERAGE",
+            "sources": [
+                {
+                    "rss_title": "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop - Tech Funding News",
+                    "google_news_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMkhjeHl4SDloTHdINWRRZl9Qb1JPcDZoV1FNbWlvQ1N4R0JPQ0pXak9LcmZfbDB2SV95TTlJSnBTZ1NFOWszUGJFV2NmRDhvUnp6SVNVazVobUhIMjRrSFQ0dXJqSEhGVlNHZEJzSHBKLVE3a0Q3SndtUW56a0VROGhXRFo0dHlCV2NoZEV2emYyN3RHQjgtYkJjVjhxTHNKZjRQZFdWWGM1a3hiRHlaZ0wzQk56ZEgtR1Awag?oc=5",
+                    "published": "Mon, 14 Sep 2026 11:23:41 GMT",
+                    "rss_source": "Tech Funding News",
+                    "url": "https://www.google-analytics.com/analytics.js",
+                    "domain": "google-analytics.com",
+                    "source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "Tech Funding News",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "Tech Funding News",
+                        "domain": "google-analytics.com"
+                    },
+                    "source_type": "OTHER",
+                    "source_name": "Tech Funding News",
+                    "metadata": {
+                        "fetch_status": "SUCCESS",
+                        "final_url": "https://www.google-analytics.com/analytics.js",
+                        "title": "",
+                        "description": "",
+                        "published_date": "",
+                        "author": "",
+                        "text_excerpt": ""
+                    },
+                    "final_url": "https://www.google-analytics.com/analytics.js",
+                    "final_domain": "google-analytics.com",
+                    "final_source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "Tech Funding News",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "Tech Funding News",
+                        "domain": "google-analytics.com"
+                    },
+                    "final_source_type": "OTHER",
+                    "final_source_name": "Tech Funding News"
+                }
+            ],
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "EVIDENCE_COLLECTED_NOT_VERIFIED"
+            }
+        },
+        {
+            "research_id": "VR-008",
+            "verification_rank": 8,
+            "story": {
+                "news_title": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+                "normalized_title": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+                "original_opportunity_score": 48.5,
+                "verification_priority": 55.5
+            },
+            "entities": [],
+            "event_types": [
+                "FUNDING",
+                "PRODUCT_LAUNCH"
+            ],
+            "search_queries": [
+                "\"Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI\"",
+                "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+                "\"Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI\" Reuters",
+                "\"Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI\" Financial Times",
+                "\"Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI\" Bloomberg"
+            ],
+            "source_summary": {
+                "search_results": 12,
+                "publisher_urls": 1,
+                "fetched_articles": 1,
+                "primary_sources": 0,
+                "independent_sources": 0,
+                "other_sources": 1
+            },
+            "collection_status": "OTHER_SOURCE_COVERAGE",
+            "sources": [
+                {
+                    "rss_title": "War fears lead to AI revenue growth in Saudi Arabia - Arabian Gulf Business Insight | AGBI",
+                    "google_news_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcTFTVGlxbm1yVVJvY0lxSENBbGRmZ1FSZmNyaHB3YUVpV2tubllOdE9xaWVSMUF6UzFTZENvaTNFLW5Gc3dwcGhPRDQ1bWhXOWVpcUpFaUFyVlprSzVFeS12RnlhOGZuSEZMejd4c19KaWN6a3YyRWFvSDVQM1lwVVJpWktDYklBS0RwOWNMNTB4TXNQamFMMA?oc=5",
+                    "published": "Wed, 16 Sep 2026 12:06:18 GMT",
+                    "rss_source": "Arabian Gulf Business Insight | AGBI",
+                    "url": "https://www.google-analytics.com/analytics.js",
+                    "domain": "google-analytics.com",
+                    "source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "Arabian Gulf Business Insight | AGBI",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "Arabian Gulf Business Insight | AGBI",
+                        "domain": "google-analytics.com"
+                    },
+                    "source_type": "OTHER",
+                    "source_name": "Arabian Gulf Business Insight | AGBI",
+                    "metadata": {
+                        "fetch_status": "SUCCESS",
+                        "final_url": "https://www.google-analytics.com/analytics.js",
+                        "title": "",
+                        "description": "",
+                        "published_date": "",
+                        "author": "",
+                        "text_excerpt": ""
+                    },
+                    "final_url": "https://www.google-analytics.com/analytics.js",
+                    "final_domain": "google-analytics.com",
+                    "final_source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "Arabian Gulf Business Insight | AGBI",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "Arabian Gulf Business Insight | AGBI",
+                        "domain": "google-analytics.com"
+                    },
+                    "final_source_type": "OTHER",
+                    "final_source_name": "Arabian Gulf Business Insight | AGBI"
+                }
+            ],
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "EVIDENCE_COLLECTED_NOT_VERIFIED"
+            }
+        },
+        {
+            "research_id": "VR-009",
+            "verification_rank": 9,
+            "story": {
+                "news_title": "When an AI Agent Acts for the Company, Who Is Liable? - Mexico Business News",
+                "normalized_title": "When an AI Agent Acts for the Company, Who Is Liable?",
+                "original_opportunity_score": 53.48,
+                "verification_priority": 53.48
+            },
+            "entities": [],
+            "event_types": [
+                "AI_AGENT"
+            ],
+            "search_queries": [
+                "\"When an AI Agent Acts for the Company, Who Is Liable?\"",
+                "When an AI Agent Acts for the Company, Who Is Liable?",
+                "\"When an AI Agent Acts for the Company, Who Is Liable?\" Reuters",
+                "\"When an AI Agent Acts for the Company, Who Is Liable?\" Financial Times",
+                "\"When an AI Agent Acts for the Company, Who Is Liable?\" Bloomberg"
+            ],
+            "source_summary": {
+                "search_results": 15,
+                "publisher_urls": 1,
+                "fetched_articles": 1,
+                "primary_sources": 0,
+                "independent_sources": 0,
+                "other_sources": 1
+            },
+            "collection_status": "OTHER_SOURCE_COVERAGE",
+            "sources": [
+                {
+                    "rss_title": "When an AI Agent Acts for the Company, Who Is Liable? - mexicobusiness.news",
+                    "google_news_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWEMxRWRaeDVoWmo1RmJYRENHY0h2YmtiNjVEbmJVclFHaVJBVTZyQ2RpTGk1WmE4eTl5SGJTZmdmTk1sR3NBZkdMekRiT2xhNlNjX3ZWTE5ZYjJmRzYxTmNvOGotaXRuZHlQS1Bsb3BrRnlHQUhsaVBHQXZPZkJ3dg?oc=5",
+                    "published": "Mon, 24 Aug 2026 07:00:00 GMT",
+                    "rss_source": "mexicobusiness.news",
+                    "url": "https://www.google-analytics.com/analytics.js",
+                    "domain": "google-analytics.com",
+                    "source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "mexicobusiness.news",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "mexicobusiness.news",
+                        "domain": "google-analytics.com"
+                    },
+                    "source_type": "OTHER",
+                    "source_name": "mexicobusiness.news",
+                    "metadata": {
+                        "fetch_status": "SUCCESS",
+                        "final_url": "https://www.google-analytics.com/analytics.js",
+                        "title": "",
+                        "description": "",
+                        "published_date": "",
+                        "author": "",
+                        "text_excerpt": ""
+                    },
+                    "final_url": "https://www.google-analytics.com/analytics.js",
+                    "final_domain": "google-analytics.com",
+                    "final_source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "mexicobusiness.news",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "mexicobusiness.news",
+                        "domain": "google-analytics.com"
+                    },
+                    "final_source_type": "OTHER",
+                    "final_source_name": "mexicobusiness.news"
+                }
+            ],
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "EVIDENCE_COLLECTED_NOT_VERIFIED"
+            }
+        },
+        {
+            "research_id": "VR-010",
+            "verification_rank": 10,
+            "story": {
+                "news_title": "AI agent startup Sierra valued at $15B in new $950M funding round - SiliconANGLE",
+                "normalized_title": "AI agent startup Sierra valued at $15B in new $950M funding round",
+                "original_opportunity_score": 29.93,
+                "verification_priority": 51.93
+            },
+            "entities": [
+                "Sierra"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION",
+                "AI_AGENT"
+            ],
+            "search_queries": [
+                "\"AI agent startup Sierra valued at $15B in new $950M funding round\"",
+                "AI agent startup Sierra valued at $15B in new $950M funding round",
+                "Sierra FUNDING VALUATION",
+                "Sierra funding valuation revenue",
+                "Sierra official announcement"
+            ],
+            "source_summary": {
+                "search_results": 48,
+                "publisher_urls": 1,
+                "fetched_articles": 1,
+                "primary_sources": 0,
+                "independent_sources": 0,
+                "other_sources": 1
+            },
+            "collection_status": "OTHER_SOURCE_COVERAGE",
+            "sources": [
+                {
+                    "rss_title": "AI agent startup Sierra valued at $15B in new $950M funding round - SiliconANGLE",
+                    "google_news_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSUc0V0ZEb0gwTFN6Q095RXc1bzd1ZzM3b1p4SzQtQ0xLNEVxdjhSbWh4eGRDZXZRNW9SakJfR3Yyc2tRUWZBLVp4VmxsbEUwVnh5RTdqMXhxVGhPc200dTJZaVZwU085MW16aWkxVVRZcVNIbXFpYVRGRS04YXJxY0E4YUZxcmY0dEJiVXBlVUhPNmdFN1lXOGp3?oc=5",
+                    "published": "Mon, 04 May 2026 07:00:00 GMT",
+                    "rss_source": "SiliconANGLE",
+                    "url": "https://www.google-analytics.com/analytics.js",
+                    "domain": "google-analytics.com",
+                    "source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "SiliconANGLE",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "SiliconANGLE",
+                        "domain": "google-analytics.com"
+                    },
+                    "source_type": "OTHER",
+                    "source_name": "SiliconANGLE",
+                    "metadata": {
+                        "fetch_status": "SUCCESS",
+                        "final_url": "https://www.google-analytics.com/analytics.js",
+                        "title": "",
+                        "description": "",
+                        "published_date": "",
+                        "author": "",
+                        "text_excerpt": ""
+                    },
+                    "final_url": "https://www.google-analytics.com/analytics.js",
+                    "final_domain": "google-analytics.com",
+                    "final_source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "SiliconANGLE",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "SiliconANGLE",
+                        "domain": "google-analytics.com"
+                    },
+                    "final_source_type": "OTHER",
+                    "final_source_name": "SiliconANGLE"
+                }
+            ],
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "EVIDENCE_COLLECTED_NOT_VERIFIED"
+            }
+        },
+        {
+            "research_id": "VR-011",
+            "verification_rank": 11,
+            "story": {
+                "news_title": "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend - Yahoo Finance",
+                "normalized_title": "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend",
+                "original_opportunity_score": 49.7,
+                "verification_priority": 49.7
+            },
+            "entities": [],
+            "event_types": [
+                "PRODUCT_LAUNCH",
+                "COMPANY_LAUNCH"
+            ],
+            "search_queries": [
+                "\"New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend\"",
+                "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend",
+                "\"New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend\" Reuters",
+                "\"New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend\" Financial Times",
+                "\"New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend\" Bloomberg"
+            ],
+            "source_summary": {
+                "search_results": 16,
+                "publisher_urls": 1,
+                "fetched_articles": 1,
+                "primary_sources": 0,
+                "independent_sources": 0,
+                "other_sources": 1
+            },
+            "collection_status": "OTHER_SOURCE_COVERAGE",
+            "sources": [
+                {
+                    "rss_title": "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend - TMX Newsfile",
+                    "google_news_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMFdSUmNTRU5wUjQ0QVdjZEpRSVRzUW4yWV9OX1lHLURMQ2s2M0ZiTklUazB1NnVpQ29CNjZjMTlUcjFFRG9WT0p6YW5seTRPdUlwa0NKbjhCSDEyZ0VLb2drLTJSWHBTdHIwTjZ1YmZOTElOaW9vWUxhandUQ1NUX0lOdFlXT3gwaGFENFVPNloyOWdnQWRPNC0yaW9OVFpqOURrTWxmUDJ4cUVFRHRuYmRfZjZ1QWRidHBLNzJmWmJYbUFJbnlCaU1DRDdIb2ZZYUlhaTh4Rkp2MmRGR3c?oc=5",
+                    "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+                    "rss_source": "TMX Newsfile",
+                    "url": "https://www.google-analytics.com/analytics.js",
+                    "domain": "google-analytics.com",
+                    "source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "TMX Newsfile",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "TMX Newsfile",
+                        "domain": "google-analytics.com"
+                    },
+                    "source_type": "OTHER",
+                    "source_name": "TMX Newsfile",
+                    "metadata": {
+                        "fetch_status": "SUCCESS",
+                        "final_url": "https://www.google-analytics.com/analytics.js",
+                        "title": "",
+                        "description": "",
+                        "published_date": "",
+                        "author": "",
+                        "text_excerpt": ""
+                    },
+                    "final_url": "https://www.google-analytics.com/analytics.js",
+                    "final_domain": "google-analytics.com",
+                    "final_source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "TMX Newsfile",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "TMX Newsfile",
+                        "domain": "google-analytics.com"
+                    },
+                    "final_source_type": "OTHER",
+                    "final_source_name": "TMX Newsfile"
+                }
+            ],
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "EVIDENCE_COLLECTED_NOT_VERIFIED"
+            }
+        },
+        {
+            "research_id": "VR-012",
+            "verification_rank": 12,
+            "story": {
+                "news_title": "Six breakthrough business models reshaping global growth - McKinsey & Company",
+                "normalized_title": "Six breakthrough business models reshaping global growth",
+                "original_opportunity_score": 45.16,
+                "verification_priority": 49.16
+            },
+            "entities": [],
+            "event_types": [
+                "BUSINESS_STRATEGY"
+            ],
+            "search_queries": [
+                "\"Six breakthrough business models reshaping global growth\"",
+                "Six breakthrough business models reshaping global growth",
+                "\"Six breakthrough business models reshaping global growth\" Reuters",
+                "\"Six breakthrough business models reshaping global growth\" Financial Times",
+                "\"Six breakthrough business models reshaping global growth\" Bloomberg"
+            ],
+            "source_summary": {
+                "search_results": 16,
+                "publisher_urls": 1,
+                "fetched_articles": 1,
+                "primary_sources": 0,
+                "independent_sources": 0,
+                "other_sources": 1
+            },
+            "collection_status": "OTHER_SOURCE_COVERAGE",
+            "sources": [
+                {
+                    "rss_title": "Six breakthrough business models reshaping global growth - mckinsey.com",
+                    "google_news_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUXozamgwcXdENFdyekhDQ1dnaG1oWDNuZUxoaDlGRzZPTHFUT2hKVU0xTTJuVFBZOXh6TTQxY3I0MWFQWC1zWTFMLUd3SXVoZjYyX2pROVUxQXZHdlducnJFVUtIU0NxbTFCVkp4czluQmdOdmItT3FJWHhOVlZpU2UzQk9ERW5zRHZ4WkpKU29CV2g1YTNyVURnTnZCeXpoMHA1Z0xVTTBkQTVHS0tOdGszMXRCZzR5WmUzUVFLREZBTUNSX1UyaDJ4NVRTRGdmdDRpbA?oc=5",
+                    "published": "Wed, 04 Mar 2026 08:00:00 GMT",
+                    "rss_source": "mckinsey.com",
+                    "url": "https://www.google-analytics.com/analytics.js",
+                    "domain": "google-analytics.com",
+                    "source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "mckinsey.com",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "mckinsey.com",
+                        "domain": "google-analytics.com"
+                    },
+                    "source_type": "OTHER",
+                    "source_name": "mckinsey.com",
+                    "metadata": {
+                        "fetch_status": "SUCCESS",
+                        "final_url": "https://www.google-analytics.com/analytics.js",
+                        "title": "",
+                        "description": "",
+                        "published_date": "",
+                        "author": "",
+                        "text_excerpt": ""
+                    },
+                    "final_url": "https://www.google-analytics.com/analytics.js",
+                    "final_domain": "google-analytics.com",
+                    "final_source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "mckinsey.com",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "mckinsey.com",
+                        "domain": "google-analytics.com"
+                    },
+                    "final_source_type": "OTHER",
+                    "final_source_name": "mckinsey.com"
+                }
+            ],
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "EVIDENCE_COLLECTED_NOT_VERIFIED"
+            }
+        },
+        {
+            "research_id": "VR-013",
+            "verification_rank": 13,
+            "story": {
+                "news_title": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI",
+                "normalized_title": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI",
+                "original_opportunity_score": 37.35,
+                "verification_priority": 45.35
+            },
+            "entities": [
+                "OpenAI"
+            ],
+            "event_types": [
+                "PRODUCT_LAUNCH"
+            ],
+            "search_queries": [
+                "\"OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI\"",
+                "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI",
+                "OpenAI PRODUCT_LAUNCH",
+                "OpenAI funding valuation revenue",
+                "OpenAI official announcement"
+            ],
+            "source_summary": {
+                "search_results": 50,
+                "publisher_urls": 1,
+                "fetched_articles": 1,
+                "primary_sources": 0,
+                "independent_sources": 0,
+                "other_sources": 1
+            },
+            "collection_status": "OTHER_SOURCE_COVERAGE",
+            "sources": [
+                {
+                    "rss_title": "What Is a Forward-Deployed Engineer? - medium.com",
+                    "google_news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX0Z2QjlhQ0VlTXVBTHRoRWU1Mjl6LUhCck1Sd054WVBldllOSzU2RDNuUmprRG5yRWNCbzkwblZ0NUtIQjVmTUwzSFR2SVFhNW5ZNnZQOS1ndjFlcXFkWmQwQkZZeW9GR1lnRWFJaG9yWlUwaHcybXRVX0JfcVdETDczWW9wZnc?oc=5",
+                    "published": "Sat, 20 Jun 2026 07:00:00 GMT",
+                    "rss_source": "medium.com",
+                    "url": "https://www.google-analytics.com/analytics.js",
+                    "domain": "google-analytics.com",
+                    "source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "medium.com",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "medium.com",
+                        "domain": "google-analytics.com"
+                    },
+                    "source_type": "OTHER",
+                    "source_name": "medium.com",
+                    "metadata": {
+                        "fetch_status": "SUCCESS",
+                        "final_url": "https://www.google-analytics.com/analytics.js",
+                        "title": "",
+                        "description": "",
+                        "published_date": "",
+                        "author": "",
+                        "text_excerpt": ""
+                    },
+                    "final_url": "https://www.google-analytics.com/analytics.js",
+                    "final_domain": "google-analytics.com",
+                    "final_source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "medium.com",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "medium.com",
+                        "domain": "google-analytics.com"
+                    },
+                    "final_source_type": "OTHER",
+                    "final_source_name": "medium.com"
+                }
+            ],
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "EVIDENCE_COLLECTED_NOT_VERIFIED"
+            }
+        },
+        {
+            "research_id": "VR-014",
+            "verification_rank": 14,
+            "story": {
+                "news_title": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa",
+                "normalized_title": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa",
+                "original_opportunity_score": 27.15,
+                "verification_priority": 42.15
+            },
+            "entities": [
+                "AI startups"
+            ],
+            "event_types": [
+                "FUNDING",
+                "PRODUCT_LAUNCH"
+            ],
+            "search_queries": [
+                "\"Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa\"",
+                "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa",
+                "AI startups FUNDING PRODUCT_LAUNCH",
+                "AI startups funding valuation revenue",
+                "AI startups official announcement"
+            ],
+            "source_summary": {
+                "search_results": 48,
+                "publisher_urls": 1,
+                "fetched_articles": 1,
+                "primary_sources": 0,
+                "independent_sources": 0,
+                "other_sources": 1
+            },
+            "collection_status": "OTHER_SOURCE_COVERAGE",
+            "sources": [
+                {
+                    "rss_title": "African Startups Gain Momentum as AI and Climate-Tech Investments Rise - Tech In Africa",
+                    "google_news_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTkpQZjBOU1h5SW9fZzZVTHR3ZG42elRUSmpUOVZGVDJCOGNQYmdWektvMlJLaE1OekNsWTFKWEFUbURKWkVXM0dEYWV0bktWX0M1b2NaSTRhd0RSN0xkd3RtNWdrYmkyUjRnb2JleVRabEU3MDkzQXdsRG5FNW5adVhhNjlwRDgxVUVhbkNQcTd5MWdRbzZlclFtN2c2dlJRS2c?oc=5",
+                    "published": "Thu, 17 Sep 2026 17:26:24 GMT",
+                    "rss_source": "Tech In Africa",
+                    "url": "https://www.google-analytics.com/analytics.js",
+                    "domain": "google-analytics.com",
+                    "source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "Tech In Africa",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "Tech In Africa",
+                        "domain": "google-analytics.com"
+                    },
+                    "source_type": "OTHER",
+                    "source_name": "Tech In Africa",
+                    "metadata": {
+                        "fetch_status": "SUCCESS",
+                        "final_url": "https://www.google-analytics.com/analytics.js",
+                        "title": "",
+                        "description": "",
+                        "published_date": "",
+                        "author": "",
+                        "text_excerpt": ""
+                    },
+                    "final_url": "https://www.google-analytics.com/analytics.js",
+                    "final_domain": "google-analytics.com",
+                    "final_source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "Tech In Africa",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "Tech In Africa",
+                        "domain": "google-analytics.com"
+                    },
+                    "final_source_type": "OTHER",
+                    "final_source_name": "Tech In Africa"
+                }
+            ],
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "EVIDENCE_COLLECTED_NOT_VERIFIED"
+            }
+        },
+        {
+            "research_id": "VR-015",
+            "verification_rank": 15,
+            "story": {
+                "news_title": "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage - businesswire.com",
+                "normalized_title": "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage",
+                "original_opportunity_score": 29.7,
+                "verification_priority": 37.7
+            },
+            "entities": [
+                "Faraday Future",
+                "Robotics"
+            ],
+            "event_types": [
+                "PRODUCT_LAUNCH",
+                "REGULATION",
+                "ROBOTICS"
+            ],
+            "search_queries": [
+                "\"Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage\"",
+                "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage",
+                "Faraday Future PRODUCT_LAUNCH REGULATION",
+                "Faraday Future funding valuation revenue",
+                "Faraday Future official announcement"
+            ],
+            "source_summary": {
+                "search_results": 41,
+                "publisher_urls": 1,
+                "fetched_articles": 1,
+                "primary_sources": 0,
+                "independent_sources": 0,
+                "other_sources": 1
+            },
+            "collection_status": "OTHER_SOURCE_COVERAGE",
+            "sources": [
+                {
+                    "rss_title": "FFAI News | FARADAY FUTURE INTELLIGENT E (NASDAQ:FFAI) - ChartMill",
+                    "google_news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZTmhLY1FuZ0ZJSmRSd1pTTzZvRkJ0anJWejFsT2VELWFLRHloM05LOVRjazF2UVBjT3psWE1OeDJOU2R1YjlSRy1pM2JOOVpIXzdNSkxRYzFfUGc?oc=5",
+                    "published": "Thu, 10 Sep 2026 07:00:00 GMT",
+                    "rss_source": "ChartMill",
+                    "url": "https://www.google-analytics.com/analytics.js",
+                    "domain": "google-analytics.com",
+                    "source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "ChartMill",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "ChartMill",
+                        "domain": "google-analytics.com"
+                    },
+                    "source_type": "OTHER",
+                    "source_name": "ChartMill",
+                    "metadata": {
+                        "fetch_status": "SUCCESS",
+                        "final_url": "https://www.google-analytics.com/analytics.js",
+                        "title": "",
+                        "description": "",
+                        "published_date": "",
+                        "author": "",
+                        "text_excerpt": ""
+                    },
+                    "final_url": "https://www.google-analytics.com/analytics.js",
+                    "final_domain": "google-analytics.com",
+                    "final_source_identification": {
+                        "source_type": "OTHER",
+                        "source_key": "",
+                        "source_name": "ChartMill",
+                        "match_method": "UNMATCHED",
+                        "rss_source": "ChartMill",
+                        "domain": "google-analytics.com"
+                    },
+                    "final_source_type": "OTHER",
+                    "final_source_name": "ChartMill"
+                }
+            ],
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "EVIDENCE_COLLECTED_NOT_VERIFIED"
+            }
+        }
+    ]
+}

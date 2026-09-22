@@ -1,0 +1,852 @@
+{
+    "generated_at": "2026-09-15T13:04:51.329212+00:00",
+    "engine": "Topic Intelligence Engine v1.0",
+    "channel_niche": "AI & Future Technology",
+    "topics_analyzed": 15,
+    "results": [
+        {
+            "rank": 1,
+            "original_news_title": "European AI startups are valued at just one-eighth of their US peers - Tech Funding News",
+            "clean_topic": "European AI startups are valued at just one-eighth of their US peers",
+            "subject": "AI Startups",
+            "keywords": [
+                "european",
+                "startups",
+                "valued",
+                "one",
+                "eighth",
+                "peers"
+            ],
+            "base_youtube_score": 64.72,
+            "demand_score": 73,
+            "competition_score": 71,
+            "content_gap_score": 55.4,
+            "originality_opportunity": 85,
+            "highest_views": 10950757,
+            "median_views": 37190,
+            "recent_videos": 12,
+            "topic_intelligence_score": 67.19,
+            "youtube_angles": [
+                {
+                    "angle_type": "PROBLEM",
+                    "title": "The Problem Nobody Sees in AI Startups",
+                    "purpose": "Create curiosity around a hidden risk.",
+                    "angle_score": 70.42
+                },
+                {
+                    "angle_type": "MONEY",
+                    "title": "How AI Startups Could Change the AI Business",
+                    "purpose": "Focus on money, business impact and economics.",
+                    "angle_score": 68.42
+                },
+                {
+                    "angle_type": "STORY",
+                    "title": "How AI Startups Became AI's Next Big Story",
+                    "purpose": "Turn the development into a documentary story.",
+                    "angle_score": 68.42
+                },
+                {
+                    "angle_type": "FUTURE",
+                    "title": "Where AI Startups Is Heading Next",
+                    "purpose": "Explain future implications.",
+                    "angle_score": 66.42
+                },
+                {
+                    "angle_type": "EXPLAINER",
+                    "title": "What Is Really Happening With AI Startups?",
+                    "purpose": "Explain the underlying development simply.",
+                    "angle_score": 63.42
+                }
+            ]
+        },
+        {
+            "rank": 2,
+            "original_news_title": "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia - Gadget Review",
+            "clean_topic": "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia",
+            "subject": "Nvidia & AI Economics",
+            "keywords": [
+                "tracker",
+                "spend",
+                "revenue",
+                "shows",
+                "everyone",
+                "broke",
+                "except",
+                "nvidia"
+            ],
+            "base_youtube_score": 61.4,
+            "demand_score": 72,
+            "competition_score": 68,
+            "content_gap_score": 56.0,
+            "originality_opportunity": 70,
+            "highest_views": 49703718,
+            "median_views": 302104,
+            "recent_videos": 4,
+            "topic_intelligence_score": 62.94,
+            "youtube_angles": [
+                {
+                    "angle_type": "PROBLEM",
+                    "title": "The Problem Nobody Sees in Nvidia & AI Economics",
+                    "purpose": "Create curiosity around a hidden risk.",
+                    "angle_score": 67.6
+                },
+                {
+                    "angle_type": "MONEY",
+                    "title": "How Nvidia & AI Economics Could Change the AI Business",
+                    "purpose": "Focus on money, business impact and economics.",
+                    "angle_score": 65.6
+                },
+                {
+                    "angle_type": "STORY",
+                    "title": "How Nvidia & AI Economics Became AI's Next Big Story",
+                    "purpose": "Turn the development into a documentary story.",
+                    "angle_score": 65.6
+                },
+                {
+                    "angle_type": "FUTURE",
+                    "title": "Where Nvidia & AI Economics Is Heading Next",
+                    "purpose": "Explain future implications.",
+                    "angle_score": 63.6
+                },
+                {
+                    "angle_type": "EXPLAINER",
+                    "title": "What Is Really Happening With Nvidia & AI Economics?",
+                    "purpose": "Explain the underlying development simply.",
+                    "angle_score": 60.6
+                }
+            ]
+        },
+        {
+            "rank": 3,
+            "original_news_title": "Six breakthrough business models reshaping global growth - McKinsey & Company",
+            "clean_topic": "Six breakthrough business models reshaping global growth",
+            "subject": "AI Business Models",
+            "keywords": [
+                "six",
+                "breakthrough",
+                "models",
+                "reshaping",
+                "growth"
+            ],
+            "base_youtube_score": 58.72,
+            "demand_score": 53,
+            "competition_score": 41,
+            "content_gap_score": 55.4,
+            "originality_opportunity": 85,
+            "highest_views": 1595767,
+            "median_views": 13045,
+            "recent_videos": 0,
+            "topic_intelligence_score": 61.59,
+            "youtube_angles": [
+                {
+                    "angle_type": "PROBLEM",
+                    "title": "The Problem Nobody Sees in AI Business Models",
+                    "purpose": "Create curiosity around a hidden risk.",
+                    "angle_score": 67.42
+                },
+                {
+                    "angle_type": "MONEY",
+                    "title": "How AI Business Models Could Change the AI Business",
+                    "purpose": "Focus on money, business impact and economics.",
+                    "angle_score": 65.42
+                },
+                {
+                    "angle_type": "STORY",
+                    "title": "How AI Business Models Became AI's Next Big Story",
+                    "purpose": "Turn the development into a documentary story.",
+                    "angle_score": 65.42
+                },
+                {
+                    "angle_type": "FUTURE",
+                    "title": "Where AI Business Models Is Heading Next",
+                    "purpose": "Explain future implications.",
+                    "angle_score": 63.42
+                },
+                {
+                    "angle_type": "EXPLAINER",
+                    "title": "What Is Really Happening With AI Business Models?",
+                    "purpose": "Explain the underlying development simply.",
+                    "angle_score": 60.42
+                }
+            ]
+        },
+        {
+            "rank": 4,
+            "original_news_title": "Why Meta’s new AI agents could make sense for small businesses - LinkedIn",
+            "clean_topic": "Why Meta’s new AI agents could make sense for small businesses",
+            "subject": "AI Agents",
+            "keywords": [
+                "meta",
+                "agents",
+                "make",
+                "sense",
+                "small",
+                "businesses"
+            ],
+            "base_youtube_score": 60.16,
+            "demand_score": 70,
+            "competition_score": 72,
+            "content_gap_score": 53.2,
+            "originality_opportunity": 70,
+            "highest_views": 4987506,
+            "median_views": 233113,
+            "recent_videos": 3,
+            "topic_intelligence_score": 61.58,
+            "youtube_angles": [
+                {
+                    "angle_type": "PROBLEM",
+                    "title": "The Problem Nobody Sees in AI Agents",
+                    "purpose": "Create curiosity around a hidden risk.",
+                    "angle_score": 65.76
+                },
+                {
+                    "angle_type": "MONEY",
+                    "title": "How AI Agents Could Change the AI Business",
+                    "purpose": "Focus on money, business impact and economics.",
+                    "angle_score": 63.76
+                },
+                {
+                    "angle_type": "STORY",
+                    "title": "How AI Agents Became AI's Next Big Story",
+                    "purpose": "Turn the development into a documentary story.",
+                    "angle_score": 63.76
+                },
+                {
+                    "angle_type": "FUTURE",
+                    "title": "Where AI Agents Is Heading Next",
+                    "purpose": "Explain future implications.",
+                    "angle_score": 61.76
+                },
+                {
+                    "angle_type": "EXPLAINER",
+                    "title": "What Is Really Happening With AI Agents?",
+                    "purpose": "Explain the underlying development simply.",
+                    "angle_score": 58.76
+                }
+            ]
+        },
+        {
+            "rank": 5,
+            "original_news_title": "6 UK enterprise AI startups to watch, according to top VCs - Tech Funding News",
+            "clean_topic": "6 UK enterprise AI startups to watch, according to top VCs",
+            "subject": "AI Startups",
+            "keywords": [
+                "enterprise",
+                "startups",
+                "watch",
+                "top",
+                "vcs"
+            ],
+            "base_youtube_score": 58.84,
+            "demand_score": 63,
+            "competition_score": 55,
+            "content_gap_score": 55.8,
+            "originality_opportunity": 70,
+            "highest_views": 6991396,
+            "median_views": 72423,
+            "recent_videos": 2,
+            "topic_intelligence_score": 60.47,
+            "youtube_angles": [
+                {
+                    "angle_type": "PROBLEM",
+                    "title": "The Problem Nobody Sees in AI Startups",
+                    "purpose": "Create curiosity around a hidden risk.",
+                    "angle_score": 66.14
+                },
+                {
+                    "angle_type": "MONEY",
+                    "title": "How AI Startups Could Change the AI Business",
+                    "purpose": "Focus on money, business impact and economics.",
+                    "angle_score": 64.14
+                },
+                {
+                    "angle_type": "STORY",
+                    "title": "How AI Startups Became AI's Next Big Story",
+                    "purpose": "Turn the development into a documentary story.",
+                    "angle_score": 64.14
+                },
+                {
+                    "angle_type": "FUTURE",
+                    "title": "Where AI Startups Is Heading Next",
+                    "purpose": "Explain future implications.",
+                    "angle_score": 62.14
+                },
+                {
+                    "angle_type": "EXPLAINER",
+                    "title": "What Is Really Happening With AI Startups?",
+                    "purpose": "Explain the underlying development simply.",
+                    "angle_score": 59.14
+                }
+            ]
+        },
+        {
+            "rank": 6,
+            "original_news_title": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think - Yahoo Finance",
+            "clean_topic": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think",
+            "subject": "AI Investment & Business",
+            "keywords": [
+                "exclusive",
+                "you",
+                "value",
+                "robotics",
+                "revenue",
+                "matters",
+                "less",
+                "most",
+                "investors",
+                "think"
+            ],
+            "base_youtube_score": 57.2,
+            "demand_score": 50,
+            "competition_score": 40,
+            "content_gap_score": 54.0,
+            "originality_opportunity": 85,
+            "highest_views": 13441181,
+            "median_views": 1780,
+            "recent_videos": 3,
+            "topic_intelligence_score": 60.17,
+            "youtube_angles": [
+                {
+                    "angle_type": "PROBLEM",
+                    "title": "The Problem Nobody Sees in AI Investment & Business",
+                    "purpose": "Create curiosity around a hidden risk.",
+                    "angle_score": 66.2
+                },
+                {
+                    "angle_type": "MONEY",
+                    "title": "How AI Investment & Business Could Change the AI Business",
+                    "purpose": "Focus on money, business impact and economics.",
+                    "angle_score": 64.2
+                },
+                {
+                    "angle_type": "STORY",
+                    "title": "How AI Investment & Business Became AI's Next Big Story",
+                    "purpose": "Turn the development into a documentary story.",
+                    "angle_score": 64.2
+                },
+                {
+                    "angle_type": "FUTURE",
+                    "title": "Where AI Investment & Business Is Heading Next",
+                    "purpose": "Explain future implications.",
+                    "angle_score": 62.2
+                },
+                {
+                    "angle_type": "EXPLAINER",
+                    "title": "What Is Really Happening With AI Investment & Business?",
+                    "purpose": "Explain the underlying development simply.",
+                    "angle_score": 59.2
+                }
+            ]
+        },
+        {
+            "rank": 7,
+            "original_news_title": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+            "clean_topic": "Saudi company launches fund to build two data centres",
+            "subject": "AI Investment & Business",
+            "keywords": [
+                "saudi",
+                "fund",
+                "build",
+                "two",
+                "data",
+                "centres"
+            ],
+            "base_youtube_score": 57.92,
+            "demand_score": 56,
+            "competition_score": 43,
+            "content_gap_score": 56.4,
+            "originality_opportunity": 75,
+            "highest_views": 183916,
+            "median_views": 8657,
+            "recent_videos": 8,
+            "topic_intelligence_score": 60.06,
+            "youtube_angles": [
+                {
+                    "angle_type": "PROBLEM",
+                    "title": "The Problem Nobody Sees in AI Investment & Business",
+                    "purpose": "Create curiosity around a hidden risk.",
+                    "angle_score": 66.42
+                },
+                {
+                    "angle_type": "MONEY",
+                    "title": "How AI Investment & Business Could Change the AI Business",
+                    "purpose": "Focus on money, business impact and economics.",
+                    "angle_score": 64.42
+                },
+                {
+                    "angle_type": "STORY",
+                    "title": "How AI Investment & Business Became AI's Next Big Story",
+                    "purpose": "Turn the development into a documentary story.",
+                    "angle_score": 64.42
+                },
+                {
+                    "angle_type": "FUTURE",
+                    "title": "Where AI Investment & Business Is Heading Next",
+                    "purpose": "Explain future implications.",
+                    "angle_score": 62.42
+                },
+                {
+                    "angle_type": "EXPLAINER",
+                    "title": "What Is Really Happening With AI Investment & Business?",
+                    "purpose": "Explain the underlying development simply.",
+                    "angle_score": 59.42
+                }
+            ]
+        },
+        {
+            "rank": 8,
+            "original_news_title": "When an AI Agent Acts for the Company, Who Is Liable? - Mexico Business News",
+            "clean_topic": "When an AI Agent Acts for the Company, Who Is Liable?",
+            "subject": "AI Agents",
+            "keywords": [
+                "when",
+                "agent",
+                "acts",
+                "who",
+                "liable"
+            ],
+            "base_youtube_score": 57.0,
+            "demand_score": 73,
+            "competition_score": 77,
+            "content_gap_score": 53.0,
+            "originality_opportunity": 50,
+            "highest_views": 2134186,
+            "median_views": 340878,
+            "recent_videos": 5,
+            "topic_intelligence_score": 56.95,
+            "youtube_angles": [
+                {
+                    "angle_type": "PROBLEM",
+                    "title": "The Problem Nobody Sees in AI Agents",
+                    "purpose": "Create curiosity around a hidden risk.",
+                    "angle_score": 62.1
+                },
+                {
+                    "angle_type": "MONEY",
+                    "title": "How AI Agents Could Change the AI Business",
+                    "purpose": "Focus on money, business impact and economics.",
+                    "angle_score": 60.1
+                },
+                {
+                    "angle_type": "STORY",
+                    "title": "How AI Agents Became AI's Next Big Story",
+                    "purpose": "Turn the development into a documentary story.",
+                    "angle_score": 60.1
+                },
+                {
+                    "angle_type": "FUTURE",
+                    "title": "Where AI Agents Is Heading Next",
+                    "purpose": "Explain future implications.",
+                    "angle_score": 58.1
+                },
+                {
+                    "angle_type": "EXPLAINER",
+                    "title": "What Is Really Happening With AI Agents?",
+                    "purpose": "Explain the underlying development simply.",
+                    "angle_score": 55.1
+                }
+            ]
+        },
+        {
+            "rank": 9,
+            "original_news_title": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI",
+            "clean_topic": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence",
+            "subject": "OpenAI",
+            "keywords": [
+                "openai",
+                "deployment",
+                "help",
+                "businesses",
+                "build",
+                "around",
+                "intelligence"
+            ],
+            "base_youtube_score": 52.96,
+            "demand_score": 43,
+            "competition_score": 49,
+            "content_gap_score": 46.2,
+            "originality_opportunity": 85,
+            "highest_views": 6566922,
+            "median_views": 303,
+            "recent_videos": 5,
+            "topic_intelligence_score": 55.76,
+            "youtube_angles": [
+                {
+                    "angle_type": "PROBLEM",
+                    "title": "The Problem Nobody Sees in OpenAI",
+                    "purpose": "Create curiosity around a hidden risk.",
+                    "angle_score": 60.86
+                },
+                {
+                    "angle_type": "MONEY",
+                    "title": "How OpenAI Could Change the AI Business",
+                    "purpose": "Focus on money, business impact and economics.",
+                    "angle_score": 58.86
+                },
+                {
+                    "angle_type": "STORY",
+                    "title": "How OpenAI Became AI's Next Big Story",
+                    "purpose": "Turn the development into a documentary story.",
+                    "angle_score": 58.86
+                },
+                {
+                    "angle_type": "FUTURE",
+                    "title": "Where OpenAI Is Heading Next",
+                    "purpose": "Explain future implications.",
+                    "angle_score": 56.86
+                },
+                {
+                    "angle_type": "EXPLAINER",
+                    "title": "What Is Really Happening With OpenAI?",
+                    "purpose": "Explain the underlying development simply.",
+                    "angle_score": 53.86
+                }
+            ]
+        },
+        {
+            "rank": 10,
+            "original_news_title": "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend - Yahoo Finance",
+            "clean_topic": "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend",
+            "subject": "AI Automation",
+            "keywords": [
+                "crash",
+                "human",
+                "first",
+                "workforce",
+                "model",
+                "challenge",
+                "automation",
+                "trend"
+            ],
+            "base_youtube_score": 55.24,
+            "demand_score": 61,
+            "competition_score": 47,
+            "content_gap_score": 57.8,
+            "originality_opportunity": 50,
+            "highest_views": 104026,
+            "median_views": 53220,
+            "recent_videos": 1,
+            "topic_intelligence_score": 55.41,
+            "youtube_angles": [
+                {
+                    "angle_type": "PROBLEM",
+                    "title": "The Problem Nobody Sees in AI Automation",
+                    "purpose": "Create curiosity around a hidden risk.",
+                    "angle_score": 62.94
+                },
+                {
+                    "angle_type": "MONEY",
+                    "title": "How AI Automation Could Change the AI Business",
+                    "purpose": "Focus on money, business impact and economics.",
+                    "angle_score": 60.94
+                },
+                {
+                    "angle_type": "STORY",
+                    "title": "How AI Automation Became AI's Next Big Story",
+                    "purpose": "Turn the development into a documentary story.",
+                    "angle_score": 60.94
+                },
+                {
+                    "angle_type": "FUTURE",
+                    "title": "Where AI Automation Is Heading Next",
+                    "purpose": "Explain future implications.",
+                    "angle_score": 58.94
+                },
+                {
+                    "angle_type": "EXPLAINER",
+                    "title": "What Is Really Happening With AI Automation?",
+                    "purpose": "Explain the underlying development simply.",
+                    "angle_score": 55.94
+                }
+            ]
+        },
+        {
+            "rank": 11,
+            "original_news_title": "The 5 Types of AI Investment–and How to Capture Their Value - Harvard Business Review",
+            "clean_topic": "The 5 Types of AI Investment–and How to Capture Their Value",
+            "subject": "AI Investment & Business",
+            "keywords": [
+                "types",
+                "investment",
+                "capture",
+                "value"
+            ],
+            "base_youtube_score": 54.04,
+            "demand_score": 65,
+            "competition_score": 68,
+            "content_gap_score": 51.8,
+            "originality_opportunity": 50,
+            "highest_views": 15955145,
+            "median_views": 863340,
+            "recent_videos": 0,
+            "topic_intelligence_score": 54.19,
+            "youtube_angles": [
+                {
+                    "angle_type": "PROBLEM",
+                    "title": "The Problem Nobody Sees in AI Investment & Business",
+                    "purpose": "Create curiosity around a hidden risk.",
+                    "angle_score": 60.24
+                },
+                {
+                    "angle_type": "MONEY",
+                    "title": "How AI Investment & Business Could Change the AI Business",
+                    "purpose": "Focus on money, business impact and economics.",
+                    "angle_score": 58.24
+                },
+                {
+                    "angle_type": "STORY",
+                    "title": "How AI Investment & Business Became AI's Next Big Story",
+                    "purpose": "Turn the development into a documentary story.",
+                    "angle_score": 58.24
+                },
+                {
+                    "angle_type": "FUTURE",
+                    "title": "Where AI Investment & Business Is Heading Next",
+                    "purpose": "Explain future implications.",
+                    "angle_score": 56.24
+                },
+                {
+                    "angle_type": "EXPLAINER",
+                    "title": "What Is Really Happening With AI Investment & Business?",
+                    "purpose": "Explain the underlying development simply.",
+                    "angle_score": 53.24
+                }
+            ]
+        },
+        {
+            "rank": 12,
+            "original_news_title": "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop - Tech Funding News",
+            "clean_topic": "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop",
+            "subject": "AI Startups",
+            "keywords": [
+                "google",
+                "chief",
+                "scientist",
+                "jeff",
+                "dean",
+                "targets",
+                "$50b",
+                "valuation",
+                "startup",
+                "discovery",
+                "loop"
+            ],
+            "base_youtube_score": 42.84,
+            "demand_score": 33,
+            "competition_score": 35,
+            "content_gap_score": 45.8,
+            "originality_opportunity": 50,
+            "highest_views": 111,
+            "median_views": 111,
+            "recent_videos": 1,
+            "topic_intelligence_score": 43.37,
+            "youtube_angles": [
+                {
+                    "angle_type": "PROBLEM",
+                    "title": "The Problem Nobody Sees in AI Startups",
+                    "purpose": "Create curiosity around a hidden risk.",
+                    "angle_score": 52.14
+                },
+                {
+                    "angle_type": "MONEY",
+                    "title": "How AI Startups Could Change the AI Business",
+                    "purpose": "Focus on money, business impact and economics.",
+                    "angle_score": 50.14
+                },
+                {
+                    "angle_type": "STORY",
+                    "title": "How AI Startups Became AI's Next Big Story",
+                    "purpose": "Turn the development into a documentary story.",
+                    "angle_score": 50.14
+                },
+                {
+                    "angle_type": "FUTURE",
+                    "title": "Where AI Startups Is Heading Next",
+                    "purpose": "Explain future implications.",
+                    "angle_score": 48.14
+                },
+                {
+                    "angle_type": "EXPLAINER",
+                    "title": "What Is Really Happening With AI Startups?",
+                    "purpose": "Explain the underlying development simply.",
+                    "angle_score": 45.14
+                }
+            ]
+        },
+        {
+            "rank": 13,
+            "original_news_title": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa",
+            "clean_topic": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups",
+            "subject": "AI Startups",
+            "keywords": [
+                "askya",
+                "growth",
+                "programme",
+                "$200",
+                "000",
+                "investment",
+                "african",
+                "startups"
+            ],
+            "base_youtube_score": 39.0,
+            "demand_score": 25,
+            "competition_score": 35,
+            "content_gap_score": 41.0,
+            "originality_opportunity": 50,
+            "highest_views": 0,
+            "median_views": 0,
+            "recent_videos": 1,
+            "topic_intelligence_score": 39.55,
+            "youtube_angles": [
+                {
+                    "angle_type": "PROBLEM",
+                    "title": "The Problem Nobody Sees in AI Startups",
+                    "purpose": "Create curiosity around a hidden risk.",
+                    "angle_score": 48.3
+                },
+                {
+                    "angle_type": "MONEY",
+                    "title": "How AI Startups Could Change the AI Business",
+                    "purpose": "Focus on money, business impact and economics.",
+                    "angle_score": 46.3
+                },
+                {
+                    "angle_type": "STORY",
+                    "title": "How AI Startups Became AI's Next Big Story",
+                    "purpose": "Turn the development into a documentary story.",
+                    "angle_score": 46.3
+                },
+                {
+                    "angle_type": "FUTURE",
+                    "title": "Where AI Startups Is Heading Next",
+                    "purpose": "Explain future implications.",
+                    "angle_score": 44.3
+                },
+                {
+                    "angle_type": "EXPLAINER",
+                    "title": "What Is Really Happening With AI Startups?",
+                    "purpose": "Explain the underlying development simply.",
+                    "angle_score": 41.3
+                }
+            ]
+        },
+        {
+            "rank": 14,
+            "original_news_title": "AI agent startup Sierra valued at $15B in new $950M funding round - SiliconANGLE",
+            "clean_topic": "AI agent startup Sierra valued at $15B in new $950M funding round",
+            "subject": "AI Agents",
+            "keywords": [
+                "agent",
+                "startup",
+                "sierra",
+                "valued",
+                "$15b",
+                "$950m",
+                "funding",
+                "round"
+            ],
+            "base_youtube_score": 33.24,
+            "demand_score": 8,
+            "competition_score": 15,
+            "content_gap_score": 38.8,
+            "originality_opportunity": 50,
+            "highest_views": 3,
+            "median_views": 3,
+            "recent_videos": 0,
+            "topic_intelligence_score": 34.06,
+            "youtube_angles": [
+                {
+                    "angle_type": "PROBLEM",
+                    "title": "The Problem Nobody Sees in AI Agents",
+                    "purpose": "Create curiosity around a hidden risk.",
+                    "angle_score": 44.54
+                },
+                {
+                    "angle_type": "MONEY",
+                    "title": "How AI Agents Could Change the AI Business",
+                    "purpose": "Focus on money, business impact and economics.",
+                    "angle_score": 42.54
+                },
+                {
+                    "angle_type": "STORY",
+                    "title": "How AI Agents Became AI's Next Big Story",
+                    "purpose": "Turn the development into a documentary story.",
+                    "angle_score": 42.54
+                },
+                {
+                    "angle_type": "FUTURE",
+                    "title": "Where AI Agents Is Heading Next",
+                    "purpose": "Explain future implications.",
+                    "angle_score": 40.54
+                },
+                {
+                    "angle_type": "EXPLAINER",
+                    "title": "What Is Really Happening With AI Agents?",
+                    "purpose": "Explain the underlying development simply.",
+                    "angle_score": 37.54
+                }
+            ]
+        },
+        {
+            "rank": 15,
+            "original_news_title": "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage - businesswire.com",
+            "clean_topic": "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage",
+            "subject": "AI Robotics",
+            "keywords": [
+                "faraday",
+                "future",
+                "believes",
+                "fcc",
+                "policy",
+                "robotics",
+                "strengthens",
+                "position",
+                "accelerate",
+                "ecosystem",
+                "deployment",
+                "value"
+            ],
+            "base_youtube_score": 32.8,
+            "demand_score": 0,
+            "competition_score": 0,
+            "content_gap_score": 40.0,
+            "originality_opportunity": 50,
+            "highest_views": 0,
+            "median_views": 0,
+            "recent_videos": 0,
+            "topic_intelligence_score": 33.18,
+            "youtube_angles": [
+                {
+                    "angle_type": "PROBLEM",
+                    "title": "The Problem Nobody Sees in AI Robotics",
+                    "purpose": "Create curiosity around a hidden risk.",
+                    "angle_score": 44.0
+                },
+                {
+                    "angle_type": "MONEY",
+                    "title": "How AI Robotics Could Change the AI Business",
+                    "purpose": "Focus on money, business impact and economics.",
+                    "angle_score": 42.0
+                },
+                {
+                    "angle_type": "STORY",
+                    "title": "How AI Robotics Became AI's Next Big Story",
+                    "purpose": "Turn the development into a documentary story.",
+                    "angle_score": 42.0
+                },
+                {
+                    "angle_type": "FUTURE",
+                    "title": "Where AI Robotics Is Heading Next",
+                    "purpose": "Explain future implications.",
+                    "angle_score": 40.0
+                },
+                {
+                    "angle_type": "EXPLAINER",
+                    "title": "What Is Really Happening With AI Robotics?",
+                    "purpose": "Explain the underlying development simply.",
+                    "angle_score": 37.0
+                }
+            ]
+        }
+    ]
+}

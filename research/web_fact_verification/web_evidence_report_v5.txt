@@ -1,0 +1,123 @@
+============================================================
+WEB EVIDENCE COLLECTION REPORT v5
+Generated: 2026-09-21T18:16:28.798838
+============================================================
+
+STORY: European AI startups are valued at just one-eighth of their US peers
+ID: VR-001
+EVIDENCE FOUND: 12
+  - [techfundingnews.com] European AI startups are valued at just one-eighth of their US peers - Tech Funding News
+  - [iclg.com] Netherlands - Fintech Laws and Regulations 2026 - ICLG
+  - [fortune.com] Exclusive: Manufacturing AI startup CADDi valued at $1.2 billion following $114 million Series D funding round - Fortune
+  - [reuters.com] AI coding agent startup Factory triples valuation to $5 billion in latest funding round - Reuters
+  - [news.crunchbase.com] Sector Snapshot: AI Takes A Growing Share Of Sales And Marketing Startup Funding - Crunchbase News
+------------------------------------------------------------
+STORY: Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia
+ID: VR-002
+EVIDENCE FOUND: 0
+------------------------------------------------------------
+STORY: 6 UK enterprise AI startups to watch, according to top VCs
+ID: VR-003
+EVIDENCE FOUND: 12
+  - [techfundingnews.com] 18 EU energy tech startups to watch, according to top VCs - Tech Funding News
+  - [accessipos.com] Upcoming IPOs 2026: 40+ Startups in the IPO Pipeline - Access IPOs
+  - [news.crunchbase.com] Sector Snapshot: AI Takes A Growing Share Of Sales And Marketing Startup Funding - Crunchbase News
+  - [techcrunch.com] Former Infosys chief’s AI startup nabs another $53M - TechCrunch
+  - [reuters.com] AI coding agent startup Factory triples valuation to $5 billion in latest funding round - Reuters
+------------------------------------------------------------
+STORY: EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think
+ID: VR-004
+EVIDENCE FOUND: 19
+  - [finance.yahoo.com] Humanoid Robots Are Getting Smarter and Capable — But Researchers Mull If Their ‘ChatGPT Moment’ Is Here? - Yahoo Finance
+  - [gatesnotes.com] The turbulent AI era is here. The choices we make now are critical. - Gates Notes
+  - [mckinsey.com] McKinsey Technology Trends Outlook 2026 - McKinsey & Company
+  - [simplywall.st] Where Does Unusual Machines (UMAC) Value Sit After Its AI Investment? - simplywall.st
+  - [seekingalpha.com] Micron: The AI Memory Cycle Still Looks Underpriced (Upgrade) (NASDAQ:MU) - Seeking Alpha
+------------------------------------------------------------
+STORY: Why Meta’s new AI agents could make sense for small businesses
+ID: VR-005
+EVIDENCE FOUND: 10
+  - [theberkshireedge.com] MICKEY FRIEDMAN: AI — Bringing loving grace or doomsday - The Berkshire Edge
+  - [businessinsider.com] AI labs are losing control of agents just as they want to give them more control over your life - Business Insider
+  - [blogs.microsoft.com] What we’ve learned from Microsoft’s own AI transformation - The Official Microsoft Blog
+  - [nytimes.com] Opinion | The ‘But China!’ Dilemma Driving the A.I. Race - The New York Times
+  - [t2conline.com] The Next AI Problem: Who Is Watching the AI Agents? - Times Square Chronicles
+------------------------------------------------------------
+STORY: The 5 Types of AI Investment–and How to Capture Their Value
+ID: VR-006
+EVIDENCE FOUND: 10
+  - [mckinsey.com] McKinsey Technology Trends Outlook 2026 - McKinsey & Company
+  - [bcg.com] AI and the New Economics of Rail - Boston Consulting Group
+  - [rhg.com] Examining China’s AI Financing - Rhodium Group
+  - [troweprice.com] Why fixed income is critical for the AI supercycle - T. Rowe Price
+  - [webull.com] AI Stock Analysis: How US Investors Use AI for Smarter Research - webull.com
+------------------------------------------------------------
+STORY: Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop
+ID: VR-007
+EVIDENCE FOUND: 12
+  - [techstory.in] Weekly Startup Funding News - TechStory
+  - [techstory.in] Jeff Dean’s Discovery Loop Targets $50 Bn Valuation in New Funding Round - TechStory
+  - [ft.com] Google DeepMind offshoot nears $4bn valuation just a month after founding - Financial Times
+  - [fortune.com] Exclusive: Manufacturing AI startup CADDi valued at $1.2 billion following $114 million Series D funding round - Fortune
+  - [nytimes.com] OpenAI Considers New Financing at a $1.5 Trillion Valuation - The New York Times
+------------------------------------------------------------
+STORY: Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI
+ID: VR-008
+EVIDENCE FOUND: 4
+  - [agbi.com] War fears lead to AI revenue growth in Saudi Arabia - Arabian Gulf Business Insight | AGBI
+  - [agbi.com] AI could hide underwater, but challenges run deep - Arabian Gulf Business Insight | AGBI
+  - [agbi.com] War damage forces costly rethink of AI infrastructure - Arabian Gulf Business Insight | AGBI
+  - [gulfbusiness.com] GCC can balance AI innovation and safety, says KnowBe4 expert - Gulf Business
+------------------------------------------------------------
+STORY: When an AI Agent Acts for the Company, Who Is Liable?
+ID: VR-009
+EVIDENCE FOUND: 10
+  - [pymnts.com] Ninth Circuit Rules AI Agents Act on Behalf of Users, Not Developers - PYMNTS.com
+  - [thefashionlaw.com] When an AI Agent Makes a Purchase, Who Is Responsible? - The Fashion Law
+  - [broadbandbreakfast.com] From Copyright and Privacy to Agents, AI Governance Is Racing to Keep Up - Broadband Breakfast
+  - [politico.com] Hugging Face CEO: Advanced AI models require new transparency mandates - Politico
+  - [reuters.com] Meta's Zuckerberg says AI labs have enough incentive to build safely - Reuters
+------------------------------------------------------------
+STORY: AI agent startup Sierra valued at $15B in new $950M funding round
+ID: VR-010
+EVIDENCE FOUND: 3
+  - [cryptonews.net] AI assistant startup Instinct targets $10B valuation in new funding talks: Report - cryptonews.net
+  - [cryptobriefing.com] AI assistant startup Instinct targets $10B valuation in new funding talks: Report - Crypto Briefing
+  - [ascendants.in] Instinct Seeks $1 Billion at $10 Billion Valuation as 100,000-User AI Assistant Faces Capacity Constraints - ascendants.in
+------------------------------------------------------------
+STORY: New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend
+ID: VR-011
+EVIDENCE FOUND: 0
+------------------------------------------------------------
+STORY: Six breakthrough business models reshaping global growth
+ID: VR-012
+EVIDENCE FOUND: 1
+  - [mckinsey.com] McKinsey Technology Trends Outlook 2026 - McKinsey & Company
+------------------------------------------------------------
+STORY: OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI
+ID: VR-013
+EVIDENCE FOUND: 12
+  - [openai.com] Our framework for reporting model misalignment - OpenAI
+  - [businessinsider.com] This startup is putting OpenAI's AI to work inside law firms - Business Insider
+  - [colombiaone.com] Colombian Tech Firm Brings Its Talent to OpenAI’s Global Ecosystem - ColombiaOne.com
+  - [britannica.com] OpenAI | ChatGPT, Sam Altman, & Microsoft - Britannica
+  - [unite.ai] OpenAI Introduces Astra for Law With Legal Search and Trusted Access - unite.ai
+------------------------------------------------------------
+STORY: Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa
+ID: VR-014
+EVIDENCE FOUND: 6
+  - [dabafinance.com] Askya Launches AI Growth Program for African Startups - Dabafinance
+  - [techinafrica.com] Egypt’s Synapse Analytics Raises $13 Million Series A to Expand AI Risk Platform - Tech In Africa
+  - [techinafrica.com] African AI Startups Grow as Early-Stage Funding Pipeline Shrinks - Tech In Africa
+  - [techinafrica.com] Senegal Refocuses Digital Strategy on Sovereign Cloud and AI - Tech In Africa
+  - [techinafrica.com] SiGMA Opens 2027 Africa Startup Pitch Applications - Tech In Africa
+------------------------------------------------------------
+STORY: Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage
+ID: VR-015
+EVIDENCE FOUND: 5
+  - [businesswire.com] Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage - Business Wire
+  - [businesswire.com] Faraday Future Global CEO YT Jia Shares Weekly Investor Update: Sets Another Monthly Robotics Sales Record, Launches the EAI Robotics “Built in USA” Acceleration Program, Previews the FF “Built in USA” Industry Chain Partner Recruitment Conference - Business Wire
+  - [finance.yahoo.com] Faraday Future Announces Execution Roadmap for Its "Built in USA" Acceleration Program and Launches Distributor Recruitment; Targets to Bring Its Robot Factory Online by Year-End and First New EAI Device Product Off the Line in February 2027 - Yahoo Finance
+  - [chartmill.com] Top movers in Friday's after hours session - ChartMill
+  - [businesswire.com] Faraday Future Announces Q2 Results: Record $1.35 Million Revenue in H1 2026; Robotics Enters New Phase of Revenue Acceleration with Positive Contribution Margin; Liability Down $100 Million YoY; Upgrades to “Four-Core Full-Stack AI” Strategy - Business Wire
+------------------------------------------------------------

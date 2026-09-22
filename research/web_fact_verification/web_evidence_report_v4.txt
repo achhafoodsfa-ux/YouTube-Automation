@@ -1,0 +1,223 @@
+WEB EVIDENCE COLLECTION REPORT v4
+======================================================================
+Generated: 2026-09-18T15:27:26.829036
+Stories: 15
+
+IMPORTANT
+Google News wrappers are NEVER treated as evidence.
+Publisher identity uses RSS source name + actual domain.
+Evidence collection is NOT factual verification.
+No story is automatically marked VERIFIED.
+
+STORY SUMMARY
+----------------------------------------------------------------------
+
+VR-001
+Title: European AI startups are valued at just one-eighth of their US peers
+Status: OTHER_SOURCE_COVERAGE
+Search results: 49
+Publisher URLs: 1
+Fetched: 1
+Primary: 0
+Independent: 0
+Other: 1
+Verification: NOT VERIFIED
+
+Sources:
+  [OTHER] Tech Funding News | UNMATCHED | SUCCESS | RSS=Tech Funding News | https://www.google-analytics.com/analytics.js
+
+VR-002
+Title: Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia
+Status: PARTIAL_SOURCE_COVERAGE
+Search results: 27
+Publisher URLs: 1
+Fetched: 1
+Primary: 0
+Independent: 1
+Other: 0
+Verification: NOT VERIFIED
+
+Sources:
+  [INDEPENDENT] Yahoo Finance | RSS_SOURCE | SUCCESS | RSS=Yahoo Finance | https://www.google-analytics.com/analytics.js
+
+VR-003
+Title: 6 UK enterprise AI startups to watch, according to top VCs
+Status: OTHER_SOURCE_COVERAGE
+Search results: 60
+Publisher URLs: 1
+Fetched: 1
+Primary: 0
+Independent: 0
+Other: 1
+Verification: NOT VERIFIED
+
+Sources:
+  [OTHER] Tech Funding News | UNMATCHED | SUCCESS | RSS=Tech Funding News | https://www.google-analytics.com/analytics.js
+
+VR-004
+Title: EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think
+Status: PARTIAL_SOURCE_COVERAGE
+Search results: 51
+Publisher URLs: 1
+Fetched: 1
+Primary: 0
+Independent: 1
+Other: 0
+Verification: NOT VERIFIED
+
+Sources:
+  [INDEPENDENT] Yahoo Finance | RSS_SOURCE | SUCCESS | RSS=Yahoo Finance | https://www.google-analytics.com/analytics.js
+
+VR-005
+Title: Why Meta’s new AI agents could make sense for small businesses
+Status: OTHER_SOURCE_COVERAGE
+Search results: 37
+Publisher URLs: 1
+Fetched: 1
+Primary: 0
+Independent: 0
+Other: 1
+Verification: NOT VERIFIED
+
+Sources:
+  [OTHER] fastcompany.com | UNMATCHED | SUCCESS | RSS=fastcompany.com | https://www.google-analytics.com/analytics.js
+
+VR-006
+Title: The 5 Types of AI Investment–and How to Capture Their Value
+Status: OTHER_SOURCE_COVERAGE
+Search results: 13
+Publisher URLs: 1
+Fetched: 1
+Primary: 0
+Independent: 0
+Other: 1
+Verification: NOT VERIFIED
+
+Sources:
+  [OTHER] Harvard Business Review | UNMATCHED | SUCCESS | RSS=Harvard Business Review | https://www.google-analytics.com/analytics.js
+
+VR-007
+Title: Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop
+Status: OTHER_SOURCE_COVERAGE
+Search results: 42
+Publisher URLs: 1
+Fetched: 1
+Primary: 0
+Independent: 0
+Other: 1
+Verification: NOT VERIFIED
+
+Sources:
+  [OTHER] Tech Funding News | UNMATCHED | SUCCESS | RSS=Tech Funding News | https://www.google-analytics.com/analytics.js
+
+VR-008
+Title: Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI
+Status: OTHER_SOURCE_COVERAGE
+Search results: 12
+Publisher URLs: 1
+Fetched: 1
+Primary: 0
+Independent: 0
+Other: 1
+Verification: NOT VERIFIED
+
+Sources:
+  [OTHER] Arabian Gulf Business Insight | AGBI | UNMATCHED | SUCCESS | RSS=Arabian Gulf Business Insight | AGBI | https://www.google-analytics.com/analytics.js
+
+VR-009
+Title: When an AI Agent Acts for the Company, Who Is Liable?
+Status: OTHER_SOURCE_COVERAGE
+Search results: 15
+Publisher URLs: 1
+Fetched: 1
+Primary: 0
+Independent: 0
+Other: 1
+Verification: NOT VERIFIED
+
+Sources:
+  [OTHER] mexicobusiness.news | UNMATCHED | SUCCESS | RSS=mexicobusiness.news | https://www.google-analytics.com/analytics.js
+
+VR-010
+Title: AI agent startup Sierra valued at $15B in new $950M funding round
+Status: OTHER_SOURCE_COVERAGE
+Search results: 48
+Publisher URLs: 1
+Fetched: 1
+Primary: 0
+Independent: 0
+Other: 1
+Verification: NOT VERIFIED
+
+Sources:
+  [OTHER] SiliconANGLE | UNMATCHED | SUCCESS | RSS=SiliconANGLE | https://www.google-analytics.com/analytics.js
+
+VR-011
+Title: New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend
+Status: OTHER_SOURCE_COVERAGE
+Search results: 16
+Publisher URLs: 1
+Fetched: 1
+Primary: 0
+Independent: 0
+Other: 1
+Verification: NOT VERIFIED
+
+Sources:
+  [OTHER] TMX Newsfile | UNMATCHED | SUCCESS | RSS=TMX Newsfile | https://www.google-analytics.com/analytics.js
+
+VR-012
+Title: Six breakthrough business models reshaping global growth
+Status: OTHER_SOURCE_COVERAGE
+Search results: 16
+Publisher URLs: 1
+Fetched: 1
+Primary: 0
+Independent: 0
+Other: 1
+Verification: NOT VERIFIED
+
+Sources:
+  [OTHER] mckinsey.com | UNMATCHED | SUCCESS | RSS=mckinsey.com | https://www.google-analytics.com/analytics.js
+
+VR-013
+Title: OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI
+Status: OTHER_SOURCE_COVERAGE
+Search results: 50
+Publisher URLs: 1
+Fetched: 1
+Primary: 0
+Independent: 0
+Other: 1
+Verification: NOT VERIFIED
+
+Sources:
+  [OTHER] medium.com | UNMATCHED | SUCCESS | RSS=medium.com | https://www.google-analytics.com/analytics.js
+
+VR-014
+Title: Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa
+Status: OTHER_SOURCE_COVERAGE
+Search results: 48
+Publisher URLs: 1
+Fetched: 1
+Primary: 0
+Independent: 0
+Other: 1
+Verification: NOT VERIFIED
+
+Sources:
+  [OTHER] Tech In Africa | UNMATCHED | SUCCESS | RSS=Tech In Africa | https://www.google-analytics.com/analytics.js
+
+VR-015
+Title: Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage
+Status: OTHER_SOURCE_COVERAGE
+Search results: 41
+Publisher URLs: 1
+Fetched: 1
+Primary: 0
+Independent: 0
+Other: 1
+Verification: NOT VERIFIED
+
+Sources:
+  [OTHER] ChartMill | UNMATCHED | SUCCESS | RSS=ChartMill | https://www.google-analytics.com/analytics.js

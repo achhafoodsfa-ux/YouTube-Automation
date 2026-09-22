@@ -1,0 +1,202 @@
+SOURCE VERIFICATION ENGINE v1.0
+======================================================================
+
+Channel: AI & Future Technology
+Target Market: United States
+Stories Verified: 15
+
+RANK #1
+Title: Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia - Gadget Review
+Confidence: 0.0/100
+Decision: WEAK
+Source Count: 0
+Verification Score: 0
+Cross Source Agreement: 0
+Reason: Insufficient source evidence.
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #2
+Title: European AI startups are valued at just one-eighth of their US peers - Tech Funding News
+Confidence: 0.0/100
+Decision: WEAK
+Source Count: 0
+Verification Score: 0
+Cross Source Agreement: 0
+Reason: Insufficient source evidence.
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #3
+Title: Why Meta’s new AI agents could make sense for small businesses - LinkedIn
+Confidence: 0.0/100
+Decision: WEAK
+Source Count: 0
+Verification Score: 0
+Cross Source Agreement: 0
+Reason: Insufficient source evidence.
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #4
+Title: The 5 Types of AI Investment–and How to Capture Their Value - Harvard Business Review
+Confidence: 0.0/100
+Decision: WEAK
+Source Count: 0
+Verification Score: 0
+Cross Source Agreement: 0
+Reason: Insufficient source evidence.
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #5
+Title: When an AI Agent Acts for the Company, Who Is Liable? - Mexico Business News
+Confidence: 0.0/100
+Decision: WEAK
+Source Count: 0
+Verification Score: 0
+Cross Source Agreement: 0
+Reason: Insufficient source evidence.
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #6
+Title: 6 UK enterprise AI startups to watch, according to top VCs - Tech Funding News
+Confidence: 0.0/100
+Decision: WEAK
+Source Count: 0
+Verification Score: 0
+Cross Source Agreement: 0
+Reason: Insufficient source evidence.
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #7
+Title: New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend - Yahoo Finance
+Confidence: 0.0/100
+Decision: WEAK
+Source Count: 0
+Verification Score: 0
+Cross Source Agreement: 0
+Reason: Insufficient source evidence.
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #8
+Title: Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI
+Confidence: 0.0/100
+Decision: WEAK
+Source Count: 0
+Verification Score: 0
+Cross Source Agreement: 0
+Reason: Insufficient source evidence.
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #9
+Title: EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think - Yahoo Finance
+Confidence: 0.0/100
+Decision: WEAK
+Source Count: 0
+Verification Score: 0
+Cross Source Agreement: 0
+Reason: Insufficient source evidence.
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #10
+Title: Six breakthrough business models reshaping global growth - McKinsey & Company
+Confidence: 0.0/100
+Decision: WEAK
+Source Count: 0
+Verification Score: 0
+Cross Source Agreement: 0
+Reason: Insufficient source evidence.
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #11
+Title: OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI
+Confidence: 0.0/100
+Decision: WEAK
+Source Count: 0
+Verification Score: 0
+Cross Source Agreement: 0
+Reason: Insufficient source evidence.
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #12
+Title: Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop - Tech Funding News
+Confidence: 0.0/100
+Decision: WEAK
+Source Count: 0
+Verification Score: 0
+Cross Source Agreement: 0
+Reason: Insufficient source evidence.
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #13
+Title: AI agent startup Sierra valued at $15B in new $950M funding round - SiliconANGLE
+Confidence: 0.0/100
+Decision: WEAK
+Source Count: 0
+Verification Score: 0
+Cross Source Agreement: 0
+Reason: Insufficient source evidence.
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #14
+Title: Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage - businesswire.com
+Confidence: 0.0/100
+Decision: WEAK
+Source Count: 0
+Verification Score: 0
+Cross Source Agreement: 0
+Reason: Insufficient source evidence.
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+
+RANK #15
+Title: Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa
+Confidence: 0.0/100
+Decision: WEAK
+Source Count: 0
+Verification Score: 0
+Cross Source Agreement: 0
+Reason: Insufficient source evidence.
+
+TOP SOURCES:
+
+----------------------------------------------------------------------
+

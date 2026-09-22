@@ -1,0 +1,136 @@
+{
+    "channel_id": "CHANNEL_001",
+    "channel_name": null,
+    "channel_status": "ACTIVE",
+    "created_at": "2026-09-15T17:24:25.440555",
+    "channel_identity": {
+        "primary_niche": "AI & Future Technology",
+        "sub_niches": [
+            "AI Tools",
+            "AI Agents",
+            "AI Automation",
+            "AI Companies",
+            "AI Business",
+            "Future Technology"
+        ],
+        "target_country": "United States",
+        "target_language": "English",
+        "target_audience": "Technology and business interested viewers primarily in the United States",
+        "content_style": "Faceless Documentary / Explainer",
+        "content_format": "Long-form YouTube Videos"
+    },
+    "strategy": {
+        "niche_locked": true,
+        "market_locked": true,
+        "language_locked": true,
+        "style_locked": true,
+        "allow_related_topics": true,
+        "allow_sub_niche_topics": true,
+        "allow_major_niche_change": false,
+        "new_channel_required_for_different_niche": true
+    },
+    "topic_rules": {
+        "minimum_niche_relevance": 70,
+        "minimum_audience_relevance": 70,
+        "minimum_opportunity_score": 65,
+        "minimum_content_depth": 60,
+        "maximum_production_difficulty": 80,
+        "allow_sub_niche_topics": true,
+        "reject_unrelated_topics": true,
+        "reject_low_opportunity_topics": true,
+        "reject_high_copyright_risk_topics": true
+    },
+    "market_strategy": {
+        "primary_market": "United States",
+        "secondary_markets": [
+            "United Kingdom",
+            "Canada",
+            "Australia"
+        ],
+        "market_selection_mode": "AUTONOMOUS_WITHIN_CHANNEL",
+        "market_can_change": true,
+        "primary_market_can_change": false
+    },
+    "content_strategy": {
+        "faceless": true,
+        "original_research": true,
+        "original_script": true,
+        "copyright_safe": true,
+        "fact_check_required": true,
+        "visual_relevance_required": true,
+        "short_shots_preferred": true,
+        "shot_duration_seconds": {
+            "minimum": 3,
+            "maximum": 5
+        },
+        "video_length_minutes": {
+            "minimum": 8,
+            "maximum": 20
+        }
+    },
+    "approved_topic_categories": [
+        "AI Tools",
+        "AI Agents",
+        "AI Automation",
+        "AI Companies",
+        "AI Startups",
+        "AI Business",
+        "AI Productivity",
+        "AI Software",
+        "Generative AI",
+        "Robotics",
+        "Future Technology",
+        "Technology Business",
+        "AI Industry Trends",
+        "AI Jobs and Careers",
+        "AI Economy"
+    ],
+    "blocked_topic_categories": [
+        "Celebrity Gossip",
+        "General Entertainment",
+        "Sports",
+        "Unrelated Politics",
+        "General Cooking",
+        "Random Gaming",
+        "Unrelated Travel",
+        "Unrelated News",
+        "Adult Content",
+        "Copyrighted Reuploads"
+    ],
+    "performance_learning": {
+        "enabled": true,
+        "learning_mode": "CONTINUOUS",
+        "track": [
+            "views",
+            "click_through_rate",
+            "average_view_duration",
+            "audience_retention",
+            "watch_time",
+            "likes",
+            "comments",
+            "shares",
+            "subscribers_gained",
+            "impressions",
+            "returning_viewers"
+        ],
+        "use_performance_for_future_topics": true,
+        "use_performance_for_title_strategy": true,
+        "use_performance_for_thumbnail_strategy": true,
+        "use_performance_for_content_strategy": true
+    },
+    "channel_history": {
+        "videos_published": 0,
+        "topics_used": [],
+        "successful_topics": [],
+        "weak_topics": [],
+        "rejected_topics": [],
+        "best_performing_topic": null,
+        "best_performing_video": null
+    },
+    "new_channel_opportunities": {
+        "enabled": true,
+        "detect_other_profitable_niches": true,
+        "never_switch_current_channel_automatically": true,
+        "create_new_channel_recommendation": true
+    }
+}

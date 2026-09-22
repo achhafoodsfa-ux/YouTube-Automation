@@ -1,0 +1,393 @@
+ANGLE ENGINE v1.0
+======================================================================
+
+01. European AI startups are valued at just one-eighth of their US peers
+Subject: AI Startups
+Entity: AI Startups
+
+  1. OPPORTUNITY | 67.7/100
+     Why Investors Are Betting Big on AI Startups
+     Focus: Growth, opportunity and market potential
+
+  2. DOCUMENTARY | 66.7/100
+     Inside the Rise of AI Startups: The AI Story Behind the Hype
+     Focus: Story, timeline, people and turning points
+
+  3. FUTURE | 62.7/100
+     What AI Startups's Rise Means for the Future of AI
+     Focus: Future impact and technological change
+
+  4. BUSINESS | 61.7/100
+     How AI Startups Could Change the AI Business
+     Focus: Money, business model, winners and losers
+
+  5. CONFLICT | 61.7/100
+     The Biggest Problem AI Startups Still Has to Solve
+     Focus: Problem, tension and consequences
+
+----------------------------------------------------------------------
+
+02. Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia
+Subject: Nvidia & AI Economics
+Entity: Nvidia
+
+  1. BUSINESS | 66.3/100
+     Why Nvidia Is Winning While the AI Industry Burns Money
+     Focus: Money, business model, winners and losers
+
+  2. DOCUMENTARY | 63.3/100
+     Inside the Rise of Nvidia: The AI Story Behind the Hype
+     Focus: Story, timeline, people and turning points
+
+  3. OPPORTUNITY | 59.3/100
+     Why Nvidia Could Be AI's Next Big Opportunity
+     Focus: Growth, opportunity and market potential
+
+  4. FUTURE | 59.3/100
+     Where Nvidia Goes From Here Could Change AI
+     Focus: Future impact and technological change
+
+  5. CONFLICT | 58.3/100
+     The Biggest Problem Nvidia Still Has to Solve
+     Focus: Problem, tension and consequences
+
+----------------------------------------------------------------------
+
+03. Six breakthrough business models reshaping global growth
+Subject: AI Business Models
+Entity: AI Business Models
+
+  1. BUSINESS | 69.2/100
+     Why AI Business Models Is Winning While the AI Industry Burns Money
+     Focus: Money, business model, winners and losers
+
+  2. OPPORTUNITY | 62.2/100
+     Why Investors Are Betting Big on AI Business Models
+     Focus: Growth, opportunity and market potential
+
+  3. FUTURE | 62.2/100
+     Where AI Business Models Goes From Here Could Change AI
+     Focus: Future impact and technological change
+
+  4. DOCUMENTARY | 62.2/100
+     The AI Story Behind AI Business Models's Rise
+     Focus: Story, timeline, people and turning points
+
+  5. CONFLICT | 61.2/100
+     The Biggest Problem AI Business Models Still Has to Solve
+     Focus: Problem, tension and consequences
+
+----------------------------------------------------------------------
+
+04. Why Meta’s new AI agents could make sense for small businesses
+Subject: AI Agents
+Entity: Meta
+
+  1. BUSINESS | 64.5/100
+     Why Meta Is Winning While the AI Industry Burns Money
+     Focus: Money, business model, winners and losers
+
+  2. FUTURE | 62.5/100
+     What Meta's Rise Means for the Future of AI
+     Focus: Future impact and technological change
+
+  3. OPPORTUNITY | 57.5/100
+     Why Investors Are Betting Big on Meta
+     Focus: Growth, opportunity and market potential
+
+  4. DOCUMENTARY | 57.5/100
+     The AI Story Behind Meta's Rise
+     Focus: Story, timeline, people and turning points
+
+  5. CONFLICT | 56.5/100
+     The Biggest Problem Meta Still Has to Solve
+     Focus: Problem, tension and consequences
+
+----------------------------------------------------------------------
+
+05. 6 UK enterprise AI startups to watch, according to top VCs
+Subject: AI Startups
+Entity: AI Startups
+
+  1. OPPORTUNITY | 63.95/100
+     Why Investors Are Betting Big on AI Startups
+     Focus: Growth, opportunity and market potential
+
+  2. DOCUMENTARY | 62.95/100
+     Inside the Rise of AI Startups: The AI Story Behind the Hype
+     Focus: Story, timeline, people and turning points
+
+  3. FUTURE | 58.95/100
+     What AI Startups's Rise Means for the Future of AI
+     Focus: Future impact and technological change
+
+  4. BUSINESS | 57.95/100
+     How AI Startups Could Change the AI Business
+     Focus: Money, business model, winners and losers
+
+  5. CONFLICT | 57.95/100
+     The Biggest Problem AI Startups Still Has to Solve
+     Focus: Problem, tension and consequences
+
+----------------------------------------------------------------------
+
+06. EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think
+Subject: AI Investment & Business
+Entity: AI Investment & Business
+
+  1. BUSINESS | 68.25/100
+     Why AI Investment & Business Is Winning While the AI Industry Burns Money
+     Focus: Money, business model, winners and losers
+
+  2. FUTURE | 66.25/100
+     What AI Investment & Business's Rise Means for the Future of AI
+     Focus: Future impact and technological change
+
+  3. DOCUMENTARY | 65.25/100
+     Inside the Rise of AI Investment & Business: The AI Story Behind the Hype
+     Focus: Story, timeline, people and turning points
+
+  4. OPPORTUNITY | 61.25/100
+     Why AI Investment & Business Could Be AI's Next Big Opportunity
+     Focus: Growth, opportunity and market potential
+
+  5. CONFLICT | 60.25/100
+     The Hidden Problem With AI Investment & Business Nobody Is Talking About
+     Focus: Problem, tension and consequences
+
+----------------------------------------------------------------------
+
+07. Saudi company launches fund to build two data centres
+Subject: AI Investment & Business
+Entity: AI Investment & Business
+
+  1. BUSINESS | 67.4/100
+     How AI Investment & Business Could Change the AI Business
+     Focus: Money, business model, winners and losers
+
+  2. OPPORTUNITY | 65.4/100
+     Why Investors Are Betting Big on AI Investment & Business
+     Focus: Growth, opportunity and market potential
+
+  3. FUTURE | 65.4/100
+     What AI Investment & Business's Rise Means for the Future of AI
+     Focus: Future impact and technological change
+
+  4. DOCUMENTARY | 64.4/100
+     Inside the Rise of AI Investment & Business: The AI Story Behind the Hype
+     Focus: Story, timeline, people and turning points
+
+  5. CONFLICT | 59.4/100
+     The Biggest Problem AI Investment & Business Still Has to Solve
+     Focus: Problem, tension and consequences
+
+----------------------------------------------------------------------
+
+08. When an AI Agent Acts for the Company, Who Is Liable?
+Subject: AI Agents
+Entity: AI Agents
+
+  1. CONFLICT | 59.45/100
+     The Hidden Problem With AI Agents Nobody Is Talking About
+     Focus: Problem, tension and consequences
+
+  2. FUTURE | 57.45/100
+     What AI Agents's Rise Means for the Future of AI
+     Focus: Future impact and technological change
+
+  3. DOCUMENTARY | 56.45/100
+     Inside the Rise of AI Agents: The AI Story Behind the Hype
+     Focus: Story, timeline, people and turning points
+
+  4. OPPORTUNITY | 52.45/100
+     Why AI Agents Could Be AI's Next Big Opportunity
+     Focus: Growth, opportunity and market potential
+
+  5. BUSINESS | 51.45/100
+     How AI Agents Could Change the AI Business
+     Focus: Money, business model, winners and losers
+
+----------------------------------------------------------------------
+
+09. OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence
+Subject: OpenAI
+Entity: Openai
+
+  1. BUSINESS | 63.2/100
+     Why Openai Is Winning While the AI Industry Burns Money
+     Focus: Money, business model, winners and losers
+
+  2. FUTURE | 61.2/100
+     What Openai's Rise Means for the Future of AI
+     Focus: Future impact and technological change
+
+  3. DOCUMENTARY | 60.2/100
+     Inside the Rise of Openai: The AI Story Behind the Hype
+     Focus: Story, timeline, people and turning points
+
+  4. OPPORTUNITY | 56.2/100
+     Why Investors Are Betting Big on Openai
+     Focus: Growth, opportunity and market potential
+
+  5. CONFLICT | 55.2/100
+     The Biggest Problem Openai Still Has to Solve
+     Focus: Problem, tension and consequences
+
+----------------------------------------------------------------------
+
+10. New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend
+Subject: AI Automation
+Entity: AI Automation
+
+  1. CONFLICT | 62.15/100
+     The Hidden Problem With AI Automation Nobody Is Talking About
+     Focus: Problem, tension and consequences
+
+  2. FUTURE | 60.15/100
+     What AI Automation's Rise Means for the Future of AI
+     Focus: Future impact and technological change
+
+  3. DOCUMENTARY | 59.15/100
+     Inside the Rise of AI Automation: The AI Story Behind the Hype
+     Focus: Story, timeline, people and turning points
+
+  4. OPPORTUNITY | 55.15/100
+     Why AI Automation Could Be AI's Next Big Opportunity
+     Focus: Growth, opportunity and market potential
+
+  5. BUSINESS | 54.15/100
+     How AI Automation Could Change the AI Business
+     Focus: Money, business model, winners and losers
+
+----------------------------------------------------------------------
+
+11. The 5 Types of AI Investment–and How to Capture Their Value
+Subject: AI Investment & Business
+Entity: AI Investment & Business
+
+  1. BUSINESS | 58.5/100
+     Why AI Investment & Business Is Winning While the AI Industry Burns Money
+     Focus: Money, business model, winners and losers
+
+  2. OPPORTUNITY | 56.5/100
+     Why Investors Are Betting Big on AI Investment & Business
+     Focus: Growth, opportunity and market potential
+
+  3. FUTURE | 51.5/100
+     Where AI Investment & Business Goes From Here Could Change AI
+     Focus: Future impact and technological change
+
+  4. DOCUMENTARY | 51.5/100
+     The AI Story Behind AI Investment & Business's Rise
+     Focus: Story, timeline, people and turning points
+
+  5. CONFLICT | 50.5/100
+     The Biggest Problem AI Investment & Business Still Has to Solve
+     Focus: Problem, tension and consequences
+
+----------------------------------------------------------------------
+
+12. Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop
+Subject: AI Startups
+Entity: Google
+
+  1. BUSINESS | 53.95/100
+     Why Google Is Winning While the AI Industry Burns Money
+     Focus: Money, business model, winners and losers
+
+  2. OPPORTUNITY | 51.95/100
+     Why Investors Are Betting Big on Google
+     Focus: Growth, opportunity and market potential
+
+  3. FUTURE | 51.95/100
+     What Google's Rise Means for the Future of AI
+     Focus: Future impact and technological change
+
+  4. DOCUMENTARY | 50.95/100
+     Inside the Rise of Google: The AI Story Behind the Hype
+     Focus: Story, timeline, people and turning points
+
+  5. CONFLICT | 45.95/100
+     The Biggest Problem Google Still Has to Solve
+     Focus: Problem, tension and consequences
+
+----------------------------------------------------------------------
+
+13. Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups
+Subject: AI Startups
+Entity: AI Startups
+
+  1. BUSINESS | 50.75/100
+     Why AI Startups Is Winning While the AI Industry Burns Money
+     Focus: Money, business model, winners and losers
+
+  2. OPPORTUNITY | 48.75/100
+     Why Investors Are Betting Big on AI Startups
+     Focus: Growth, opportunity and market potential
+
+  3. FUTURE | 48.75/100
+     What AI Startups's Rise Means for the Future of AI
+     Focus: Future impact and technological change
+
+  4. DOCUMENTARY | 47.75/100
+     Inside the Rise of AI Startups: The AI Story Behind the Hype
+     Focus: Story, timeline, people and turning points
+
+  5. CONFLICT | 42.75/100
+     The Biggest Problem AI Startups Still Has to Solve
+     Focus: Problem, tension and consequences
+
+----------------------------------------------------------------------
+
+14. AI agent startup Sierra valued at $15B in new $950M funding round
+Subject: AI Agents
+Entity: Sierra
+
+  1. BUSINESS | 48.95/100
+     Why Sierra Is Winning While the AI Industry Burns Money
+     Focus: Money, business model, winners and losers
+
+  2. OPPORTUNITY | 46.95/100
+     Why Investors Are Betting Big on Sierra
+     Focus: Growth, opportunity and market potential
+
+  3. FUTURE | 46.95/100
+     What Sierra's Rise Means for the Future of AI
+     Focus: Future impact and technological change
+
+  4. DOCUMENTARY | 45.95/100
+     Inside the Rise of Sierra: The AI Story Behind the Hype
+     Focus: Story, timeline, people and turning points
+
+  5. CONFLICT | 40.95/100
+     The Biggest Problem Sierra Still Has to Solve
+     Focus: Problem, tension and consequences
+
+----------------------------------------------------------------------
+
+15. Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage
+Subject: AI Robotics
+Entity: Faraday Future
+
+  1. FUTURE | 47.5/100
+     What Faraday Future's Rise Means for the Future of AI
+     Focus: Future impact and technological change
+
+  2. DOCUMENTARY | 46.5/100
+     Inside the Rise of Faraday Future: The AI Story Behind the Hype
+     Focus: Story, timeline, people and turning points
+
+  3. OPPORTUNITY | 42.5/100
+     Why Faraday Future Could Be AI's Next Big Opportunity
+     Focus: Growth, opportunity and market potential
+
+  4. BUSINESS | 41.5/100
+     How Faraday Future Could Change the AI Business
+     Focus: Money, business model, winners and losers
+
+  5. CONFLICT | 41.5/100
+     The Biggest Problem Faraday Future Still Has to Solve
+     Focus: Problem, tension and consequences
+
+----------------------------------------------------------------------
+

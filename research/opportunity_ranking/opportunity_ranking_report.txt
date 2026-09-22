@@ -1,0 +1,321 @@
+OPPORTUNITY RANKING ENGINE v2.1
+======================================================================
+
+Channel: AI & Future Technology
+Target Market: United States
+
+RANK #1
+Score: 56.06/100
+Decision: PROMISING
+Title: Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia - Gadget Review
+Subject: AI Business
+Demand: 72.0
+Median Views Score: 87.0
+Recent Interest: 26.0
+Competition Opportunity: 32.0
+Content Gap: 56.0
+US Relevance: 55.0
+Story Strength: 38.0
+Money Potential: 33.0
+Evergreen Value: 45.0
+Trend Potential: 43.0
+Niche Relevance: 40.0
+Reason: Promising but needs further validation.
+Story Direction: Investigating the financial struggles of AI companies and Nvidia's unique situation
+
+----------------------------------------------------------------------
+
+RANK #2
+Score: 56.0/100
+Decision: PROMISING
+Title: European AI startups are valued at just one-eighth of their US peers - Tech Funding News
+Subject: AI Business
+Demand: 73.0
+Median Views Score: 64.26
+Recent Interest: 65.0
+Competition Opportunity: 29.0
+Content Gap: 55.4
+US Relevance: 35.0
+Story Strength: 57.0
+Money Potential: 57.0
+Evergreen Value: 40.0
+Trend Potential: 88.0
+Niche Relevance: 40.0
+Reason: Promising but needs further validation.
+Story Direction: Investigating the reasons behind the valuation gap and potential implications for US investors
+
+----------------------------------------------------------------------
+
+RANK #3
+Score: 54.67/100
+Decision: PROMISING
+Title: Why Meta’s new AI agents could make sense for small businesses - LinkedIn
+Subject: AI Business
+Demand: 70.0
+Median Views Score: 84.19
+Recent Interest: 19.5
+Competition Opportunity: 28.0
+Content Gap: 53.2
+US Relevance: 67.0
+Story Strength: 29.0
+Money Potential: 33.0
+Evergreen Value: 50.0
+Trend Potential: 53.0
+Niche Relevance: 50.0
+Reason: Promising but needs further validation.
+Story Direction: Exploring how Meta's AI agents can be applied to various small business scenarios
+
+----------------------------------------------------------------------
+
+RANK #4
+Score: 53.5/100
+Decision: REJECT
+Title: The 5 Types of AI Investment–and How to Capture Their Value - Harvard Business Review
+Subject: AI Investment
+Demand: 65.0
+Median Views Score: 98.4
+Recent Interest: 0
+Competition Opportunity: 32.0
+Content Gap: 51.8
+US Relevance: 43.0
+Story Strength: 49.0
+Money Potential: 41.0
+Evergreen Value: 50.0
+Trend Potential: 27.0
+Niche Relevance: 30.0
+Reason: Weak relevance to locked AI & Future Technology channel.
+Story Direction: Explore the financial implications of AI investments for US businesses.
+
+----------------------------------------------------------------------
+
+RANK #5
+Score: 53.48/100
+Decision: REJECT
+Title: When an AI Agent Acts for the Company, Who Is Liable? - Mexico Business News
+Subject: AI Business
+Demand: 73.0
+Median Views Score: 88.31
+Recent Interest: 32.5
+Competition Opportunity: 23.0
+Content Gap: 53.0
+US Relevance: 33.0
+Story Strength: 37.0
+Money Potential: 33.0
+Evergreen Value: 40.0
+Trend Potential: 61.0
+Niche Relevance: 40.0
+Reason: Weak US audience relevance.
+Story Direction: Investigating regulatory frameworks and company policies
+
+----------------------------------------------------------------------
+
+RANK #6
+Score: 50.21/100
+Decision: PROMISING
+Title: 6 UK enterprise AI startups to watch, according to top VCs - Tech Funding News
+Subject: AI Business
+Demand: 63.0
+Median Views Score: 71.5
+Recent Interest: 13.0
+Competition Opportunity: 45.0
+Content Gap: 55.8
+US Relevance: 36.0
+Story Strength: 29.0
+Money Potential: 49.0
+Evergreen Value: 40.0
+Trend Potential: 49.0
+Niche Relevance: 40.0
+Reason: Promising but needs further validation.
+Story Direction: Investigating the UK AI startup scene
+
+----------------------------------------------------------------------
+
+RANK #7
+Score: 49.7/100
+Decision: WATCH
+Title: New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend - Yahoo Finance
+Subject: AI and Future Technology
+Demand: 61.0
+Median Views Score: 68.15
+Recent Interest: 6.5
+Competition Opportunity: 53.0
+Content Gap: 57.8
+US Relevance: 40.0
+Story Strength: 29.0
+Money Potential: 33.0
+Evergreen Value: 45.0
+Trend Potential: 52.0
+Niche Relevance: 50.0
+Reason: Possible opportunity but not yet strong.
+Story Direction: Exploring the implications of a human-first workforce model on the future of AI automation
+
+----------------------------------------------------------------------
+
+RANK #8
+Score: 48.5/100
+Decision: REJECT
+Title: Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI
+Subject: AI and Future Technology
+Demand: 56.0
+Median Views Score: 48.43
+Recent Interest: 52.0
+Competition Opportunity: 57.0
+Content Gap: 56.4
+US Relevance: 23.0
+Story Strength: 30.0
+Money Potential: 41.0
+Evergreen Value: 35.0
+Trend Potential: 66.0
+Niche Relevance: 40.0
+Reason: Weak US audience relevance.
+Story Direction: Invest in Saudi Arabia's AI infrastructure
+
+----------------------------------------------------------------------
+
+RANK #9
+Score: 45.42/100
+Decision: WATCH
+Title: EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think - Yahoo Finance
+Subject: AI Business
+Demand: 50.0
+Median Views Score: 31.26
+Recent Interest: 19.5
+Competition Opportunity: 60.0
+Content Gap: 54.0
+US Relevance: 43.0
+Story Strength: 66.0
+Money Potential: 53.0
+Evergreen Value: 55.0
+Trend Potential: 46.0
+Niche Relevance: 50.0
+Reason: Possible opportunity but not yet strong.
+Story Direction: Investigating the implications of this shift on the robotics industry's growth and investment
+
+----------------------------------------------------------------------
+
+RANK #10
+Score: 45.16/100
+Decision: REJECT
+Title: Six breakthrough business models reshaping global growth - McKinsey & Company
+Subject: AI Business
+Demand: 53.0
+Median Views Score: 52.89
+Recent Interest: 0
+Competition Opportunity: 59.0
+Content Gap: 55.4
+US Relevance: 46.0
+Story Strength: 29.0
+Money Potential: 33.0
+Evergreen Value: 45.0
+Trend Potential: 27.0
+Niche Relevance: 30.0
+Reason: Weak relevance to locked AI & Future Technology channel.
+Story Direction: Exploring the impact of AI on business models and their potential to reshape global growth
+
+----------------------------------------------------------------------
+
+RANK #11
+Score: 37.35/100
+Decision: REJECT
+Title: OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI
+Subject: AI and Future Technology
+Demand: 43.0
+Median Views Score: 12.04
+Recent Interest: 32.5
+Competition Opportunity: 51.0
+Content Gap: 46.2
+US Relevance: 55.0
+Story Strength: 25.0
+Money Potential: 33.0
+Evergreen Value: 40.0
+Trend Potential: 61.0
+Niche Relevance: 50.0
+Reason: Low overall opportunity.
+Story Direction: Exploring the implications of OpenAI's deployment company on businesses and the future of AI
+
+----------------------------------------------------------------------
+
+RANK #12
+Score: 34.05/100
+Decision: REJECT
+Title: Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop - Tech Funding News
+Subject: AI Business
+Demand: 33.0
+Median Views Score: 1.13
+Recent Interest: 6.5
+Competition Opportunity: 65.0
+Content Gap: 45.8
+US Relevance: 55.0
+Story Strength: 33.0
+Money Potential: 57.0
+Evergreen Value: 40.0
+Trend Potential: 52.0
+Niche Relevance: 50.0
+Reason: Low overall opportunity.
+Story Direction: Investing in AI startups
+
+----------------------------------------------------------------------
+
+RANK #13
+Score: 29.93/100
+Decision: REJECT
+Title: AI agent startup Sierra valued at $15B in new $950M funding round - SiliconANGLE
+Subject: AI Business
+Demand: 8.0
+Median Views Score: 0
+Recent Interest: 0
+Competition Opportunity: 85.0
+Content Gap: 38.8
+US Relevance: 43.0
+Story Strength: 38.0
+Money Potential: 61.0
+Evergreen Value: 45.0
+Trend Potential: 55.0
+Niche Relevance: 50.0
+Reason: Low overall opportunity.
+Story Direction: Investing in AI: The Future of Business
+
+----------------------------------------------------------------------
+
+RANK #14
+Score: 29.7/100
+Decision: REJECT
+Title: Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage - businesswire.com
+Subject: Robotics
+Demand: 0
+Median Views Score: 0
+Recent Interest: 0
+Competition Opportunity: 100
+Content Gap: 40.0
+US Relevance: 46.0
+Story Strength: 39.0
+Money Potential: 37.0
+Evergreen Value: 40.0
+Trend Potential: 55.0
+Niche Relevance: 50.0
+Reason: Low overall opportunity.
+Story Direction: Exploring the implications of the FCC's new policy on robotics and Faraday Future's plans for global partnerships
+
+----------------------------------------------------------------------
+
+RANK #15
+Score: 27.15/100
+Decision: REJECT
+Title: Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa
+Subject: Artificial Intelligence
+Demand: 25.0
+Median Views Score: 0
+Recent Interest: 6.5
+Competition Opportunity: 65.0
+Content Gap: 41.0
+US Relevance: 20.0
+Story Strength: 30.0
+Money Potential: 41.0
+Evergreen Value: 40.0
+Trend Potential: 45.0
+Niche Relevance: 50.0
+Reason: Weak US audience relevance.
+Story Direction: Investment in African AI startups
+
+----------------------------------------------------------------------
+

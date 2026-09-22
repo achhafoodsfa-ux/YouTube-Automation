@@ -1,0 +1,27 @@
+============================================================
+FINAL STORY SELECTION REPORT
+Generated: 2026-09-21T18:32:25.196894
+============================================================
+
+WINNING STORY SELECTED FOR PRODUCTION:
+Title: EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think
+ID: VR-004
+Score: 96.8/100
+Evidence Backing: 19 independent sources
+Top Evidence URLs:
+  - https://finance.yahoo.com/technology/ai/articles/humanoid-robots-getting-smarter-capable-213040189.html
+  - https://www.gatesnotes.com/a-turbulent-ai-era-and-critical-choices-to-make
+  - https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-top-trends-in-tech
+
+------------------------------------------------------------
+RUNNER UPS:
+- [87.2] European AI startups are valued at just one-eighth of their US peers (Evidence: 12)
+- [85.6] 6 UK enterprise AI startups to watch, according to top VCs (Evidence: 12)
+- [82.4] Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop (Evidence: 12)
+- [77.6] OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI (Evidence: 12)
+
+------------------------------------------------------------
+DISQUALIFIED:
+- Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia -> Reason: Insufficient evidence (0 sources found)
+- New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend -> Reason: Insufficient evidence (0 sources found)
+- Six breakthrough business models reshaping global growth -> Reason: Insufficient evidence (1 sources found)

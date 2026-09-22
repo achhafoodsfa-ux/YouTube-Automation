@@ -1,0 +1,1037 @@
+{
+    "generated_at": "2026-09-21T18:16:28.798838",
+    "total_stories_processed": 15,
+    "evidence_database": [
+        {
+            "research_id": "VR-001",
+            "story": "European AI startups are valued at just one-eighth of their US peers",
+            "total_evidence_found": 12,
+            "evidence": [
+                {
+                    "source_domain": "techfundingnews.com",
+                    "publisher": "Tech Funding News",
+                    "title": "European AI startups are valued at just one-eighth of their US peers - Tech Funding News",
+                    "url": "https://techfundingnews.com/european-ai-startups-valuation-gap-us-pitchbook-q2-2026/",
+                    "published_date": "Tue, 15 Sep 2026 06:02:30 GMT",
+                    "search_query": "\"European AI startups are valued at just one-eighth of their US peers\""
+                },
+                {
+                    "source_domain": "iclg.com",
+                    "publisher": "ICLG",
+                    "title": "Netherlands - Fintech Laws and Regulations 2026 - ICLG",
+                    "url": "https://iclg.com/practice-areas/fintech-laws-and-regulations/netherlands/",
+                    "published_date": "Fri, 18 Sep 2026 13:24:33 GMT",
+                    "search_query": "European AI startups are valued at just one-eighth of their US peers"
+                },
+                {
+                    "source_domain": "fortune.com",
+                    "publisher": "Fortune",
+                    "title": "Exclusive: Manufacturing AI startup CADDi valued at $1.2 billion following $114 million Series D funding round - Fortune",
+                    "url": "https://fortune.com/2026/09/15/caddi-manufacturing-startup-valuation-funding-round-series-d-exclusive/",
+                    "published_date": "Tue, 15 Sep 2026 17:00:00 GMT",
+                    "search_query": "AI startups FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "reuters.com",
+                    "publisher": "Reuters",
+                    "title": "AI coding agent startup Factory triples valuation to $5 billion in latest funding round - Reuters",
+                    "url": "https://www.reuters.com/business/ai-coding-agent-startup-factory-triples-valuation-5-billion-latest-funding-round-2026-09-15/",
+                    "published_date": "Tue, 15 Sep 2026 18:23:20 GMT",
+                    "search_query": "AI startups FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "news.crunchbase.com",
+                    "publisher": "Crunchbase News",
+                    "title": "Sector Snapshot: AI Takes A Growing Share Of Sales And Marketing Startup Funding - Crunchbase News",
+                    "url": "https://news.crunchbase.com/sales-marketing/ai-growing-share-ecommerce-saas-crm-startup-funding/",
+                    "published_date": "Tue, 15 Sep 2026 11:00:38 GMT",
+                    "search_query": "AI startups FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "wsj.com",
+                    "publisher": "WSJ",
+                    "title": "Exclusive | AI Coding Startup Factory More Than Triples Valuation to $5 Billion - WSJ",
+                    "url": "https://www.wsj.com/tech/ai/ai-coding-startup-factory-more-than-triples-valuation-to-5-billion-871da697",
+                    "published_date": "Tue, 15 Sep 2026 16:00:00 GMT",
+                    "search_query": "AI startups FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "theinformation.com",
+                    "publisher": "The Information",
+                    "title": "Defense Startup Shield AI in Talks for Valuation of at Least $20 Billion - The Information",
+                    "url": "https://www.theinformation.com/articles/defense-startup-shield-ai-talks-valuation-least-20-billion",
+                    "published_date": "Mon, 14 Sep 2026 20:44:00 GMT",
+                    "search_query": "AI startups FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "pymnts.com",
+                    "publisher": "PYMNTS.com",
+                    "title": "Weeks-Old AI Startup Emulate Approaches $4 Billion Valuation - PYMNTS.com",
+                    "url": "https://www.pymnts.com/startups/2026/weeks-old-ai-startup-emulate-approaches-4-billion-valuation/",
+                    "published_date": "Thu, 17 Sep 2026 14:50:59 GMT",
+                    "search_query": "AI startups FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "ft.com",
+                    "publisher": "Financial Times",
+                    "title": "Google DeepMind offshoot nears $4bn valuation just a month after founding - Financial Times",
+                    "url": "https://www.ft.com/content/0b83cb60-0d07-49a7-a46a-654077a75b39?syn-25a6b1a6=1",
+                    "published_date": "Thu, 17 Sep 2026 04:00:40 GMT",
+                    "search_query": "AI startups FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "cnbc.com",
+                    "publisher": "cnbc.com",
+                    "title": "OpenAI investors have approached the company about a new funding round - cnbc.com",
+                    "url": "https://www.cnbc.com/2026/09/16/open-ai-investors-new-funding-round.html",
+                    "published_date": "Wed, 16 Sep 2026 13:16:31 GMT",
+                    "search_query": "AI startups FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "gvwire.com",
+                    "publisher": "GV Wire",
+                    "title": "OpenAI Considers New Financing at a $1.5 Trillion Valuation - GV Wire",
+                    "url": "https://gvwire.com/2026/09/16/openai-considers-new-financing-at-a-1-5-trillion-valuation/",
+                    "published_date": "Wed, 16 Sep 2026 02:52:54 GMT",
+                    "search_query": "AI startups FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "techcrunch.com",
+                    "publisher": "TechCrunch",
+                    "title": "AEO startup Profound hits unicorn valuation, raises $180M Series D 7 months after last round - TechCrunch",
+                    "url": "https://techcrunch.com/2026/09/15/aeo-startup-profound-hits-unicorn-valuation-raises-180m-series-d-7-months-after-last-round/",
+                    "published_date": "Tue, 15 Sep 2026 15:22:48 GMT",
+                    "search_query": "AI startups FUNDING VALUATION"
+                }
+            ]
+        },
+        {
+            "research_id": "VR-002",
+            "story": "Tracker of AI Company Spend Vs Revenue Shows That Everyone\u2019s Broke Except Nvidia",
+            "total_evidence_found": 0,
+            "evidence": []
+        },
+        {
+            "research_id": "VR-003",
+            "story": "6 UK enterprise AI startups to watch, according to top VCs",
+            "total_evidence_found": 12,
+            "evidence": [
+                {
+                    "source_domain": "techfundingnews.com",
+                    "publisher": "Tech Funding News",
+                    "title": "18 EU energy tech startups to watch, according to top VCs - Tech Funding News",
+                    "url": "https://techfundingnews.com/europe-energy-startups-to-watch/",
+                    "published_date": "Fri, 18 Sep 2026 07:04:41 GMT",
+                    "search_query": "6 UK enterprise AI startups to watch, according to top VCs"
+                },
+                {
+                    "source_domain": "accessipos.com",
+                    "publisher": "Access IPOs",
+                    "title": "Upcoming IPOs 2026: 40+ Startups in the IPO Pipeline - Access IPOs",
+                    "url": "https://accessipos.com/upcoming-ipos/",
+                    "published_date": "Wed, 16 Sep 2026 11:55:16 GMT",
+                    "search_query": "6 UK enterprise AI startups to watch, according to top VCs"
+                },
+                {
+                    "source_domain": "news.crunchbase.com",
+                    "publisher": "Crunchbase News",
+                    "title": "Sector Snapshot: AI Takes A Growing Share Of Sales And Marketing Startup Funding - Crunchbase News",
+                    "url": "https://news.crunchbase.com/sales-marketing/ai-growing-share-ecommerce-saas-crm-startup-funding/",
+                    "published_date": "Tue, 15 Sep 2026 11:00:38 GMT",
+                    "search_query": "AI startups FUNDING"
+                },
+                {
+                    "source_domain": "techcrunch.com",
+                    "publisher": "TechCrunch",
+                    "title": "Former Infosys chief\u2019s AI startup nabs another $53M - TechCrunch",
+                    "url": "https://techcrunch.com/2026/09/16/former-infosys-chiefs-ai-startup-adds-50m-to-seed-weeks-after-initial-raise/",
+                    "published_date": "Wed, 16 Sep 2026 13:00:00 GMT",
+                    "search_query": "AI startups FUNDING"
+                },
+                {
+                    "source_domain": "reuters.com",
+                    "publisher": "Reuters",
+                    "title": "AI coding agent startup Factory triples valuation to $5 billion in latest funding round - Reuters",
+                    "url": "https://www.reuters.com/business/ai-coding-agent-startup-factory-triples-valuation-5-billion-latest-funding-round-2026-09-15/",
+                    "published_date": "Tue, 15 Sep 2026 18:23:20 GMT",
+                    "search_query": "AI startups FUNDING"
+                },
+                {
+                    "source_domain": "theinformation.com",
+                    "publisher": "The Information",
+                    "title": "Apollo Backs AI Startups in Bid to Bankroll Hardware Boom - The Information",
+                    "url": "https://www.theinformation.com/articles/apollo-backs-ai-startups-bid-bankroll-hardware-boom",
+                    "published_date": "Wed, 16 Sep 2026 21:51:00 GMT",
+                    "search_query": "AI startups FUNDING"
+                },
+                {
+                    "source_domain": "techbuzz.ai",
+                    "publisher": "The Tech Buzz",
+                    "title": "World Model AI Startups Go Dark Despite Massive Funding - The Tech Buzz",
+                    "url": "https://www.techbuzz.ai/articles/world-model-ai-startups-go-dark-despite-massive-funding",
+                    "published_date": "Sun, 20 Sep 2026 20:35:00 GMT",
+                    "search_query": "AI startups FUNDING"
+                },
+                {
+                    "source_domain": "money.usnews.com",
+                    "publisher": "US News Money",
+                    "title": "Artificial Intelligence Stocks: The 10 Best AI Companies | Investing - US News Money",
+                    "url": "https://money.usnews.com/investing/articles/artificial-intelligence-stocks-the-10-best-ai-companies",
+                    "published_date": "Tue, 15 Sep 2026 19:31:00 GMT",
+                    "search_query": "AI startups FUNDING"
+                },
+                {
+                    "source_domain": "pymnts.com",
+                    "publisher": "PYMNTS.com",
+                    "title": "Weeks-Old AI Startup Emulate Approaches $4 Billion Valuation - PYMNTS.com",
+                    "url": "https://www.pymnts.com/startups/2026/weeks-old-ai-startup-emulate-approaches-4-billion-valuation/",
+                    "published_date": "Thu, 17 Sep 2026 14:50:59 GMT",
+                    "search_query": "AI startups FUNDING"
+                },
+                {
+                    "source_domain": "bizjournals.com",
+                    "publisher": "The Business Journals",
+                    "title": "Boston investors and founders say AI can't replace human judgment in startup funding decisions - The Business Journals",
+                    "url": "https://www.bizjournals.com/boston/news/2026/09/21/ai-fundraising-panel-start-up-week.html",
+                    "published_date": "Mon, 21 Sep 2026 09:30:00 GMT",
+                    "search_query": "AI startups FUNDING"
+                },
+                {
+                    "source_domain": "fortune.com",
+                    "publisher": "Fortune",
+                    "title": "Arcee AI trained four models for $20 million. Now, it\u2019s worth $1 billion. - Fortune",
+                    "url": "https://fortune.com/2026/09/16/arcee-ai-trained-four-models-for-20-million-now-its-worth-1-billion/",
+                    "published_date": "Wed, 16 Sep 2026 11:12:00 GMT",
+                    "search_query": "AI startups FUNDING"
+                },
+                {
+                    "source_domain": "newcomer.co",
+                    "publisher": "Newcomer | Substack",
+                    "title": "MARKET MAP: 89 VC-Backed Startups Changing Finance, Audits, Banking & Compliance - Newcomer | Substack",
+                    "url": "https://www.newcomer.co/p/market-map-89-vc-backed-startups",
+                    "published_date": "Wed, 16 Sep 2026 21:45:16 GMT",
+                    "search_query": "AI startups FUNDING"
+                }
+            ]
+        },
+        {
+            "research_id": "VR-004",
+            "story": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think",
+            "total_evidence_found": 19,
+            "evidence": [
+                {
+                    "source_domain": "finance.yahoo.com",
+                    "publisher": "Yahoo Finance",
+                    "title": "Humanoid Robots Are Getting Smarter and Capable \u2014 But Researchers Mull If Their \u2018ChatGPT Moment\u2019 Is Here? - Yahoo Finance",
+                    "url": "https://finance.yahoo.com/technology/ai/articles/humanoid-robots-getting-smarter-capable-213040189.html",
+                    "published_date": "Fri, 18 Sep 2026 21:30:40 GMT",
+                    "search_query": "\"EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think\""
+                },
+                {
+                    "source_domain": "gatesnotes.com",
+                    "publisher": "Gates Notes",
+                    "title": "The turbulent AI era is here. The choices we make now are critical. - Gates Notes",
+                    "url": "https://www.gatesnotes.com/a-turbulent-ai-era-and-critical-choices-to-make",
+                    "published_date": "Mon, 21 Sep 2026 08:40:18 GMT",
+                    "search_query": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think"
+                },
+                {
+                    "source_domain": "mckinsey.com",
+                    "publisher": "McKinsey & Company",
+                    "title": "McKinsey Technology Trends Outlook 2026 - McKinsey & Company",
+                    "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-top-trends-in-tech",
+                    "published_date": "Tue, 15 Sep 2026 07:00:00 GMT",
+                    "search_query": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think"
+                },
+                {
+                    "source_domain": "simplywall.st",
+                    "publisher": "simplywall.st",
+                    "title": "Where Does Unusual Machines (UMAC) Value Sit After Its AI Investment? - simplywall.st",
+                    "url": "https://simplywall.st/stocks/us/tech/nysemkt-umac/unusual-machines/news/where-does-unusual-machines-umac-value-sit-after-its-ai-inve",
+                    "published_date": "Tue, 15 Sep 2026 01:33:33 GMT",
+                    "search_query": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think"
+                },
+                {
+                    "source_domain": "seekingalpha.com",
+                    "publisher": "Seeking Alpha",
+                    "title": "Micron: The AI Memory Cycle Still Looks Underpriced (Upgrade) (NASDAQ:MU) - Seeking Alpha",
+                    "url": "https://seekingalpha.com/article/4946536-micron-the-ai-memory-cycle-still-looks-underpriced-upgrade",
+                    "published_date": "Tue, 15 Sep 2026 15:58:38 GMT",
+                    "search_query": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think"
+                },
+                {
+                    "source_domain": "theglobeandmail.com",
+                    "publisher": "The Globe and Mail",
+                    "title": "Elon Musk Promised \"Over a Million Robotaxis\" by 2020. None Materialized, and a Dedicated Robotaxi Fleet Isn't Expected Until at Least 2027. Here's What That Track Record Means for Tesla's Valuation. - The Globe and Mail",
+                    "url": "https://www.theglobeandmail.com/investing/markets/stocks/GOOG-Q/pressreleases/4627691/elon-musk-promised-over-a-million-robotaxis-by-2020-none-materialized-and-a-dedicated-robotaxi-fleet-isn-t-expected-until-at-least-2027-here-s-what-that-track-record-means-for-tesla-s-valuation/",
+                    "published_date": "Wed, 16 Sep 2026 07:03:45 GMT",
+                    "search_query": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think"
+                },
+                {
+                    "source_domain": "exponentialview.co",
+                    "publisher": "exponentialview.co",
+                    "title": "\ud83d\udd2e Americans hate AI; the future of growth & planning for over the horizon++ #602 - exponentialview.co",
+                    "url": "https://www.exponentialview.co/p/ev-602",
+                    "published_date": "Sat, 19 Sep 2026 14:22:55 GMT",
+                    "search_query": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think"
+                },
+                {
+                    "source_domain": "masslive.com",
+                    "publisher": "MassLive.com",
+                    "title": "Why a former medical device CEO thinks AI and robots could trigger a Mass. manufacturing boom - MassLive.com",
+                    "url": "https://www.masslive.com/business/2026/09/gop-gubernatorial-nominee-michael-minogue-talks-ai-lackluster-job-growth-and-sparking-a-new-manufacturing-boom.html",
+                    "published_date": "Tue, 15 Sep 2026 09:18:00 GMT",
+                    "search_query": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think"
+                },
+                {
+                    "source_domain": "fortune.com",
+                    "publisher": "Fortune",
+                    "title": "GXO Logistics (GXO) Q1 2026 Earnings Call Transcript - Fortune",
+                    "url": "https://fortune.com/company/gxo-logistics/earnings/q1-2026/",
+                    "published_date": "Sat, 19 Sep 2026 14:02:04 GMT",
+                    "search_query": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think"
+                },
+                {
+                    "source_domain": "finance.biggo.com",
+                    "publisher": "finance.biggo.com",
+                    "title": "Luca Ferrari: How Bending Spoons Built Tech\u2019s Acquisition Playbook\uff5cSourcery - finance.biggo.com",
+                    "url": "https://finance.biggo.com/podcast/203624e4a75db892",
+                    "published_date": "Fri, 18 Sep 2026 14:46:11 GMT",
+                    "search_query": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think"
+                },
+                {
+                    "source_domain": "finance.yahoo.com",
+                    "publisher": "Yahoo Finance",
+                    "title": "D-Robotics Completes $400 Million in Series C Funding, Driving the Robotics Industry Into a Boom in Product Categories - Yahoo Finance",
+                    "url": "https://finance.yahoo.com/technology/ai/articles/d-robotics-completes-400-million-070000895.html",
+                    "published_date": "Thu, 17 Sep 2026 07:00:00 GMT",
+                    "search_query": "Robotics FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "pulse2.com",
+                    "publisher": "Pulse 2.0",
+                    "title": "Exein Raises $270 Million At $1.7 Billion Valuation To Expand Physical AI Cybersecurity Platform - Pulse 2.0",
+                    "url": "https://pulse2.com/exein-raises-270-million-at-1-7-billion-valuation-to-expand-physical-ai-cybersecurity-platform/",
+                    "published_date": "Tue, 15 Sep 2026 14:11:52 GMT",
+                    "search_query": "Robotics FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "techfundingnews.com",
+                    "publisher": "Tech Funding News",
+                    "title": "DeepMind's Genie creators launch Emulate, seeking $700M to build world models for robotics and simulation: Report - Tech Funding News",
+                    "url": "https://techfundingnews.com/emulate-deepmind-spinout-700m-3-7bn-valuation-index-lightspeed/",
+                    "published_date": "Thu, 17 Sep 2026 12:28:59 GMT",
+                    "search_query": "Robotics FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "fortune.com",
+                    "publisher": "Fortune",
+                    "title": "OpenAI IPO looks like a no-go: Sam Altman is discussing a new round of VC funding valuing the company at $1.2 trillion - Fortune",
+                    "url": "https://fortune.com/2026/09/16/openai-ipo-sam-altman-vc-funding-valuation-1-2-trillion/",
+                    "published_date": "Wed, 16 Sep 2026 09:28:00 GMT",
+                    "search_query": "Robotics FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "theaiinsider.tech",
+                    "publisher": "AI Insider",
+                    "title": "Temporal Closes $550M Funding Round at a $12.55B Valuation as Demand Surges for Reliable AI Infrastructure - AI Insider",
+                    "url": "https://theaiinsider.tech/2026/09/14/temporal-closes-550m-funding-round-at-a-12-55b-valuation-as-demand-surges-for-reliable-ai-infrastructure/",
+                    "published_date": "Mon, 14 Sep 2026 19:14:04 GMT",
+                    "search_query": "Robotics FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "einpresswire.com",
+                    "publisher": "EIN Presswire",
+                    "title": "Embra AI Raises $1 Million in Pre-Seed Funding to Build Data Infrastructure for Robotics - EIN Presswire",
+                    "url": "https://www.einpresswire.com/article/943086864/embra-ai-raises-1-million-in-pre-seed-funding-to-build-data-infrastructure-for-robotics",
+                    "published_date": "Thu, 17 Sep 2026 17:56:00 GMT",
+                    "search_query": "Robotics FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "getlatka.com",
+                    "publisher": "GetLatka",
+                    "title": "Orai Robotics Revenue 2025: $27.4M Est. ARR, $1.3M Raised - GetLatka",
+                    "url": "https://getlatka.com/companies/orai-robotics.com",
+                    "published_date": "Tue, 15 Sep 2026 07:00:00 GMT",
+                    "search_query": "Robotics FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "kucoin.com",
+                    "publisher": "KuCoin",
+                    "title": "Chinese Robot Startups: 55 Unicorns Reveal Significant Growth and Valuation Disparities - KuCoin",
+                    "url": "https://www.kucoin.com/news/flash/chinese-robot-startups-55-unicorns-show-stark-growth-and-valuation-differences",
+                    "published_date": "Wed, 16 Sep 2026 13:26:02 GMT",
+                    "search_query": "Robotics FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "thenextweb.com",
+                    "publisher": "The Next Web",
+                    "title": "China is reportedly slowing humanoid robot IPOs after Unitree\u2019s debut round trip - The Next Web",
+                    "url": "https://thenextweb.com/news/china-slows-humanoid-robot-ipos-unitree",
+                    "published_date": "Mon, 21 Sep 2026 07:13:20 GMT",
+                    "search_query": "Robotics FUNDING VALUATION"
+                }
+            ]
+        },
+        {
+            "research_id": "VR-005",
+            "story": "Why Meta\u2019s new AI agents could make sense for small businesses",
+            "total_evidence_found": 10,
+            "evidence": [
+                {
+                    "source_domain": "theberkshireedge.com",
+                    "publisher": "The Berkshire Edge",
+                    "title": "MICKEY FRIEDMAN: AI \u2014 Bringing loving grace or doomsday - The Berkshire Edge",
+                    "url": "https://theberkshireedge.com/mickey-friedman-ai-bringing-loving-grace-or-doomsday/",
+                    "published_date": "Sun, 20 Sep 2026 04:05:34 GMT",
+                    "search_query": "Why Meta\u2019s new AI agents could make sense for small businesses"
+                },
+                {
+                    "source_domain": "businessinsider.com",
+                    "publisher": "Business Insider",
+                    "title": "AI labs are losing control of agents just as they want to give them more control over your life - Business Insider",
+                    "url": "https://www.businessinsider.com/ai-agents-misbehavior-alignment-privacy-muse-instinct-2026-9",
+                    "published_date": "Sun, 20 Sep 2026 09:01:00 GMT",
+                    "search_query": "Why Meta\u2019s new AI agents could make sense for small businesses"
+                },
+                {
+                    "source_domain": "blogs.microsoft.com",
+                    "publisher": "The Official Microsoft Blog",
+                    "title": "What we\u2019ve learned from Microsoft\u2019s own AI transformation - The Official Microsoft Blog",
+                    "url": "https://blogs.microsoft.com/blog/2026/09/17/what-weve-learned-from-microsofts-own-ai-transformation/",
+                    "published_date": "Thu, 17 Sep 2026 14:27:42 GMT",
+                    "search_query": "Why Meta\u2019s new AI agents could make sense for small businesses"
+                },
+                {
+                    "source_domain": "nytimes.com",
+                    "publisher": "The New York Times",
+                    "title": "Opinion | The \u2018But China!\u2019 Dilemma Driving the A.I. Race - The New York Times",
+                    "url": "https://www.nytimes.com/2026/09/15/opinion/ezra-klein-podcast-matt-sheehan.html",
+                    "published_date": "Tue, 15 Sep 2026 09:03:09 GMT",
+                    "search_query": "Why Meta\u2019s new AI agents could make sense for small businesses"
+                },
+                {
+                    "source_domain": "t2conline.com",
+                    "publisher": "Times Square Chronicles",
+                    "title": "The Next AI Problem: Who Is Watching the AI Agents? - Times Square Chronicles",
+                    "url": "https://t2conline.com/the-next-ai-problem-who-is-watching-the-ai-agents/",
+                    "published_date": "Thu, 17 Sep 2026 11:04:31 GMT",
+                    "search_query": "Why Meta\u2019s new AI agents could make sense for small businesses"
+                },
+                {
+                    "source_domain": "techrepublic.com",
+                    "publisher": "TechRepublic",
+                    "title": "Meta One Pricing Explained: What $2.99, $7.99 and $19.99 Get You - TechRepublic",
+                    "url": "https://www.techrepublic.com/article/news-meta-one-subscription-pricing-ai-features/",
+                    "published_date": "Wed, 16 Sep 2026 20:37:34 GMT",
+                    "search_query": "Why Meta\u2019s new AI agents could make sense for small businesses"
+                },
+                {
+                    "source_domain": "technologyreview.com",
+                    "publisher": "MIT Technology Review",
+                    "title": "What\u2019s at stake in AI\u2019s trillion-dollar gamble - MIT Technology Review",
+                    "url": "https://www.technologyreview.com/2026/09/15/1144028/ai-infrastructure-boom-investment-bubble-risk/",
+                    "published_date": "Tue, 15 Sep 2026 10:00:00 GMT",
+                    "search_query": "Why Meta\u2019s new AI agents could make sense for small businesses"
+                },
+                {
+                    "source_domain": "performancemarketingworld.com",
+                    "publisher": "Performance Marketing World",
+                    "title": "\u2018It doesn't replace paid ads\u2019: What does adland think of Meta One? - Performance Marketing World",
+                    "url": "https://www.performancemarketingworld.com/article/1970352/it-doesnt-replace-paid-ads-does-adland-think-meta-one",
+                    "published_date": "Fri, 18 Sep 2026 09:29:48 GMT",
+                    "search_query": "Why Meta\u2019s new AI agents could make sense for small businesses"
+                },
+                {
+                    "source_domain": "fortune.com",
+                    "publisher": "Fortune",
+                    "title": "Meta Platforms (META) Q1 2026 Earnings Call Transcript - Fortune",
+                    "url": "https://fortune.com/company/facebook/earnings/q1-2026/",
+                    "published_date": "Sat, 19 Sep 2026 01:39:18 GMT",
+                    "search_query": "Why Meta\u2019s new AI agents could make sense for small businesses"
+                },
+                {
+                    "source_domain": "404media.co",
+                    "publisher": "404 Media",
+                    "title": "There\u2019s a 100% Chance AI Agents Are Already Ruining the Internet - 404 Media",
+                    "url": "https://www.404media.co/theres-a-100-chance-ai-agents-are-already-ruining-the-internet/",
+                    "published_date": "Tue, 15 Sep 2026 14:32:30 GMT",
+                    "search_query": "Why Meta\u2019s new AI agents could make sense for small businesses"
+                }
+            ]
+        },
+        {
+            "research_id": "VR-006",
+            "story": "The 5 Types of AI Investment\u2013and How to Capture Their Value",
+            "total_evidence_found": 10,
+            "evidence": [
+                {
+                    "source_domain": "mckinsey.com",
+                    "publisher": "McKinsey & Company",
+                    "title": "McKinsey Technology Trends Outlook 2026 - McKinsey & Company",
+                    "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-top-trends-in-tech",
+                    "published_date": "Tue, 15 Sep 2026 07:00:00 GMT",
+                    "search_query": "The 5 Types of AI Investment\u2013and How to Capture Their Value"
+                },
+                {
+                    "source_domain": "bcg.com",
+                    "publisher": "Boston Consulting Group",
+                    "title": "AI and the New Economics of Rail - Boston Consulting Group",
+                    "url": "https://www.bcg.com/publications/2026/rail-operators-capture-ai-opportunity",
+                    "published_date": "Mon, 21 Sep 2026 12:02:17 GMT",
+                    "search_query": "The 5 Types of AI Investment\u2013and How to Capture Their Value"
+                },
+                {
+                    "source_domain": "rhg.com",
+                    "publisher": "Rhodium Group",
+                    "title": "Examining China\u2019s AI Financing - Rhodium Group",
+                    "url": "https://rhg.com/research/examining-chinas-ai-financing/",
+                    "published_date": "Thu, 17 Sep 2026 11:49:09 GMT",
+                    "search_query": "The 5 Types of AI Investment\u2013and How to Capture Their Value"
+                },
+                {
+                    "source_domain": "troweprice.com",
+                    "publisher": "T. Rowe Price",
+                    "title": "Why fixed income is critical for the AI supercycle - T. Rowe Price",
+                    "url": "https://www.troweprice.com/institutional/ca/en/insights/articles/2026/q3/why-fixed-income-is-critical-for-the-ai-supercycle-na.html",
+                    "published_date": "Fri, 18 Sep 2026 08:48:39 GMT",
+                    "search_query": "The 5 Types of AI Investment\u2013and How to Capture Their Value"
+                },
+                {
+                    "source_domain": "webull.com",
+                    "publisher": "webull.com",
+                    "title": "AI Stock Analysis: How US Investors Use AI for Smarter Research - webull.com",
+                    "url": "https://www.webull.com/blog/221-AI-Stock-Analysis-How-US-Investors-Use-AI-for-Smarter-Research",
+                    "published_date": "Wed, 16 Sep 2026 11:39:54 GMT",
+                    "search_query": "The 5 Types of AI Investment\u2013and How to Capture Their Value"
+                },
+                {
+                    "source_domain": "investmentnews.com",
+                    "publisher": "InvestmentNews",
+                    "title": "Best New Technology and Software for Investment Management Professionals - InvestmentNews",
+                    "url": "https://www.investmentnews.com/best-in-wealth/best-new-technology-and-software-for-investment-management-professionals/267881",
+                    "published_date": "Wed, 16 Sep 2026 14:05:14 GMT",
+                    "search_query": "The 5 Types of AI Investment\u2013and How to Capture Their Value"
+                },
+                {
+                    "source_domain": "finance.yahoo.com",
+                    "publisher": "Yahoo Finance",
+                    "title": "Kevin O\u2019Leary Warns Investors About the \u2018Biggest Killer\u2019 of Investment Value: 'Your Equity Can get Wiped Out Fast' When Markets Turn - Yahoo Finance",
+                    "url": "https://finance.yahoo.com/markets/stocks/articles/kevin-o-leary-warns-investors-113019086.html",
+                    "published_date": "Sat, 19 Sep 2026 11:30:19 GMT",
+                    "search_query": "The 5 Types of AI Investment\u2013and How to Capture Their Value"
+                },
+                {
+                    "source_domain": "kff.org",
+                    "publisher": "KFF",
+                    "title": "A Closer Look at the $50 Billion Rural Health Transformation Program - KFF",
+                    "url": "https://www.kff.org/medicaid/a-closer-look-at-the-50-billion-rural-health-transformation-program/",
+                    "published_date": "Fri, 18 Sep 2026 07:00:00 GMT",
+                    "search_query": "The 5 Types of AI Investment\u2013and How to Capture Their Value"
+                },
+                {
+                    "source_domain": "wboc.com",
+                    "publisher": "WBOC TV",
+                    "title": "YieldMax\u00ae ETFs Announces Weekly Distributions for Group 1 ETFs - WBOC TV",
+                    "url": "https://www.wboc.com/online_features/press_releases/yieldmax-etfs-announces-weekly-distributions-for-group-1-etfs/article_c50bf532-e086-50d4-807b-785a4ceaf175.html",
+                    "published_date": "Tue, 15 Sep 2026 10:55:00 GMT",
+                    "search_query": "The 5 Types of AI Investment\u2013and How to Capture Their Value"
+                },
+                {
+                    "source_domain": "fierce-network.com",
+                    "publisher": "fierce-network.com",
+                    "title": "Opinion: Physical AI doesn\u2019t need low latency - fierce-network.com",
+                    "url": "https://www.fierce-network.com/wireless/opinion-physical-ai-doesnt-need-low-latency",
+                    "published_date": "Tue, 15 Sep 2026 15:12:31 GMT",
+                    "search_query": "The 5 Types of AI Investment\u2013and How to Capture Their Value"
+                }
+            ]
+        },
+        {
+            "research_id": "VR-007",
+            "story": "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop",
+            "total_evidence_found": 12,
+            "evidence": [
+                {
+                    "source_domain": "techstory.in",
+                    "publisher": "TechStory",
+                    "title": "Weekly Startup Funding News - TechStory",
+                    "url": "https://techstory.in/weekly-startup-funding-news-2/",
+                    "published_date": "Sat, 19 Sep 2026 11:42:47 GMT",
+                    "search_query": "\"Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop\""
+                },
+                {
+                    "source_domain": "techstory.in",
+                    "publisher": "TechStory",
+                    "title": "Jeff Dean\u2019s Discovery Loop Targets $50 Bn Valuation in New Funding Round - TechStory",
+                    "url": "https://techstory.in/jeff-deans-discovery-loop-targets-50-bn-valuation-in-new-funding-round/",
+                    "published_date": "Sat, 19 Sep 2026 16:56:34 GMT",
+                    "search_query": "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop"
+                },
+                {
+                    "source_domain": "ft.com",
+                    "publisher": "Financial Times",
+                    "title": "Google DeepMind offshoot nears $4bn valuation just a month after founding - Financial Times",
+                    "url": "https://www.ft.com/content/0b83cb60-0d07-49a7-a46a-654077a75b39?syn-25a6b1a6=1",
+                    "published_date": "Thu, 17 Sep 2026 04:00:40 GMT",
+                    "search_query": "Google FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "fortune.com",
+                    "publisher": "Fortune",
+                    "title": "Exclusive: Manufacturing AI startup CADDi valued at $1.2 billion following $114 million Series D funding round - Fortune",
+                    "url": "https://fortune.com/2026/09/15/caddi-manufacturing-startup-valuation-funding-round-series-d-exclusive/",
+                    "published_date": "Tue, 15 Sep 2026 17:00:00 GMT",
+                    "search_query": "Google FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "nytimes.com",
+                    "publisher": "The New York Times",
+                    "title": "OpenAI Considers New Financing at a $1.5 Trillion Valuation - The New York Times",
+                    "url": "https://www.nytimes.com/2026/09/16/business/dealbook/openai-new-funding-round.html",
+                    "published_date": "Wed, 16 Sep 2026 04:01:30 GMT",
+                    "search_query": "Google FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "bloomberg.com",
+                    "publisher": "Bloomberg.com",
+                    "title": "OpenAI Weighing Funding Round at Over $1.2 Trillion Valuation - Bloomberg.com",
+                    "url": "https://www.bloomberg.com/news/articles/2026-09-15/openai-weighing-funding-round-at-over-1-2-trillion-valuation",
+                    "published_date": "Wed, 16 Sep 2026 01:08:00 GMT",
+                    "search_query": "Google FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "newsquawk.com",
+                    "publisher": "Newsquawk",
+                    "title": "OpenAI weighs a funding round at a USD 1.2tln valuation before IPO, according to FT - Newsquawk",
+                    "url": "https://www.newsquawk.com/headlines/openai-weighs-a-funding-round-at-a-usd-12tln-valuation-before-ipo-according-to-ft",
+                    "published_date": "Tue, 15 Sep 2026 22:20:14 GMT",
+                    "search_query": "Google FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "businesstimes.com.sg",
+                    "publisher": "The Business Times",
+                    "title": "OpenAI mulls funding round at US$1.2 trillion valuation ahead of IPO, FT reports - The Business Times",
+                    "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/openai-mulls-funding-round-us1-2-trillion-valuation-ahead-ipo-ft-reports",
+                    "published_date": "Tue, 15 Sep 2026 23:56:00 GMT",
+                    "search_query": "Google FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "simplywall.st",
+                    "publisher": "simplywall.st",
+                    "title": "Eos Energy Enterprises (EOSE) Lands DOE Funding On A Valuation View That Still Looks Pricey - simplywall.st",
+                    "url": "https://simplywall.st/stocks/us/capital-goods/nasdaq-eose/eos-energy-enterprises/news/eos-energy-enterprises-eose-lands-doe-funding-on-a-valuation",
+                    "published_date": "Wed, 16 Sep 2026 08:01:31 GMT",
+                    "search_query": "Google FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "qz.com",
+                    "publisher": "qz.com",
+                    "title": "OpenAI is exploring a new funding round that would value it at $1.2 trillion - qz.com",
+                    "url": "https://qz.com/openai-funding-round-1-trillion-valuation-ipo-091626",
+                    "published_date": "Wed, 16 Sep 2026 12:09:14 GMT",
+                    "search_query": "Google FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "techfundingnews.com",
+                    "publisher": "Tech Funding News",
+                    "title": "DeepMind's Genie creators launch Emulate, seeking $700M to build world models for robotics and simulation: Report - Tech Funding News",
+                    "url": "https://techfundingnews.com/emulate-deepmind-spinout-700m-3-7bn-valuation-index-lightspeed/",
+                    "published_date": "Thu, 17 Sep 2026 12:28:59 GMT",
+                    "search_query": "Google FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "gizmodo.com",
+                    "publisher": "Gizmodo",
+                    "title": "Rumored Round of Funding Could Make OpenAI More Valuable Than Anthropic Again. Perhaps Briefly - Gizmodo",
+                    "url": "https://gizmodo.com/rumored-round-of-funding-could-make-openai-more-valuable-than-anthropic-again-perhaps-briefly-2000812142",
+                    "published_date": "Wed, 16 Sep 2026 03:24:48 GMT",
+                    "search_query": "Google FUNDING VALUATION"
+                }
+            ]
+        },
+        {
+            "research_id": "VR-008",
+            "story": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+            "total_evidence_found": 4,
+            "evidence": [
+                {
+                    "source_domain": "agbi.com",
+                    "publisher": "Arabian Gulf Business Insight | AGBI",
+                    "title": "War fears lead to AI revenue growth in Saudi Arabia - Arabian Gulf Business Insight | AGBI",
+                    "url": "https://www.agbi.com/analysis/ai/2026/09/war-fears-lead-to-ai-revenue-growth-in-saudi-arabia/",
+                    "published_date": "Wed, 16 Sep 2026 12:06:18 GMT",
+                    "search_query": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI"
+                },
+                {
+                    "source_domain": "agbi.com",
+                    "publisher": "Arabian Gulf Business Insight | AGBI",
+                    "title": "AI could hide underwater, but challenges run deep - Arabian Gulf Business Insight | AGBI",
+                    "url": "https://www.agbi.com/analysis/ai/2026/09/gulf-ai-could-hide-underwater-but-challenges-run-deep/",
+                    "published_date": "Thu, 17 Sep 2026 00:01:00 GMT",
+                    "search_query": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI"
+                },
+                {
+                    "source_domain": "agbi.com",
+                    "publisher": "Arabian Gulf Business Insight | AGBI",
+                    "title": "War damage forces costly rethink of AI infrastructure - Arabian Gulf Business Insight | AGBI",
+                    "url": "https://www.agbi.com/analysis/ai/2026/09/war-damage-forces-costly-rethink-of-ai-infrastructure/",
+                    "published_date": "Thu, 17 Sep 2026 08:43:17 GMT",
+                    "search_query": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI"
+                },
+                {
+                    "source_domain": "gulfbusiness.com",
+                    "publisher": "Gulf Business",
+                    "title": "GCC can balance AI innovation and safety, says KnowBe4 expert - Gulf Business",
+                    "url": "https://gulfbusiness.com/en/2026/interviews/gcc-can-balance-ai-innovation-and-safety-says-knowbe4-expert",
+                    "published_date": "Mon, 21 Sep 2026 09:30:49 GMT",
+                    "search_query": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI"
+                }
+            ]
+        },
+        {
+            "research_id": "VR-009",
+            "story": "When an AI Agent Acts for the Company, Who Is Liable?",
+            "total_evidence_found": 10,
+            "evidence": [
+                {
+                    "source_domain": "pymnts.com",
+                    "publisher": "PYMNTS.com",
+                    "title": "Ninth Circuit Rules AI Agents Act on Behalf of Users, Not Developers - PYMNTS.com",
+                    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ninth-circuit-rules-ai-agents-act-on-behalf-of-users-not-developers/",
+                    "published_date": "Mon, 14 Sep 2026 16:04:25 GMT",
+                    "search_query": "When an AI Agent Acts for the Company, Who Is Liable?"
+                },
+                {
+                    "source_domain": "thefashionlaw.com",
+                    "publisher": "The Fashion Law",
+                    "title": "When an AI Agent Makes a Purchase, Who Is Responsible? - The Fashion Law",
+                    "url": "https://www.thefashionlaw.com/when-an-ai-agent-makes-a-purchase-who-is-responsible/",
+                    "published_date": "Tue, 15 Sep 2026 13:49:55 GMT",
+                    "search_query": "When an AI Agent Acts for the Company, Who Is Liable?"
+                },
+                {
+                    "source_domain": "broadbandbreakfast.com",
+                    "publisher": "Broadband Breakfast",
+                    "title": "From Copyright and Privacy to Agents, AI Governance Is Racing to Keep Up - Broadband Breakfast",
+                    "url": "https://broadbandbreakfast.com/from-copyright-and-privacy-to-agents-ai-governance-is-racing-to-keep-up/",
+                    "published_date": "Sat, 19 Sep 2026 00:34:21 GMT",
+                    "search_query": "When an AI Agent Acts for the Company, Who Is Liable?"
+                },
+                {
+                    "source_domain": "politico.com",
+                    "publisher": "Politico",
+                    "title": "Hugging Face CEO: Advanced AI models require new transparency mandates - Politico",
+                    "url": "https://www.politico.com/news/2026/09/16/hugging-face-ceo-existing-cyber-laws-likely-sufficient-to-govern-advanced-ai-01078974",
+                    "published_date": "Wed, 16 Sep 2026 15:58:00 GMT",
+                    "search_query": "When an AI Agent Acts for the Company, Who Is Liable?"
+                },
+                {
+                    "source_domain": "reuters.com",
+                    "publisher": "Reuters",
+                    "title": "Meta's Zuckerberg says AI labs have enough incentive to build safely - Reuters",
+                    "url": "https://www.reuters.com/business/metas-zuckerberg-says-ai-labs-have-enough-incentive-build-safely-2026-09-16/",
+                    "published_date": "Wed, 16 Sep 2026 03:47:26 GMT",
+                    "search_query": "When an AI Agent Acts for the Company, Who Is Liable?"
+                },
+                {
+                    "source_domain": "businesswire.com",
+                    "publisher": "Business Wire",
+                    "title": "Atomic's Uplink Launches as a Standalone Product, Solving AI Agents' Credential-Liability Problem - Business Wire",
+                    "url": "https://www.businesswire.com/news/home/20260915321909/en/Atomics-Uplink-Launches-as-a-Standalone-Product-Solving-AI-Agents-Credential-Liability-Problem",
+                    "published_date": "Tue, 15 Sep 2026 13:00:00 GMT",
+                    "search_query": "When an AI Agent Acts for the Company, Who Is Liable?"
+                },
+                {
+                    "source_domain": "techpolicy.press",
+                    "publisher": "Tech Policy Press",
+                    "title": "Detecting AI Agent Failures Is Not Enough to Govern Them - Tech Policy Press",
+                    "url": "https://techpolicy.press/detecting-ai-agent-failures-is-not-enough-to-govern-them",
+                    "published_date": "Wed, 16 Sep 2026 12:45:05 GMT",
+                    "search_query": "When an AI Agent Acts for the Company, Who Is Liable?"
+                },
+                {
+                    "source_domain": "siliconangle.com",
+                    "publisher": "siliconangle.com",
+                    "title": "Workiva bets on trust as AI agents enter financial reporting - siliconangle.com",
+                    "url": "https://siliconangle.com/2026/09/15/workiva-bets-trust-ai-agents-enter-financial-reporting-amplify/",
+                    "published_date": "Wed, 16 Sep 2026 01:31:00 GMT",
+                    "search_query": "When an AI Agent Acts for the Company, Who Is Liable?"
+                },
+                {
+                    "source_domain": "cdotrends.com",
+                    "publisher": "CDOTrends",
+                    "title": "Your AI Agent Doesn\u2019t Know What \u201cAt Risk\u201d Means - CDOTrends",
+                    "url": "https://www.cdotrends.com/story/5139/your-ai-agent-doesnt-know-what-risk-means",
+                    "published_date": "Mon, 21 Sep 2026 03:46:39 GMT",
+                    "search_query": "When an AI Agent Acts for the Company, Who Is Liable?"
+                },
+                {
+                    "source_domain": "cybermagazine.com",
+                    "publisher": "Cyber Magazine",
+                    "title": "Cognizant: How the CISO Role Evolves in the Age of AI Agents - Cyber Magazine",
+                    "url": "https://cybermagazine.com/news/cognizant",
+                    "published_date": "Mon, 21 Sep 2026 08:12:34 GMT",
+                    "search_query": "When an AI Agent Acts for the Company, Who Is Liable?"
+                }
+            ]
+        },
+        {
+            "research_id": "VR-010",
+            "story": "AI agent startup Sierra valued at $15B in new $950M funding round",
+            "total_evidence_found": 3,
+            "evidence": [
+                {
+                    "source_domain": "cryptonews.net",
+                    "publisher": "cryptonews.net",
+                    "title": "AI assistant startup Instinct targets $10B valuation in new funding talks: Report - cryptonews.net",
+                    "url": "https://cryptonews.net/news/finance/33448062/",
+                    "published_date": "Wed, 16 Sep 2026 03:46:40 GMT",
+                    "search_query": "Sierra FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "cryptobriefing.com",
+                    "publisher": "Crypto Briefing",
+                    "title": "AI assistant startup Instinct targets $10B valuation in new funding talks: Report - Crypto Briefing",
+                    "url": "https://cryptobriefing.com/ai-assistant-startup-instinct-targets-10b-valuation-in-new-funding-talks-report/",
+                    "published_date": "Wed, 16 Sep 2026 03:30:46 GMT",
+                    "search_query": "Sierra FUNDING VALUATION"
+                },
+                {
+                    "source_domain": "ascendants.in",
+                    "publisher": "ascendants.in",
+                    "title": "Instinct Seeks $1 Billion at $10 Billion Valuation as 100,000-User AI Assistant Faces Capacity Constraints - ascendants.in",
+                    "url": "https://ascendants.in/business-stories/instinct-1-billion-funding-10-billion-valuation-ai-assistant-100000-users/",
+                    "published_date": "Wed, 16 Sep 2026 04:15:25 GMT",
+                    "search_query": "Sierra FUNDING VALUATION"
+                }
+            ]
+        },
+        {
+            "research_id": "VR-011",
+            "story": "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend",
+            "total_evidence_found": 0,
+            "evidence": []
+        },
+        {
+            "research_id": "VR-012",
+            "story": "Six breakthrough business models reshaping global growth",
+            "total_evidence_found": 1,
+            "evidence": [
+                {
+                    "source_domain": "mckinsey.com",
+                    "publisher": "McKinsey & Company",
+                    "title": "McKinsey Technology Trends Outlook 2026 - McKinsey & Company",
+                    "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-top-trends-in-tech",
+                    "published_date": "Tue, 15 Sep 2026 07:00:00 GMT",
+                    "search_query": "Six breakthrough business models reshaping global growth"
+                }
+            ]
+        },
+        {
+            "research_id": "VR-013",
+            "story": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI",
+            "total_evidence_found": 12,
+            "evidence": [
+                {
+                    "source_domain": "openai.com",
+                    "publisher": "OpenAI",
+                    "title": "Our framework for reporting model misalignment - OpenAI",
+                    "url": "https://openai.com/index/model-misalignment-reporting-framework/",
+                    "published_date": "Wed, 16 Sep 2026 22:03:21 GMT",
+                    "search_query": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI"
+                },
+                {
+                    "source_domain": "businessinsider.com",
+                    "publisher": "Business Insider",
+                    "title": "This startup is putting OpenAI's AI to work inside law firms - Business Insider",
+                    "url": "https://www.businessinsider.com/telon-openai-select-partner-legal-tech-lewis-bretts-2026-9",
+                    "published_date": "Tue, 15 Sep 2026 09:00:00 GMT",
+                    "search_query": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI"
+                },
+                {
+                    "source_domain": "colombiaone.com",
+                    "publisher": "ColombiaOne.com",
+                    "title": "Colombian Tech Firm Brings Its Talent to OpenAI\u2019s Global Ecosystem - ColombiaOne.com",
+                    "url": "https://colombiaone.com/2026/09/17/colombian-tech-firm-brings-talent-openai-global-ecosystem/",
+                    "published_date": "Thu, 17 Sep 2026 16:51:54 GMT",
+                    "search_query": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI"
+                },
+                {
+                    "source_domain": "britannica.com",
+                    "publisher": "Britannica",
+                    "title": "OpenAI | ChatGPT, Sam Altman, & Microsoft - Britannica",
+                    "url": "https://www.britannica.com/money/OpenAI",
+                    "published_date": "Sat, 19 Sep 2026 07:00:00 GMT",
+                    "search_query": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI"
+                },
+                {
+                    "source_domain": "unite.ai",
+                    "publisher": "unite.ai",
+                    "title": "OpenAI Introduces Astra for Law With Legal Search and Trusted Access - unite.ai",
+                    "url": "https://www.unite.ai/openai-introduces-astra-for-law-with-legal-search-and-trusted-access/",
+                    "published_date": "Thu, 17 Sep 2026 21:04:02 GMT",
+                    "search_query": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI"
+                },
+                {
+                    "source_domain": "amp.scmp.com",
+                    "publisher": "South China Morning Post",
+                    "title": "Why AI giants are choosing Singapore to turn models into real-world tools - South China Morning Post",
+                    "url": "https://amp.scmp.com/week-asia/economics/article/3368089/why-ai-giants-are-choosing-singapore-turn-models-real-world-tools",
+                    "published_date": "Sun, 20 Sep 2026 01:00:09 GMT",
+                    "search_query": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI"
+                },
+                {
+                    "source_domain": "washingtonpost.com",
+                    "publisher": "The Washington Post",
+                    "title": "Hackers who broke into OpenAI warn the AI industry has a security problem - The Washington Post",
+                    "url": "https://www.washingtonpost.com/technology/2026/09/20/breach-chatgpt-maker-openai-highlights-risks-ai-getting-hacked/",
+                    "published_date": "Sun, 20 Sep 2026 16:00:00 GMT",
+                    "search_query": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI"
+                },
+                {
+                    "source_domain": "techrepublic.com",
+                    "publisher": "TechRepublic",
+                    "title": "OpenAI Says AI Safety Coordination Could Collide With Antitrust Law - TechRepublic",
+                    "url": "https://www.techrepublic.com/article/news-openai-ai-slowdown-antitrust-congress/",
+                    "published_date": "Mon, 14 Sep 2026 15:08:38 GMT",
+                    "search_query": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI"
+                },
+                {
+                    "source_domain": "lawnext.com",
+                    "publisher": "LawSites",
+                    "title": "OpenAI Releases Astra for Law, A GPT-6 Model Tailored for Legal Work, Targeting Large Firms and Tech Vendors - LawSites",
+                    "url": "https://www.lawnext.com/2026/09/openai-releases-astra-for-law-a-gpt-6-model-configured-for-legal-work.html",
+                    "published_date": "Thu, 17 Sep 2026 20:00:31 GMT",
+                    "search_query": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI"
+                },
+                {
+                    "source_domain": "openai.com",
+                    "publisher": "OpenAI",
+                    "title": "How Cooley is accelerating IPO work with ChatGPT - OpenAI",
+                    "url": "https://openai.com/index/cooley-gopublic/",
+                    "published_date": "Thu, 17 Sep 2026 23:18:02 GMT",
+                    "search_query": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI"
+                },
+                {
+                    "source_domain": "finance.biggo.com",
+                    "publisher": "finance.biggo.com",
+                    "title": "Two Days After Calling for a Slowdown, Altman Says \"Big Ship This Week, Six More at DevDay\" - finance.biggo.com",
+                    "url": "https://finance.biggo.com/news/86ba25dc-bc14-4f5a-af84-677406095f5d",
+                    "published_date": "Wed, 16 Sep 2026 02:55:00 GMT",
+                    "search_query": "OpenAI PRODUCT_LAUNCH"
+                },
+                {
+                    "source_domain": "tipranks.com",
+                    "publisher": "TipRanks",
+                    "title": "\u201cBig Ship This Week\u201d: Sam Altman Teases Major OpenAI Product Launch - TipRanks",
+                    "url": "https://www.tipranks.com/news/uncategorized/big-ship-this-week-sam-altman-teases-major-openai-product-launch",
+                    "published_date": "Wed, 16 Sep 2026 12:11:48 GMT",
+                    "search_query": "OpenAI PRODUCT_LAUNCH"
+                }
+            ]
+        },
+        {
+            "research_id": "VR-014",
+            "story": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa",
+            "total_evidence_found": 6,
+            "evidence": [
+                {
+                    "source_domain": "dabafinance.com",
+                    "publisher": "Dabafinance",
+                    "title": "Askya Launches AI Growth Program for African Startups - Dabafinance",
+                    "url": "https://dabafinance.com/en/news/askya-launches-ai-growth-program-for-10-african-startups",
+                    "published_date": "Thu, 17 Sep 2026 03:41:00 GMT",
+                    "search_query": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa"
+                },
+                {
+                    "source_domain": "techinafrica.com",
+                    "publisher": "Tech In Africa",
+                    "title": "Egypt\u2019s Synapse Analytics Raises $13 Million Series A to Expand AI Risk Platform - Tech In Africa",
+                    "url": "https://www.techinafrica.com/egypts-synapse-analytics-raises-13-million-series-a-to-expand-ai-risk-platform/",
+                    "published_date": "Mon, 14 Sep 2026 18:16:41 GMT",
+                    "search_query": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa"
+                },
+                {
+                    "source_domain": "techinafrica.com",
+                    "publisher": "Tech In Africa",
+                    "title": "African AI Startups Grow as Early-Stage Funding Pipeline Shrinks - Tech In Africa",
+                    "url": "https://www.techinafrica.com/african-ai-startups-grow-as-early-stage-funding-pipeline-shrinks/",
+                    "published_date": "Tue, 15 Sep 2026 04:19:15 GMT",
+                    "search_query": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa"
+                },
+                {
+                    "source_domain": "techinafrica.com",
+                    "publisher": "Tech In Africa",
+                    "title": "Senegal Refocuses Digital Strategy on Sovereign Cloud and AI - Tech In Africa",
+                    "url": "https://www.techinafrica.com/senegal-refocuses-digital-strategy-on-sovereign-cloud-and-ai/",
+                    "published_date": "Mon, 14 Sep 2026 17:15:29 GMT",
+                    "search_query": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa"
+                },
+                {
+                    "source_domain": "techinafrica.com",
+                    "publisher": "Tech In Africa",
+                    "title": "SiGMA Opens 2027 Africa Startup Pitch Applications - Tech In Africa",
+                    "url": "https://www.techinafrica.com/sigma-opens-2027-africa-startup-pitch-applications/",
+                    "published_date": "Tue, 15 Sep 2026 04:21:34 GMT",
+                    "search_query": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa"
+                },
+                {
+                    "source_domain": "techinafrica.com",
+                    "publisher": "Tech In Africa",
+                    "title": "LEAP_Award_photo - Tech In Africa",
+                    "url": "https://www.techinafrica.com/waspito-wins-250000-grand-prize-at-leap-2026/leap_award_photo/",
+                    "published_date": "Wed, 16 Sep 2026 03:59:03 GMT",
+                    "search_query": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa"
+                }
+            ]
+        },
+        {
+            "research_id": "VR-015",
+            "story": "Faraday Future Believes That the FCC\u2019s New Policy on Robotics Strengthens the Company\u2019s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage",
+            "total_evidence_found": 5,
+            "evidence": [
+                {
+                    "source_domain": "businesswire.com",
+                    "publisher": "Business Wire",
+                    "title": "Faraday Future Believes That the FCC\u2019s New Policy on Robotics Strengthens the Company\u2019s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage - Business Wire",
+                    "url": "https://www.businesswire.com/news/home/20260729371817/en/Faraday-Future-Believes-That-the-FCCs-New-Policy-on-Robotics-Strengthens-the-Companys-Position-to-Accelerate-Robotics-Ecosystem-Deployment-Launches-Global-Value-Chain-Partner-Recruitment-and-Receives-Positive-Institutional-Research-Coverage",
+                    "published_date": "Thu, 30 Jul 2026 07:00:00 GMT",
+                    "search_query": "\"Faraday Future Believes That the FCC\u2019s New Policy on Robotics Strengthens the Company\u2019s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage\""
+                },
+                {
+                    "source_domain": "businesswire.com",
+                    "publisher": "Business Wire",
+                    "title": "Faraday Future Global CEO YT Jia Shares Weekly Investor Update: Sets Another Monthly Robotics Sales Record, Launches the EAI Robotics \u201cBuilt in USA\u201d Acceleration Program, Previews the FF \u201cBuilt in USA\u201d Industry Chain Partner Recruitment Conference - Business Wire",
+                    "url": "https://www.businesswire.com/news/home/20260802054981/en/Faraday-Future-Global-CEO-YT-Jia-Shares-Weekly-Investor-Update-Sets-Another-Monthly-Robotics-Sales-Record-Launches-the-EAI-Robotics-Built-in-USA-Acceleration-Program-Previews-the-FF-Built-in-USA-Industry-Chain-Partner-Recruitment-Conference",
+                    "published_date": "Sun, 02 Aug 2026 07:00:00 GMT",
+                    "search_query": "\"Faraday Future Believes That the FCC\u2019s New Policy on Robotics Strengthens the Company\u2019s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage\""
+                },
+                {
+                    "source_domain": "finance.yahoo.com",
+                    "publisher": "Yahoo Finance",
+                    "title": "Faraday Future Announces Execution Roadmap for Its \"Built in USA\" Acceleration Program and Launches Distributor Recruitment; Targets to Bring Its Robot Factory Online by Year-End and First New EAI Device Product Off the Line in February 2027 - Yahoo Finance",
+                    "url": "https://finance.yahoo.com/technology/ai/articles/faraday-future-announces-execution-roadmap-023400568.html",
+                    "published_date": "Wed, 26 Aug 2026 07:00:00 GMT",
+                    "search_query": "\"Faraday Future Believes That the FCC\u2019s New Policy on Robotics Strengthens the Company\u2019s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage\""
+                },
+                {
+                    "source_domain": "chartmill.com",
+                    "publisher": "ChartMill",
+                    "title": "Top movers in Friday's after hours session - ChartMill",
+                    "url": "https://www.chartmill.com/news/PIIIW/Chartmill-52439-Top-movers-in-Fridays-after-hours-session",
+                    "published_date": "Fri, 31 Jul 2026 07:00:00 GMT",
+                    "search_query": "\"Faraday Future Believes That the FCC\u2019s New Policy on Robotics Strengthens the Company\u2019s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage\""
+                },
+                {
+                    "source_domain": "businesswire.com",
+                    "publisher": "Business Wire",
+                    "title": "Faraday Future Announces Q2 Results: Record $1.35 Million Revenue in H1 2026; Robotics Enters New Phase of Revenue Acceleration with Positive Contribution Margin; Liability Down $100 Million YoY; Upgrades to \u201cFour-Core Full-Stack AI\u201d Strategy - Business Wire",
+                    "url": "https://www.businesswire.com/news/home/20260813743465/en/Faraday-Future-Announces-Q2-Results-Record-%241.35-Million-Revenue-in-H1-2026-Robotics-Enters-New-Phase-of-Revenue-Acceleration-with-Positive-Contribution-Margin-Liability-Down-%24100-Million-YoY-Upgrades-to-Four-Core-Full-Stack-AI-Strategy",
+                    "published_date": "Thu, 13 Aug 2026 07:00:00 GMT",
+                    "search_query": "\"Faraday Future Believes That the FCC\u2019s New Policy on Robotics Strengthens the Company\u2019s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage\""
+                }
+            ]
+        }
+    ]
+}

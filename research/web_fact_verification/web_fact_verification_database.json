@@ -1,0 +1,1263 @@
+{
+    "generated_at": "2026-09-17T16:38:41.908013",
+    "engine": "Web Fact Verification Engine",
+    "version": "1.0",
+    "channel": {
+        "name": "AI & Future Technology",
+        "target_market": "United States",
+        "language": "English",
+        "style": "Faceless Documentary / Explainer",
+        "format": "Long-form YouTube"
+    },
+    "verification_policy": {
+        "minimum_primary_sources": 1,
+        "minimum_independent_sources": 2,
+        "unverified_claims_allowed": false,
+        "contradictions_must_be_checked": true,
+        "headline_accuracy_must_be_checked": true,
+        "production_requires_verified_status": true
+    },
+    "total_stories": 15,
+    "stories": [
+        {
+            "research_id": "VR-001",
+            "verification_rank": 1,
+            "created_at": "2026-09-17T16:38:41.905095",
+            "story": {
+                "news_title": "European AI startups are valued at just one-eighth of their US peers - Tech Funding News",
+                "normalized_title": "European AI startups are valued at just one-eighth of their US peers",
+                "original_opportunity_score": 56.0,
+                "verification_priority": 71.0
+            },
+            "entities": [
+                "AI startups"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION"
+            ],
+            "financial_signals": [],
+            "verification_objective": "Determine whether the story can be used safely as the factual foundation of an original YouTube documentary.",
+            "search_plan": [
+                "\"European AI startups are valued at just one-eighth of their US peers\"",
+                "European AI startups are valued at just one-eighth of their US peers Reuters",
+                "European AI startups are valued at just one-eighth of their US peers Bloomberg",
+                "European AI startups are valued at just one-eighth of their US peers TechCrunch"
+            ],
+            "claim_checklist": [
+                {
+                    "claim_type": "CENTRAL_CLAIM",
+                    "question": "Is the main claim supported by reliable evidence?",
+                    "required": true
+                },
+                {
+                    "claim_type": "DATE",
+                    "question": "What is the actual event date, separate from publication date?",
+                    "required": true
+                },
+                {
+                    "claim_type": "ENTITY",
+                    "question": "Are all major companies, people and organizations correctly identified?",
+                    "required": true
+                },
+                {
+                    "claim_type": "SOURCE_INDEPENDENCE",
+                    "question": "Are multiple sources genuinely independent?",
+                    "required": true
+                }
+            ],
+            "evidence": {
+                "primary_sources": [],
+                "independent_sources": [],
+                "other_sources": [],
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "contradictions": [],
+                "headline_accuracy_notes": [],
+                "source_relationship_notes": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            },
+            "production_gate": {
+                "allowed": false,
+                "reason": "Story must pass factual verification first."
+            },
+            "story_development": {
+                "recommended_angle": "",
+                "title_options": [],
+                "hook_options": [],
+                "visual_opportunities": [],
+                "narrative_structure": []
+            }
+        },
+        {
+            "research_id": "VR-002",
+            "verification_rank": 2,
+            "created_at": "2026-09-17T16:38:41.905440",
+            "story": {
+                "news_title": "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia - Gadget Review",
+                "normalized_title": "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia",
+                "original_opportunity_score": 56.06,
+                "verification_priority": 68.06
+            },
+            "entities": [
+                "NVIDIA"
+            ],
+            "event_types": [
+                "BUSINESS_STRATEGY"
+            ],
+            "financial_signals": [],
+            "verification_objective": "Determine whether the story can be used safely as the factual foundation of an original YouTube documentary.",
+            "search_plan": [
+                "\"Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia\"",
+                "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia Reuters",
+                "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia Bloomberg",
+                "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia TechCrunch"
+            ],
+            "claim_checklist": [
+                {
+                    "claim_type": "CENTRAL_CLAIM",
+                    "question": "Is the main claim supported by reliable evidence?",
+                    "required": true
+                },
+                {
+                    "claim_type": "DATE",
+                    "question": "What is the actual event date, separate from publication date?",
+                    "required": true
+                },
+                {
+                    "claim_type": "ENTITY",
+                    "question": "Are all major companies, people and organizations correctly identified?",
+                    "required": true
+                },
+                {
+                    "claim_type": "SOURCE_INDEPENDENCE",
+                    "question": "Are multiple sources genuinely independent?",
+                    "required": true
+                }
+            ],
+            "evidence": {
+                "primary_sources": [],
+                "independent_sources": [],
+                "other_sources": [],
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "contradictions": [],
+                "headline_accuracy_notes": [],
+                "source_relationship_notes": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            },
+            "production_gate": {
+                "allowed": false,
+                "reason": "Story must pass factual verification first."
+            },
+            "story_development": {
+                "recommended_angle": "",
+                "title_options": [],
+                "hook_options": [],
+                "visual_opportunities": [],
+                "narrative_structure": []
+            }
+        },
+        {
+            "research_id": "VR-003",
+            "verification_rank": 3,
+            "created_at": "2026-09-17T16:38:41.905693",
+            "story": {
+                "news_title": "6 UK enterprise AI startups to watch, according to top VCs - Tech Funding News",
+                "normalized_title": "6 UK enterprise AI startups to watch, according to top VCs",
+                "original_opportunity_score": 50.21,
+                "verification_priority": 65.21
+            },
+            "entities": [
+                "AI startups"
+            ],
+            "event_types": [
+                "FUNDING"
+            ],
+            "financial_signals": [],
+            "verification_objective": "Determine whether the story can be used safely as the factual foundation of an original YouTube documentary.",
+            "search_plan": [
+                "\"6 UK enterprise AI startups to watch, according to top VCs\"",
+                "6 UK enterprise AI startups to watch, according to top VCs Reuters",
+                "6 UK enterprise AI startups to watch, according to top VCs Bloomberg",
+                "6 UK enterprise AI startups to watch, according to top VCs TechCrunch"
+            ],
+            "claim_checklist": [
+                {
+                    "claim_type": "CENTRAL_CLAIM",
+                    "question": "Is the main claim supported by reliable evidence?",
+                    "required": true
+                },
+                {
+                    "claim_type": "DATE",
+                    "question": "What is the actual event date, separate from publication date?",
+                    "required": true
+                },
+                {
+                    "claim_type": "ENTITY",
+                    "question": "Are all major companies, people and organizations correctly identified?",
+                    "required": true
+                },
+                {
+                    "claim_type": "SOURCE_INDEPENDENCE",
+                    "question": "Are multiple sources genuinely independent?",
+                    "required": true
+                }
+            ],
+            "evidence": {
+                "primary_sources": [],
+                "independent_sources": [],
+                "other_sources": [],
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "contradictions": [],
+                "headline_accuracy_notes": [],
+                "source_relationship_notes": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            },
+            "production_gate": {
+                "allowed": false,
+                "reason": "Story must pass factual verification first."
+            },
+            "story_development": {
+                "recommended_angle": "",
+                "title_options": [],
+                "hook_options": [],
+                "visual_opportunities": [],
+                "narrative_structure": []
+            }
+        },
+        {
+            "research_id": "VR-004",
+            "verification_rank": 4,
+            "created_at": "2026-09-17T16:38:41.905880",
+            "story": {
+                "news_title": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think - Yahoo Finance",
+                "normalized_title": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think",
+                "original_opportunity_score": 45.42,
+                "verification_priority": 64.42
+            },
+            "entities": [
+                "Robotics"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION",
+                "BUSINESS_STRATEGY",
+                "ROBOTICS"
+            ],
+            "financial_signals": [],
+            "verification_objective": "Determine whether the story can be used safely as the factual foundation of an original YouTube documentary.",
+            "search_plan": [
+                "\"EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think\"",
+                "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think Reuters",
+                "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think Bloomberg",
+                "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think TechCrunch"
+            ],
+            "claim_checklist": [
+                {
+                    "claim_type": "CENTRAL_CLAIM",
+                    "question": "Is the main claim supported by reliable evidence?",
+                    "required": true
+                },
+                {
+                    "claim_type": "DATE",
+                    "question": "What is the actual event date, separate from publication date?",
+                    "required": true
+                },
+                {
+                    "claim_type": "ENTITY",
+                    "question": "Are all major companies, people and organizations correctly identified?",
+                    "required": true
+                },
+                {
+                    "claim_type": "SOURCE_INDEPENDENCE",
+                    "question": "Are multiple sources genuinely independent?",
+                    "required": true
+                }
+            ],
+            "evidence": {
+                "primary_sources": [],
+                "independent_sources": [],
+                "other_sources": [],
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "contradictions": [],
+                "headline_accuracy_notes": [],
+                "source_relationship_notes": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            },
+            "production_gate": {
+                "allowed": false,
+                "reason": "Story must pass factual verification first."
+            },
+            "story_development": {
+                "recommended_angle": "",
+                "title_options": [],
+                "hook_options": [],
+                "visual_opportunities": [],
+                "narrative_structure": []
+            }
+        },
+        {
+            "research_id": "VR-005",
+            "verification_rank": 5,
+            "created_at": "2026-09-17T16:38:41.906067",
+            "story": {
+                "news_title": "Why Meta’s new AI agents could make sense for small businesses - LinkedIn",
+                "normalized_title": "Why Meta’s new AI agents could make sense for small businesses",
+                "original_opportunity_score": 54.67,
+                "verification_priority": 62.67
+            },
+            "entities": [
+                "Meta",
+                "AI agents"
+            ],
+            "event_types": [
+                "AI_AGENT"
+            ],
+            "financial_signals": [],
+            "verification_objective": "Determine whether the story can be used safely as the factual foundation of an original YouTube documentary.",
+            "search_plan": [
+                "\"Why Meta’s new AI agents could make sense for small businesses\"",
+                "Why Meta’s new AI agents could make sense for small businesses Reuters",
+                "Why Meta’s new AI agents could make sense for small businesses Bloomberg",
+                "Why Meta’s new AI agents could make sense for small businesses TechCrunch"
+            ],
+            "claim_checklist": [
+                {
+                    "claim_type": "CENTRAL_CLAIM",
+                    "question": "Is the main claim supported by reliable evidence?",
+                    "required": true
+                },
+                {
+                    "claim_type": "DATE",
+                    "question": "What is the actual event date, separate from publication date?",
+                    "required": true
+                },
+                {
+                    "claim_type": "ENTITY",
+                    "question": "Are all major companies, people and organizations correctly identified?",
+                    "required": true
+                },
+                {
+                    "claim_type": "SOURCE_INDEPENDENCE",
+                    "question": "Are multiple sources genuinely independent?",
+                    "required": true
+                }
+            ],
+            "evidence": {
+                "primary_sources": [],
+                "independent_sources": [],
+                "other_sources": [],
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "contradictions": [],
+                "headline_accuracy_notes": [],
+                "source_relationship_notes": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            },
+            "production_gate": {
+                "allowed": false,
+                "reason": "Story must pass factual verification first."
+            },
+            "story_development": {
+                "recommended_angle": "",
+                "title_options": [],
+                "hook_options": [],
+                "visual_opportunities": [],
+                "narrative_structure": []
+            }
+        },
+        {
+            "research_id": "VR-006",
+            "verification_rank": 6,
+            "created_at": "2026-09-17T16:38:41.906225",
+            "story": {
+                "news_title": "The 5 Types of AI Investment–and How to Capture Their Value - Harvard Business Review",
+                "normalized_title": "The 5 Types of AI Investment–and How to Capture Their Value",
+                "original_opportunity_score": 53.5,
+                "verification_priority": 60.5
+            },
+            "entities": [],
+            "event_types": [
+                "FUNDING"
+            ],
+            "financial_signals": [],
+            "verification_objective": "Determine whether the story can be used safely as the factual foundation of an original YouTube documentary.",
+            "search_plan": [
+                "\"The 5 Types of AI Investment–and How to Capture Their Value\"",
+                "The 5 Types of AI Investment–and How to Capture Their Value Reuters",
+                "The 5 Types of AI Investment–and How to Capture Their Value Bloomberg",
+                "The 5 Types of AI Investment–and How to Capture Their Value TechCrunch"
+            ],
+            "claim_checklist": [
+                {
+                    "claim_type": "CENTRAL_CLAIM",
+                    "question": "Is the main claim supported by reliable evidence?",
+                    "required": true
+                },
+                {
+                    "claim_type": "DATE",
+                    "question": "What is the actual event date, separate from publication date?",
+                    "required": true
+                },
+                {
+                    "claim_type": "ENTITY",
+                    "question": "Are all major companies, people and organizations correctly identified?",
+                    "required": true
+                },
+                {
+                    "claim_type": "SOURCE_INDEPENDENCE",
+                    "question": "Are multiple sources genuinely independent?",
+                    "required": true
+                }
+            ],
+            "evidence": {
+                "primary_sources": [],
+                "independent_sources": [],
+                "other_sources": [],
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "contradictions": [],
+                "headline_accuracy_notes": [],
+                "source_relationship_notes": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            },
+            "production_gate": {
+                "allowed": false,
+                "reason": "Story must pass factual verification first."
+            },
+            "story_development": {
+                "recommended_angle": "",
+                "title_options": [],
+                "hook_options": [],
+                "visual_opportunities": [],
+                "narrative_structure": []
+            }
+        },
+        {
+            "research_id": "VR-007",
+            "verification_rank": 7,
+            "created_at": "2026-09-17T16:38:41.906384",
+            "story": {
+                "news_title": "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop - Tech Funding News",
+                "normalized_title": "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop",
+                "original_opportunity_score": 34.05,
+                "verification_priority": 56.05
+            },
+            "entities": [
+                "Google",
+                "Jeff Dean"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION"
+            ],
+            "financial_signals": [
+                "$50B"
+            ],
+            "verification_objective": "Determine whether the story can be used safely as the factual foundation of an original YouTube documentary.",
+            "search_plan": [
+                "\"Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop\"",
+                "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop Reuters",
+                "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop Bloomberg",
+                "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop TechCrunch"
+            ],
+            "claim_checklist": [
+                {
+                    "claim_type": "CENTRAL_CLAIM",
+                    "question": "Is the main claim supported by reliable evidence?",
+                    "required": true
+                },
+                {
+                    "claim_type": "DATE",
+                    "question": "What is the actual event date, separate from publication date?",
+                    "required": true
+                },
+                {
+                    "claim_type": "ENTITY",
+                    "question": "Are all major companies, people and organizations correctly identified?",
+                    "required": true
+                },
+                {
+                    "claim_type": "SOURCE_INDEPENDENCE",
+                    "question": "Are multiple sources genuinely independent?",
+                    "required": true
+                }
+            ],
+            "evidence": {
+                "primary_sources": [],
+                "independent_sources": [],
+                "other_sources": [],
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "contradictions": [],
+                "headline_accuracy_notes": [],
+                "source_relationship_notes": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            },
+            "production_gate": {
+                "allowed": false,
+                "reason": "Story must pass factual verification first."
+            },
+            "story_development": {
+                "recommended_angle": "",
+                "title_options": [],
+                "hook_options": [],
+                "visual_opportunities": [],
+                "narrative_structure": []
+            }
+        },
+        {
+            "research_id": "VR-008",
+            "verification_rank": 8,
+            "created_at": "2026-09-17T16:38:41.906530",
+            "story": {
+                "news_title": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+                "normalized_title": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+                "original_opportunity_score": 48.5,
+                "verification_priority": 55.5
+            },
+            "entities": [],
+            "event_types": [
+                "FUNDING",
+                "PRODUCT_LAUNCH"
+            ],
+            "financial_signals": [],
+            "verification_objective": "Determine whether the story can be used safely as the factual foundation of an original YouTube documentary.",
+            "search_plan": [
+                "\"Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI\"",
+                "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI Reuters",
+                "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI Bloomberg",
+                "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI TechCrunch"
+            ],
+            "claim_checklist": [
+                {
+                    "claim_type": "CENTRAL_CLAIM",
+                    "question": "Is the main claim supported by reliable evidence?",
+                    "required": true
+                },
+                {
+                    "claim_type": "DATE",
+                    "question": "What is the actual event date, separate from publication date?",
+                    "required": true
+                },
+                {
+                    "claim_type": "ENTITY",
+                    "question": "Are all major companies, people and organizations correctly identified?",
+                    "required": true
+                },
+                {
+                    "claim_type": "SOURCE_INDEPENDENCE",
+                    "question": "Are multiple sources genuinely independent?",
+                    "required": true
+                }
+            ],
+            "evidence": {
+                "primary_sources": [],
+                "independent_sources": [],
+                "other_sources": [],
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "contradictions": [],
+                "headline_accuracy_notes": [],
+                "source_relationship_notes": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            },
+            "production_gate": {
+                "allowed": false,
+                "reason": "Story must pass factual verification first."
+            },
+            "story_development": {
+                "recommended_angle": "",
+                "title_options": [],
+                "hook_options": [],
+                "visual_opportunities": [],
+                "narrative_structure": []
+            }
+        },
+        {
+            "research_id": "VR-009",
+            "verification_rank": 9,
+            "created_at": "2026-09-17T16:38:41.906686",
+            "story": {
+                "news_title": "When an AI Agent Acts for the Company, Who Is Liable? - Mexico Business News",
+                "normalized_title": "When an AI Agent Acts for the Company, Who Is Liable?",
+                "original_opportunity_score": 53.48,
+                "verification_priority": 53.48
+            },
+            "entities": [],
+            "event_types": [
+                "AI_AGENT"
+            ],
+            "financial_signals": [],
+            "verification_objective": "Determine whether the story can be used safely as the factual foundation of an original YouTube documentary.",
+            "search_plan": [
+                "\"When an AI Agent Acts for the Company, Who Is Liable?\"",
+                "When an AI Agent Acts for the Company, Who Is Liable? Reuters",
+                "When an AI Agent Acts for the Company, Who Is Liable? Bloomberg",
+                "When an AI Agent Acts for the Company, Who Is Liable? TechCrunch"
+            ],
+            "claim_checklist": [
+                {
+                    "claim_type": "CENTRAL_CLAIM",
+                    "question": "Is the main claim supported by reliable evidence?",
+                    "required": true
+                },
+                {
+                    "claim_type": "DATE",
+                    "question": "What is the actual event date, separate from publication date?",
+                    "required": true
+                },
+                {
+                    "claim_type": "ENTITY",
+                    "question": "Are all major companies, people and organizations correctly identified?",
+                    "required": true
+                },
+                {
+                    "claim_type": "SOURCE_INDEPENDENCE",
+                    "question": "Are multiple sources genuinely independent?",
+                    "required": true
+                }
+            ],
+            "evidence": {
+                "primary_sources": [],
+                "independent_sources": [],
+                "other_sources": [],
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "contradictions": [],
+                "headline_accuracy_notes": [],
+                "source_relationship_notes": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            },
+            "production_gate": {
+                "allowed": false,
+                "reason": "Story must pass factual verification first."
+            },
+            "story_development": {
+                "recommended_angle": "",
+                "title_options": [],
+                "hook_options": [],
+                "visual_opportunities": [],
+                "narrative_structure": []
+            }
+        },
+        {
+            "research_id": "VR-010",
+            "verification_rank": 10,
+            "created_at": "2026-09-17T16:38:41.906891",
+            "story": {
+                "news_title": "AI agent startup Sierra valued at $15B in new $950M funding round - SiliconANGLE",
+                "normalized_title": "AI agent startup Sierra valued at $15B in new $950M funding round",
+                "original_opportunity_score": 29.93,
+                "verification_priority": 51.93
+            },
+            "entities": [
+                "Sierra"
+            ],
+            "event_types": [
+                "FUNDING",
+                "VALUATION",
+                "AI_AGENT"
+            ],
+            "financial_signals": [
+                "$15B",
+                "$950M"
+            ],
+            "verification_objective": "Determine whether the story can be used safely as the factual foundation of an original YouTube documentary.",
+            "search_plan": [
+                "\"AI agent startup Sierra valued at $15B in new $950M funding round\"",
+                "AI agent startup Sierra valued at $15B in new $950M funding round Reuters",
+                "AI agent startup Sierra valued at $15B in new $950M funding round Bloomberg",
+                "AI agent startup Sierra valued at $15B in new $950M funding round TechCrunch"
+            ],
+            "claim_checklist": [
+                {
+                    "claim_type": "CENTRAL_CLAIM",
+                    "question": "Is the main claim supported by reliable evidence?",
+                    "required": true
+                },
+                {
+                    "claim_type": "DATE",
+                    "question": "What is the actual event date, separate from publication date?",
+                    "required": true
+                },
+                {
+                    "claim_type": "ENTITY",
+                    "question": "Are all major companies, people and organizations correctly identified?",
+                    "required": true
+                },
+                {
+                    "claim_type": "SOURCE_INDEPENDENCE",
+                    "question": "Are multiple sources genuinely independent?",
+                    "required": true
+                }
+            ],
+            "evidence": {
+                "primary_sources": [],
+                "independent_sources": [],
+                "other_sources": [],
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "contradictions": [],
+                "headline_accuracy_notes": [],
+                "source_relationship_notes": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            },
+            "production_gate": {
+                "allowed": false,
+                "reason": "Story must pass factual verification first."
+            },
+            "story_development": {
+                "recommended_angle": "",
+                "title_options": [],
+                "hook_options": [],
+                "visual_opportunities": [],
+                "narrative_structure": []
+            }
+        },
+        {
+            "research_id": "VR-011",
+            "verification_rank": 11,
+            "created_at": "2026-09-17T16:38:41.907076",
+            "story": {
+                "news_title": "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend - Yahoo Finance",
+                "normalized_title": "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend",
+                "original_opportunity_score": 49.7,
+                "verification_priority": 49.7
+            },
+            "entities": [],
+            "event_types": [
+                "PRODUCT_LAUNCH",
+                "COMPANY_LAUNCH"
+            ],
+            "financial_signals": [],
+            "verification_objective": "Determine whether the story can be used safely as the factual foundation of an original YouTube documentary.",
+            "search_plan": [
+                "\"New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend\"",
+                "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend Reuters",
+                "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend Bloomberg",
+                "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend TechCrunch"
+            ],
+            "claim_checklist": [
+                {
+                    "claim_type": "CENTRAL_CLAIM",
+                    "question": "Is the main claim supported by reliable evidence?",
+                    "required": true
+                },
+                {
+                    "claim_type": "DATE",
+                    "question": "What is the actual event date, separate from publication date?",
+                    "required": true
+                },
+                {
+                    "claim_type": "ENTITY",
+                    "question": "Are all major companies, people and organizations correctly identified?",
+                    "required": true
+                },
+                {
+                    "claim_type": "SOURCE_INDEPENDENCE",
+                    "question": "Are multiple sources genuinely independent?",
+                    "required": true
+                }
+            ],
+            "evidence": {
+                "primary_sources": [],
+                "independent_sources": [],
+                "other_sources": [],
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "contradictions": [],
+                "headline_accuracy_notes": [],
+                "source_relationship_notes": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            },
+            "production_gate": {
+                "allowed": false,
+                "reason": "Story must pass factual verification first."
+            },
+            "story_development": {
+                "recommended_angle": "",
+                "title_options": [],
+                "hook_options": [],
+                "visual_opportunities": [],
+                "narrative_structure": []
+            }
+        },
+        {
+            "research_id": "VR-012",
+            "verification_rank": 12,
+            "created_at": "2026-09-17T16:38:41.907296",
+            "story": {
+                "news_title": "Six breakthrough business models reshaping global growth - McKinsey & Company",
+                "normalized_title": "Six breakthrough business models reshaping global growth",
+                "original_opportunity_score": 45.16,
+                "verification_priority": 49.16
+            },
+            "entities": [],
+            "event_types": [
+                "BUSINESS_STRATEGY"
+            ],
+            "financial_signals": [],
+            "verification_objective": "Determine whether the story can be used safely as the factual foundation of an original YouTube documentary.",
+            "search_plan": [
+                "\"Six breakthrough business models reshaping global growth\"",
+                "Six breakthrough business models reshaping global growth Reuters",
+                "Six breakthrough business models reshaping global growth Bloomberg",
+                "Six breakthrough business models reshaping global growth TechCrunch"
+            ],
+            "claim_checklist": [
+                {
+                    "claim_type": "CENTRAL_CLAIM",
+                    "question": "Is the main claim supported by reliable evidence?",
+                    "required": true
+                },
+                {
+                    "claim_type": "DATE",
+                    "question": "What is the actual event date, separate from publication date?",
+                    "required": true
+                },
+                {
+                    "claim_type": "ENTITY",
+                    "question": "Are all major companies, people and organizations correctly identified?",
+                    "required": true
+                },
+                {
+                    "claim_type": "SOURCE_INDEPENDENCE",
+                    "question": "Are multiple sources genuinely independent?",
+                    "required": true
+                }
+            ],
+            "evidence": {
+                "primary_sources": [],
+                "independent_sources": [],
+                "other_sources": [],
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "contradictions": [],
+                "headline_accuracy_notes": [],
+                "source_relationship_notes": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            },
+            "production_gate": {
+                "allowed": false,
+                "reason": "Story must pass factual verification first."
+            },
+            "story_development": {
+                "recommended_angle": "",
+                "title_options": [],
+                "hook_options": [],
+                "visual_opportunities": [],
+                "narrative_structure": []
+            }
+        },
+        {
+            "research_id": "VR-013",
+            "verification_rank": 13,
+            "created_at": "2026-09-17T16:38:41.907497",
+            "story": {
+                "news_title": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI",
+                "normalized_title": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI",
+                "original_opportunity_score": 37.35,
+                "verification_priority": 45.35
+            },
+            "entities": [
+                "OpenAI"
+            ],
+            "event_types": [
+                "PRODUCT_LAUNCH"
+            ],
+            "financial_signals": [],
+            "verification_objective": "Determine whether the story can be used safely as the factual foundation of an original YouTube documentary.",
+            "search_plan": [
+                "\"OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI\"",
+                "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI Reuters",
+                "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI Bloomberg",
+                "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI TechCrunch"
+            ],
+            "claim_checklist": [
+                {
+                    "claim_type": "CENTRAL_CLAIM",
+                    "question": "Is the main claim supported by reliable evidence?",
+                    "required": true
+                },
+                {
+                    "claim_type": "DATE",
+                    "question": "What is the actual event date, separate from publication date?",
+                    "required": true
+                },
+                {
+                    "claim_type": "ENTITY",
+                    "question": "Are all major companies, people and organizations correctly identified?",
+                    "required": true
+                },
+                {
+                    "claim_type": "SOURCE_INDEPENDENCE",
+                    "question": "Are multiple sources genuinely independent?",
+                    "required": true
+                }
+            ],
+            "evidence": {
+                "primary_sources": [],
+                "independent_sources": [],
+                "other_sources": [],
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "contradictions": [],
+                "headline_accuracy_notes": [],
+                "source_relationship_notes": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            },
+            "production_gate": {
+                "allowed": false,
+                "reason": "Story must pass factual verification first."
+            },
+            "story_development": {
+                "recommended_angle": "",
+                "title_options": [],
+                "hook_options": [],
+                "visual_opportunities": [],
+                "narrative_structure": []
+            }
+        },
+        {
+            "research_id": "VR-014",
+            "verification_rank": 14,
+            "created_at": "2026-09-17T16:38:41.907674",
+            "story": {
+                "news_title": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa",
+                "normalized_title": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa",
+                "original_opportunity_score": 27.15,
+                "verification_priority": 42.15
+            },
+            "entities": [
+                "AI startups"
+            ],
+            "event_types": [
+                "FUNDING",
+                "PRODUCT_LAUNCH"
+            ],
+            "financial_signals": [],
+            "verification_objective": "Determine whether the story can be used safely as the factual foundation of an original YouTube documentary.",
+            "search_plan": [
+                "\"Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa\"",
+                "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa Reuters",
+                "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa Bloomberg",
+                "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa TechCrunch"
+            ],
+            "claim_checklist": [
+                {
+                    "claim_type": "CENTRAL_CLAIM",
+                    "question": "Is the main claim supported by reliable evidence?",
+                    "required": true
+                },
+                {
+                    "claim_type": "DATE",
+                    "question": "What is the actual event date, separate from publication date?",
+                    "required": true
+                },
+                {
+                    "claim_type": "ENTITY",
+                    "question": "Are all major companies, people and organizations correctly identified?",
+                    "required": true
+                },
+                {
+                    "claim_type": "SOURCE_INDEPENDENCE",
+                    "question": "Are multiple sources genuinely independent?",
+                    "required": true
+                }
+            ],
+            "evidence": {
+                "primary_sources": [],
+                "independent_sources": [],
+                "other_sources": [],
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "contradictions": [],
+                "headline_accuracy_notes": [],
+                "source_relationship_notes": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            },
+            "production_gate": {
+                "allowed": false,
+                "reason": "Story must pass factual verification first."
+            },
+            "story_development": {
+                "recommended_angle": "",
+                "title_options": [],
+                "hook_options": [],
+                "visual_opportunities": [],
+                "narrative_structure": []
+            }
+        },
+        {
+            "research_id": "VR-015",
+            "verification_rank": 15,
+            "created_at": "2026-09-17T16:38:41.907845",
+            "story": {
+                "news_title": "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage - businesswire.com",
+                "normalized_title": "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage",
+                "original_opportunity_score": 29.7,
+                "verification_priority": 37.7
+            },
+            "entities": [
+                "Faraday Future",
+                "Robotics"
+            ],
+            "event_types": [
+                "PRODUCT_LAUNCH",
+                "REGULATION",
+                "ROBOTICS"
+            ],
+            "financial_signals": [],
+            "verification_objective": "Determine whether the story can be used safely as the factual foundation of an original YouTube documentary.",
+            "search_plan": [
+                "\"Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage\"",
+                "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage Reuters",
+                "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage Bloomberg",
+                "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage TechCrunch"
+            ],
+            "claim_checklist": [
+                {
+                    "claim_type": "CENTRAL_CLAIM",
+                    "question": "Is the main claim supported by reliable evidence?",
+                    "required": true
+                },
+                {
+                    "claim_type": "DATE",
+                    "question": "What is the actual event date, separate from publication date?",
+                    "required": true
+                },
+                {
+                    "claim_type": "ENTITY",
+                    "question": "Are all major companies, people and organizations correctly identified?",
+                    "required": true
+                },
+                {
+                    "claim_type": "SOURCE_INDEPENDENCE",
+                    "question": "Are multiple sources genuinely independent?",
+                    "required": true
+                }
+            ],
+            "evidence": {
+                "primary_sources": [],
+                "independent_sources": [],
+                "other_sources": [],
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "contradictions": [],
+                "headline_accuracy_notes": [],
+                "source_relationship_notes": []
+            },
+            "verification": {
+                "primary_source_found": false,
+                "independent_source_1_found": false,
+                "independent_source_2_found": false,
+                "central_claim_verified": false,
+                "financial_claims_verified": false,
+                "dates_verified": false,
+                "contradictions_checked": false,
+                "headline_accuracy_checked": false,
+                "source_independence_checked": false,
+                "final_confidence": null,
+                "final_status": "PENDING_WEB_VERIFICATION"
+            },
+            "production_gate": {
+                "allowed": false,
+                "reason": "Story must pass factual verification first."
+            },
+            "story_development": {
+                "recommended_angle": "",
+                "title_options": [],
+                "hook_options": [],
+                "visual_opportunities": [],
+                "narrative_structure": []
+            }
+        }
+    ]
+}

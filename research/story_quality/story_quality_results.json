@@ -1,0 +1,549 @@
+{
+    "generated_at": "2026-09-15T13:51:17.668736+00:00",
+    "engine": "Story Quality & Fact Verification Engine v1.0",
+    "channel": "AI & Future Technology",
+    "target_market": "United States",
+    "stories_analyzed": 15,
+    "results": [
+        {
+            "news_title": "EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think - Yahoo Finance",
+            "core_subject": "AI Business",
+            "story": {
+                "core_subject": "AI Business",
+                "what_happened": "Valuation of robotics companies is being reevaluated, with revenue taking a backseat to other factors",
+                "who_is_involved": "",
+                "why_it_matters": "Understanding the shift in valuation approach can impact the industry's growth and investment",
+                "money_angle": "Revenue is no longer the primary factor in determining a robotics company's value",
+                "risk_or_conflict": "Uncertainty around the new valuation approach may lead to market fluctuations",
+                "opportunity": "Investors and robotics companies can adapt to the new valuation approach to stay competitive",
+                "recommended_story_direction": "Investigating the implications of this shift on the robotics industry's growth and investment"
+            },
+            "youtube_signal": {
+                "demand": 50,
+                "competition": 40,
+                "median_views": 1780,
+                "recent_videos": 3
+            },
+            "quality_scores": {
+                "niche_relevance": 80,
+                "entity_strength": 43.0,
+                "money_impact": 48.0,
+                "story_depth": 48.0,
+                "conflict": 28.0,
+                "curiosity": 44.0,
+                "us_relevance": 48.0,
+                "originality": 65.0,
+                "visual_potential": 55.0,
+                "documentary_potential": 55.0
+            },
+            "story_quality_score": 52.61,
+            "decision": "WATCH",
+            "decision_reason": "Potential story but needs stronger evidence.",
+            "quality_rank": 1
+        },
+        {
+            "news_title": "AI agent startup Sierra valued at $15B in new $950M funding round - SiliconANGLE",
+            "core_subject": "AI Business",
+            "story": {
+                "core_subject": "AI Business",
+                "what_happened": "AI agent startup Sierra valued at $15B in new $950M funding round",
+                "who_is_involved": "",
+                "why_it_matters": "Significant funding round for AI agent startup",
+                "money_angle": "$950M funding round, $15B valuation",
+                "risk_or_conflict": "Unknown",
+                "opportunity": "Investment in AI agent technology",
+                "recommended_story_direction": "Investing in AI: The Future of Business"
+            },
+            "youtube_signal": {
+                "demand": 8,
+                "competition": 15,
+                "median_views": 3,
+                "recent_videos": 0
+            },
+            "quality_scores": {
+                "niche_relevance": 90,
+                "entity_strength": 43.0,
+                "money_impact": 48.0,
+                "story_depth": 24.0,
+                "conflict": 20.0,
+                "curiosity": 37.0,
+                "us_relevance": 48.0,
+                "originality": 40.0,
+                "visual_potential": 49.0,
+                "documentary_potential": 40.0
+            },
+            "story_quality_score": 46.72,
+            "decision": "WATCH",
+            "decision_reason": "Potential story but needs stronger evidence.",
+            "quality_rank": 2
+        },
+        {
+            "news_title": "Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop - Tech Funding News",
+            "core_subject": "AI Business",
+            "story": {
+                "core_subject": "AI Business",
+                "what_happened": "Unknown",
+                "who_is_involved": "",
+                "why_it_matters": "Valuation of new AI startup",
+                "money_angle": "$50B valuation",
+                "risk_or_conflict": "Unknown",
+                "opportunity": "Investment opportunities in AI startups",
+                "recommended_story_direction": "Investing in AI startups"
+            },
+            "youtube_signal": {
+                "demand": 33,
+                "competition": 35,
+                "median_views": 111,
+                "recent_videos": 1
+            },
+            "quality_scores": {
+                "niche_relevance": 80,
+                "entity_strength": 79.0,
+                "money_impact": 48.0,
+                "story_depth": 8.0,
+                "conflict": 20.0,
+                "curiosity": 30.0,
+                "us_relevance": 58.0,
+                "originality": 35.0,
+                "visual_potential": 49.0,
+                "documentary_potential": 30.0
+            },
+            "story_quality_score": 45.67,
+            "decision": "WATCH",
+            "decision_reason": "Potential story but needs stronger evidence.",
+            "quality_rank": 3
+        },
+        {
+            "news_title": "Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia - Gadget Review",
+            "core_subject": "AI Business",
+            "story": {
+                "core_subject": "AI Business",
+                "what_happened": "Tracker of AI company spend vs revenue shows that everyone's broke except Nvidia",
+                "who_is_involved": "",
+                "why_it_matters": "Financial struggles of AI companies",
+                "money_angle": "Financial struggles of AI companies",
+                "risk_or_conflict": "Financial struggles",
+                "opportunity": "Nvidia's financial stability",
+                "recommended_story_direction": "Investigating the financial struggles of AI companies and Nvidia's unique situation"
+            },
+            "youtube_signal": {
+                "demand": 72,
+                "competition": 68,
+                "median_views": 302104,
+                "recent_videos": 4
+            },
+            "quality_scores": {
+                "niche_relevance": 70,
+                "entity_strength": 55.0,
+                "money_impact": 27.0,
+                "story_depth": 24.0,
+                "conflict": 28.0,
+                "curiosity": 51.0,
+                "us_relevance": 58.0,
+                "originality": 45.0,
+                "visual_potential": 37.0,
+                "documentary_potential": 35.0
+            },
+            "story_quality_score": 44.67,
+            "decision": "REJECT",
+            "decision_reason": "Story quality is too weak.",
+            "quality_rank": 4
+        },
+        {
+            "news_title": "Why Meta’s new AI agents could make sense for small businesses - LinkedIn",
+            "core_subject": "AI Business",
+            "story": {
+                "core_subject": "AI Business",
+                "what_happened": "Unknown",
+                "who_is_involved": "",
+                "why_it_matters": "Small businesses",
+                "money_angle": "Cost savings",
+                "risk_or_conflict": "Unknown",
+                "opportunity": "Increased efficiency",
+                "recommended_story_direction": "Exploring how Meta's AI agents can be applied to various small business scenarios"
+            },
+            "youtube_signal": {
+                "demand": 70,
+                "competition": 72,
+                "median_views": 233113,
+                "recent_videos": 3
+            },
+            "quality_scores": {
+                "niche_relevance": 90,
+                "entity_strength": 49.0,
+                "money_impact": 27.0,
+                "story_depth": 8.0,
+                "conflict": 20.0,
+                "curiosity": 44.0,
+                "us_relevance": 58.0,
+                "originality": 45.0,
+                "visual_potential": 37.0,
+                "documentary_potential": 35.0
+            },
+            "story_quality_score": 43.77,
+            "decision": "REJECT",
+            "decision_reason": "Story quality is too weak.",
+            "quality_rank": 5
+        },
+        {
+            "news_title": "European AI startups are valued at just one-eighth of their US peers - Tech Funding News",
+            "core_subject": "AI Business",
+            "story": {
+                "core_subject": "AI Business",
+                "what_happened": "European AI startups are valued at just one-eighth of their US peers",
+                "who_is_involved": "",
+                "why_it_matters": "Valuation comparison between European and US AI startups",
+                "money_angle": "Valuation gap between European and US AI startups",
+                "risk_or_conflict": "Competition and market share",
+                "opportunity": "Investment and funding opportunities in European AI startups",
+                "recommended_story_direction": "Investigating the reasons behind the valuation gap and potential implications for US investors"
+            },
+            "youtube_signal": {
+                "demand": 73,
+                "competition": 71,
+                "median_views": 37190,
+                "recent_videos": 12
+            },
+            "quality_scores": {
+                "niche_relevance": 70,
+                "entity_strength": 43.0,
+                "money_impact": 48.0,
+                "story_depth": 28.0,
+                "conflict": 28.0,
+                "curiosity": 37.0,
+                "us_relevance": 32.0,
+                "originality": 45.0,
+                "visual_potential": 55.0,
+                "documentary_potential": 40.0
+            },
+            "story_quality_score": 43.51,
+            "decision": "REJECT",
+            "decision_reason": "Story quality is too weak.",
+            "quality_rank": 6
+        },
+        {
+            "news_title": "Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage - businesswire.com",
+            "core_subject": "Robotics",
+            "story": {
+                "core_subject": "Robotics",
+                "what_happened": "Faraday Future launches global value-chain partner recruitment and receives positive institutional research coverage",
+                "who_is_involved": "",
+                "why_it_matters": "The company believes the FCC's new policy on robotics strengthens its position to accelerate the robotics ecosystem deployment",
+                "money_angle": "Partnership recruitment and institutional research coverage",
+                "risk_or_conflict": "Unknown",
+                "opportunity": "Global value-chain partnerships and institutional research coverage",
+                "recommended_story_direction": "Exploring the implications of the FCC's new policy on robotics and Faraday Future's plans for global partnerships"
+            },
+            "youtube_signal": {
+                "demand": 0,
+                "competition": 0,
+                "median_views": 0,
+                "recent_videos": 0
+            },
+            "quality_scores": {
+                "niche_relevance": 80,
+                "entity_strength": 37.0,
+                "money_impact": 27.0,
+                "story_depth": 32.0,
+                "conflict": 20.0,
+                "curiosity": 37.0,
+                "us_relevance": 51.0,
+                "originality": 40.0,
+                "visual_potential": 49.0,
+                "documentary_potential": 45.0
+            },
+            "story_quality_score": 43.5,
+            "decision": "REJECT",
+            "decision_reason": "Story quality is too weak.",
+            "quality_rank": 7
+        },
+        {
+            "news_title": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI",
+            "core_subject": "AI and Future Technology",
+            "story": {
+                "core_subject": "AI and Future Technology",
+                "what_happened": "OpenAI launches the OpenAI Deployment Company",
+                "who_is_involved": "",
+                "why_it_matters": "To help businesses build around intelligence",
+                "money_angle": "Unknown",
+                "risk_or_conflict": "Unknown",
+                "opportunity": "Helping businesses build around intelligence",
+                "recommended_story_direction": "Exploring the implications of OpenAI's deployment company on businesses and the future of AI"
+            },
+            "youtube_signal": {
+                "demand": 43,
+                "competition": 49,
+                "median_views": 303,
+                "recent_videos": 5
+            },
+            "quality_scores": {
+                "niche_relevance": 80,
+                "entity_strength": 55.0,
+                "money_impact": 27.0,
+                "story_depth": 20.0,
+                "conflict": 20.0,
+                "curiosity": 30.0,
+                "us_relevance": 61.0,
+                "originality": 40.0,
+                "visual_potential": 37.0,
+                "documentary_potential": 45.0
+            },
+            "story_quality_score": 43.32,
+            "decision": "REJECT",
+            "decision_reason": "Story quality is too weak.",
+            "quality_rank": 8
+        },
+        {
+            "news_title": "When an AI Agent Acts for the Company, Who Is Liable? - Mexico Business News",
+            "core_subject": "AI Business",
+            "story": {
+                "core_subject": "AI Business",
+                "what_happened": "Unknown",
+                "who_is_involved": "",
+                "why_it_matters": "Liability when AI acts for company",
+                "money_angle": "Financial implications of AI liability",
+                "risk_or_conflict": "Regulatory risks and conflicts",
+                "opportunity": "Exploring AI liability solutions",
+                "recommended_story_direction": "Investigating regulatory frameworks and company policies"
+            },
+            "youtube_signal": {
+                "demand": 73,
+                "competition": 77,
+                "median_views": 340878,
+                "recent_videos": 5
+            },
+            "quality_scores": {
+                "niche_relevance": 80,
+                "entity_strength": 37.0,
+                "money_impact": 27.0,
+                "story_depth": 12.0,
+                "conflict": 52.0,
+                "curiosity": 30.0,
+                "us_relevance": 40.0,
+                "originality": 45.0,
+                "visual_potential": 43.0,
+                "documentary_potential": 40.0
+            },
+            "story_quality_score": 41.81,
+            "decision": "REJECT",
+            "decision_reason": "Story quality is too weak.",
+            "quality_rank": 9
+        },
+        {
+            "news_title": "New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend - Yahoo Finance",
+            "core_subject": "AI and Future Technology",
+            "story": {
+                "core_subject": "AI and Future Technology",
+                "what_happened": "New Company Crash.gg Launches Human-First Workforce Model",
+                "who_is_involved": "",
+                "why_it_matters": "Challenging the AI automation trend",
+                "money_angle": "Unknown",
+                "risk_or_conflict": "Unknown",
+                "opportunity": "Human-first workforce model",
+                "recommended_story_direction": "Exploring the implications of a human-first workforce model on the future of AI automation"
+            },
+            "youtube_signal": {
+                "demand": 61,
+                "competition": 47,
+                "median_views": 53220,
+                "recent_videos": 1
+            },
+            "quality_scores": {
+                "niche_relevance": 80,
+                "entity_strength": 31.0,
+                "money_impact": 27.0,
+                "story_depth": 16.0,
+                "conflict": 28.0,
+                "curiosity": 37.0,
+                "us_relevance": 48.0,
+                "originality": 40.0,
+                "visual_potential": 37.0,
+                "documentary_potential": 45.0
+            },
+            "story_quality_score": 40.52,
+            "decision": "REJECT",
+            "decision_reason": "Story quality is too weak.",
+            "quality_rank": 10
+        },
+        {
+            "news_title": "The 5 Types of AI Investment–and How to Capture Their Value - Harvard Business Review",
+            "core_subject": "AI Investment",
+            "story": {
+                "core_subject": "AI Investment",
+                "what_happened": "The article discusses the different types of AI investments and how to capture their value.",
+                "who_is_involved": "",
+                "why_it_matters": "The article aims to provide insights on AI investments for businesses.",
+                "money_angle": "The article discusses the financial aspects of AI investments.",
+                "risk_or_conflict": "Unknown",
+                "opportunity": "The article highlights the potential opportunities for businesses to invest in AI.",
+                "recommended_story_direction": "Explore the financial implications of AI investments for US businesses."
+            },
+            "youtube_signal": {
+                "demand": 65,
+                "competition": 68,
+                "median_views": 863340,
+                "recent_videos": 0
+            },
+            "quality_scores": {
+                "niche_relevance": 55,
+                "entity_strength": 31.0,
+                "money_impact": 34.0,
+                "story_depth": 36.0,
+                "conflict": 20.0,
+                "curiosity": 37.0,
+                "us_relevance": 48.0,
+                "originality": 40.0,
+                "visual_potential": 31.0,
+                "documentary_potential": 35.0
+            },
+            "story_quality_score": 38.42,
+            "decision": "REJECT",
+            "decision_reason": "Story quality is too weak.",
+            "quality_rank": 11
+        },
+        {
+            "news_title": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa",
+            "core_subject": "Artificial Intelligence",
+            "story": {
+                "core_subject": "Artificial Intelligence",
+                "what_happened": "Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups",
+                "who_is_involved": "",
+                "why_it_matters": "Investment for African AI startups",
+                "money_angle": "Up to $200,000 investment",
+                "risk_or_conflict": "Unknown",
+                "opportunity": "Support for African AI startups",
+                "recommended_story_direction": "Investment in African AI startups"
+            },
+            "youtube_signal": {
+                "demand": 25,
+                "competition": 35,
+                "median_views": 0,
+                "recent_videos": 1
+            },
+            "quality_scores": {
+                "niche_relevance": 80,
+                "entity_strength": 31.0,
+                "money_impact": 34.0,
+                "story_depth": 24.0,
+                "conflict": 20.0,
+                "curiosity": 30.0,
+                "us_relevance": 29.0,
+                "originality": 35.0,
+                "visual_potential": 37.0,
+                "documentary_potential": 35.0
+            },
+            "story_quality_score": 38.41,
+            "decision": "REJECT",
+            "decision_reason": "Story quality is too weak.",
+            "quality_rank": 12
+        },
+        {
+            "news_title": "6 UK enterprise AI startups to watch, according to top VCs - Tech Funding News",
+            "core_subject": "AI Business",
+            "story": {
+                "core_subject": "AI Business",
+                "what_happened": "Unknown",
+                "who_is_involved": "",
+                "why_it_matters": "Unknown",
+                "money_angle": "Tech Funding News",
+                "risk_or_conflict": "Unknown",
+                "opportunity": "UK enterprise AI startups",
+                "recommended_story_direction": "Investigating the UK AI startup scene"
+            },
+            "youtube_signal": {
+                "demand": 63,
+                "competition": 55,
+                "median_views": 72423,
+                "recent_videos": 2
+            },
+            "quality_scores": {
+                "niche_relevance": 70,
+                "entity_strength": 49.0,
+                "money_impact": 41.0,
+                "story_depth": 4.0,
+                "conflict": 20.0,
+                "curiosity": 30.0,
+                "us_relevance": 43.0,
+                "originality": 35.0,
+                "visual_potential": 43.0,
+                "documentary_potential": 35.0
+            },
+            "story_quality_score": 37.89,
+            "decision": "REJECT",
+            "decision_reason": "Story quality is too weak.",
+            "quality_rank": 13
+        },
+        {
+            "news_title": "Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI",
+            "core_subject": "AI and Future Technology",
+            "story": {
+                "core_subject": "AI and Future Technology",
+                "what_happened": "Saudi company launches fund to build two data centres",
+                "who_is_involved": "",
+                "why_it_matters": "Unknown",
+                "money_angle": "Investment in data centres",
+                "risk_or_conflict": "Unknown",
+                "opportunity": "Expansion of AI infrastructure",
+                "recommended_story_direction": "Invest in Saudi Arabia's AI infrastructure"
+            },
+            "youtube_signal": {
+                "demand": 56,
+                "competition": 43,
+                "median_views": 8657,
+                "recent_videos": 8
+            },
+            "quality_scores": {
+                "niche_relevance": 70,
+                "entity_strength": 43.0,
+                "money_impact": 34.0,
+                "story_depth": 8.0,
+                "conflict": 20.0,
+                "curiosity": 30.0,
+                "us_relevance": 35.0,
+                "originality": 35.0,
+                "visual_potential": 37.0,
+                "documentary_potential": 40.0
+            },
+            "story_quality_score": 36.21,
+            "decision": "REJECT",
+            "decision_reason": "Story quality is too weak.",
+            "quality_rank": 14
+        },
+        {
+            "news_title": "Six breakthrough business models reshaping global growth - McKinsey & Company",
+            "core_subject": "AI Business",
+            "story": {
+                "core_subject": "AI Business",
+                "what_happened": "Unknown",
+                "who_is_involved": "",
+                "why_it_matters": "Global growth",
+                "money_angle": "Breakthrough business models",
+                "risk_or_conflict": "Unknown",
+                "opportunity": "Reshaping global growth",
+                "recommended_story_direction": "Exploring the impact of AI on business models and their potential to reshape global growth"
+            },
+            "youtube_signal": {
+                "demand": 53,
+                "competition": 41,
+                "median_views": 13045,
+                "recent_videos": 0
+            },
+            "quality_scores": {
+                "niche_relevance": 55,
+                "entity_strength": 37.0,
+                "money_impact": 27.0,
+                "story_depth": 8.0,
+                "conflict": 20.0,
+                "curiosity": 30.0,
+                "us_relevance": 51.0,
+                "originality": 45.0,
+                "visual_potential": 37.0,
+                "documentary_potential": 45.0
+            },
+            "story_quality_score": 34.57,
+            "decision": "REJECT",
+            "decision_reason": "Story quality is too weak.",
+            "quality_rank": 15
+        }
+    ]
+}

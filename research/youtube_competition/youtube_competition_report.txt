@@ -1,0 +1,243 @@
+YOUTUBE COMPETITION REPORT
+======================================================================
+
+1. When an AI Agent Acts for the Company, Who Is Liable? - Mexico Business News
+Opportunity: 71.95
+Demand: 90
+Competition: 75
+Content Gap: 99
+Highest Views: 2134097
+Videos Found: 10
+
+2. European AI startups are valued at just one-eighth of their US peers - Tech Funding News
+Opportunity: 71.95
+Demand: 90
+Competition: 75
+Content Gap: 99
+Highest Views: 1748352
+Videos Found: 10
+
+3. OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence - OpenAI
+Opportunity: 71.95
+Demand: 90
+Competition: 75
+Content Gap: 99
+Highest Views: 6566910
+Videos Found: 10
+
+4. Six breakthrough business models reshaping global growth - McKinsey & Company
+Opportunity: 71.95
+Demand: 90
+Competition: 75
+Content Gap: 99
+Highest Views: 1595767
+Videos Found: 10
+
+5. Why Meta’s new AI agents could make sense for small businesses - LinkedIn
+Opportunity: 71.95
+Demand: 90
+Competition: 75
+Content Gap: 99
+Highest Views: 4987351
+Videos Found: 10
+
+6. Tracker of AI Company Spend Vs Revenue Shows That Everyone’s Broke Except Nvidia - Gadget Review
+Opportunity: 71.7
+Demand: 90
+Competition: 75
+Content Gap: 99
+Highest Views: 8077019
+Videos Found: 10
+
+7. New Company Crash.gg Launches Human-First Workforce Model to Challenge the AI Automation Trend - Yahoo Finance
+Opportunity: 68.1
+Demand: 75
+Competition: 60
+Content Gap: 92
+Highest Views: 103993
+Videos Found: 2
+
+8. 6 UK enterprise AI startups to watch, according to top VCs - Tech Funding News
+Opportunity: 67.6
+Demand: 75
+Competition: 60
+Content Gap: 92
+Highest Views: 517961
+Videos Found: 10
+
+9. Saudi company launches fund to build two data centres - Arabian Gulf Business Insight | AGBI
+Opportunity: 67.6
+Demand: 75
+Competition: 60
+Content Gap: 92
+Highest Views: 183916
+Videos Found: 9
+
+10. The 5 Types of AI Investment–and How to Capture Their Value - Harvard Business Review
+Opportunity: 66.75
+Demand: 90
+Competition: 90
+Content Gap: 90
+Highest Views: 15955085
+Videos Found: 10
+
+11. EXCLUSIVE: How Do You Value a Robotics Company? Revenue Matters Less Than Most Investors Think - Yahoo Finance
+Opportunity: 66.75
+Demand: 90
+Competition: 90
+Content Gap: 90
+Highest Views: 13441157
+Videos Found: 10
+
+12. AI agent startup Sierra valued at $15B in new $950M funding round - SiliconANGLE
+Opportunity: 57.55
+Demand: 40
+Competition: 25
+Content Gap: 76
+Highest Views: 3
+Videos Found: 1
+
+13. Ex-Google chief scientist Jeff Dean targets $50B valuation for new AI startup Discovery Loop - Tech Funding News
+Opportunity: 57.55
+Demand: 40
+Competition: 25
+Content Gap: 76
+Highest Views: 114
+Videos Found: 1
+
+14. Faraday Future Believes That the FCC’s New Policy on Robotics Strengthens the Company’s Position to Accelerate Robotics Ecosystem Deployment; Launches Global Value-Chain Partner Recruitment and Receives Positive Institutional Research Coverage - businesswire.com
+Opportunity: 43.5
+Demand: 0
+Competition: 0
+Content Gap: 50
+Highest Views: 0
+Videos Found: 0
+
+15. SK Telecom Launches AI Data Center Infrastructure Company ‘SK Horizon’ and Secures Investments from KKR and IMM - businesswire.com
+Opportunity: 43.0
+Demand: 0
+Competition: 0
+Content Gap: 50
+Highest Views: 0
+Videos Found: 0
+
+16. Saragon Launches as New U.S. Data Center Company Purpose-Built for AI Inference and Edge Colocation - businesswire.com
+Opportunity: 42.5
+Demand: 0
+Competition: 0
+Content Gap: 50
+Highest Views: 0
+Videos Found: 0
+
+17. Sector Snapshot: AI Takes A Growing Share Of Sales And Marketing Startup Funding - Crunchbase News
+Opportunity: 41.5
+Demand: 0
+Competition: 0
+Content Gap: 50
+Highest Views: 0
+Videos Found: 0
+
+18. AI is making startup pitches increasingly uniform, and investors say this is costing founders funding — TFN - Tech Funding News
+Opportunity: 41.5
+Demand: 0
+Competition: 0
+Content Gap: 50
+Highest Views: 0
+Videos Found: 0
+
+19. Cybersecurity startup Exein secures $270M at $1.7B to protect AI-powered machines - Tech Funding News
+Opportunity: 41.5
+Demand: 0
+Competition: 0
+Content Gap: 50
+Highest Views: 0
+Videos Found: 0
+
+20. Teamily AI Publicly Launches Human+AI Social Platform to Make Building and Growing a Company Easy for Every Team - businesswire.com
+Opportunity: 41.5
+Demand: 0
+Competition: 0
+Content Gap: 50
+Highest Views: 0
+Videos Found: 0
+
+21. Miami AI company launches travel division, taps cruise industry veteran to lead - The Business Journals
+Opportunity: 41.5
+Demand: 0
+Competition: 0
+Content Gap: 50
+Highest Views: 0
+Videos Found: 0
+
+22. Battery storage business models explored for AI data centres with Nordic reserve market revenues and US household computing power - Energy-Storage.News
+Opportunity: 41.5
+Demand: 0
+Competition: 0
+Content Gap: 50
+Highest Views: 0
+Videos Found: 0
+
+23. Juicebox Named “Talent Acquisition Company of the Year” in 2026 HR Tech Breakthrough Awards Program - businesswire.com
+Opportunity: 41.5
+Demand: 0
+Competition: 0
+Content Gap: 50
+Highest Views: 0
+Videos Found: 0
+
+24. At Underscore's startup showcase, AI agents were all the rage - The Business Journals
+Opportunity: 41.25
+Demand: 0
+Competition: 0
+Content Gap: 50
+Highest Views: 0
+Videos Found: 0
+
+25. How to Value a Robotics Company Beyond Revenue - RoboStrategy (NASDAQ:BOT) - Benzinga
+Opportunity: 41.25
+Demand: 0
+Competition: 0
+Content Gap: 50
+Highest Views: 0
+Videos Found: 0
+
+26. Frigade Launches Assist API, Turning a Company's AI Agent Into an Onboarding and Support Specialist - PR Newswire
+Opportunity: 41.0
+Demand: 0
+Competition: 0
+Content Gap: 50
+Highest Views: 0
+Videos Found: 0
+
+27. Hour9 Launches AI Automation Agency with Process-First Approach, Challenging Assumption That Businesses Should Maximize AI Integration - Yahoo Finance
+Opportunity: 41.0
+Demand: 0
+Competition: 0
+Content Gap: 50
+Highest Views: 0
+Videos Found: 0
+
+28. Raiffeisen Bank launches ERIC, the first AI Business Coach - Business Review
+Opportunity: 41.0
+Demand: 0
+Competition: 0
+Content Gap: 50
+Highest Views: 0
+Videos Found: 0
+
+29. J.B. Hunt launches new AI freight support company Overroute - The Arkansas Democrat-Gazette
+Opportunity: 41.0
+Demand: 0
+Competition: 0
+Content Gap: 50
+Highest Views: 0
+Videos Found: 0
+
+30. Askya Launches Growth Programme With Up to $200,000 Investment for African AI Startups - Tech In Africa
+Opportunity: 33.55
+Demand: 0
+Competition: 25
+Content Gap: 36
+Highest Views: 0
+Videos Found: 1
+
