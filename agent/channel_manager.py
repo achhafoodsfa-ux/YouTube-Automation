@@ -1,5 +1,10 @@
 import os
 import json
+
+try:
+    from config_loader import CONFIG
+except ImportError:
+    from agent.config_loader import CONFIG
 from datetime import datetime
 
 # ============================================================
@@ -21,331 +26,85 @@ os.makedirs(CHANNEL_DIR, exist_ok=True)
 # ============================================================
 
 channel = {
-
-    "channel_id": "CHANNEL_001",
-
-    "channel_name": None,
-
-    "channel_status": "ACTIVE",
-
+    "channel_id": CONFIG["channel"].get("channel_id", "CHANNEL_001"),
+    "channel_name": "AI & Future Technology",
+    "channel_status": CONFIG["channel"].get("status", "ACTIVE"),
     "created_at": datetime.now().isoformat(),
-
-    # --------------------------------------------------------
-    # CORE CHANNEL IDENTITY
-    # --------------------------------------------------------
-
     "channel_identity": {
-
-        "primary_niche": "AI & Future Technology",
-
-        "sub_niches": [
-
-            "AI Tools",
-
-            "AI Agents",
-
-            "AI Automation",
-
-            "AI Companies",
-
-            "AI Business",
-
-            "Future Technology"
-
-        ],
-
-        "target_country": "United States",
-
-        "target_language": "English",
-
-        "target_audience": (
-            "Technology and business interested viewers "
-            "primarily in the United States"
-        ),
-
-        "content_style": (
-            "Faceless Documentary / Explainer"
-        ),
-
-        "content_format": (
-            "Long-form YouTube Videos"
-        )
-
+        "primary_niche": CONFIG["channel"]["primary_niche"],
+        "sub_niches": CONFIG["channel"]["sub_niches"],
+        "target_country": CONFIG["channel"]["primary_market"],
+        "target_language": CONFIG["channel"]["language"],
+        "target_audience": "Technology and business interested viewers primarily in the United States",
+        "content_style": CONFIG["channel"]["style"],
+        "content_format": CONFIG["channel"]["format"]
     },
-
-
-    # --------------------------------------------------------
-    # CHANNEL LOCK RULES
-    # --------------------------------------------------------
-
     "strategy": {
-
-        "niche_locked": True,
-
-        "market_locked": True,
-
-        "language_locked": True,
-
-        "style_locked": True,
-
-        "allow_related_topics": True,
-
-        "allow_sub_niche_topics": True,
-
+        **CONFIG["channel_guardrails"],
         "allow_major_niche_change": False,
-
         "new_channel_required_for_different_niche": True
-
     },
-
-
-    # --------------------------------------------------------
-    # TOPIC SELECTION RULES
-    # --------------------------------------------------------
-
     "topic_rules": {
-
-        "minimum_niche_relevance": 70,
-
-        "minimum_audience_relevance": 70,
-
-        "minimum_opportunity_score": 65,
-
-        "minimum_content_depth": 60,
-
+        "minimum_niche_relevance": CONFIG["topic_selection"]["minimum_niche_relevance"],
+        "minimum_audience_relevance": CONFIG["topic_selection"]["minimum_us_relevance"],
+        "minimum_opportunity_score": CONFIG["topic_selection"]["minimum_opportunity_score_for_research"],
+        "minimum_content_depth": CONFIG["topic_selection"]["minimum_story_depth"],
         "maximum_production_difficulty": 80,
-
         "allow_sub_niche_topics": True,
-
         "reject_unrelated_topics": True,
-
         "reject_low_opportunity_topics": True,
-
         "reject_high_copyright_risk_topics": True
-
     },
-
-
-    # --------------------------------------------------------
-    # MARKET STRATEGY
-    # --------------------------------------------------------
-
     "market_strategy": {
-
-        "primary_market": "United States",
-
-        "secondary_markets": [
-
-            "United Kingdom",
-
-            "Canada",
-
-            "Australia"
-
-        ],
-
+        "primary_market": CONFIG["channel"]["primary_market"],
+        "secondary_markets": CONFIG["channel"]["secondary_markets"],
         "market_selection_mode": "AUTONOMOUS_WITHIN_CHANNEL",
-
         "market_can_change": True,
-
         "primary_market_can_change": False
-
     },
-
-
-    # --------------------------------------------------------
-    # CONTENT STRATEGY
-    # --------------------------------------------------------
-
     "content_strategy": {
-
         "faceless": True,
-
         "original_research": True,
-
         "original_script": True,
-
         "copyright_safe": True,
-
         "fact_check_required": True,
-
         "visual_relevance_required": True,
-
         "short_shots_preferred": True,
-
-        "shot_duration_seconds": {
-
-            "minimum": 3,
-
-            "maximum": 5
-
-        },
-
-        "video_length_minutes": {
-
-            "minimum": 8,
-
-            "maximum": 20
-
-        }
-
+        "shot_duration_seconds": CONFIG["content_production"]["shot_duration_seconds"],
+        "video_length_minutes": CONFIG["content_production"]["video_length_minutes"]
     },
-
-
-    # --------------------------------------------------------
-    # TOPIC CATEGORIES
-    # --------------------------------------------------------
-
-    "approved_topic_categories": [
-
-        "AI Tools",
-
-        "AI Agents",
-
-        "AI Automation",
-
-        "AI Companies",
-
-        "AI Startups",
-
-        "AI Business",
-
-        "AI Productivity",
-
-        "AI Software",
-
-        "Generative AI",
-
-        "Robotics",
-
-        "Future Technology",
-
-        "Technology Business",
-
-        "AI Industry Trends",
-
-        "AI Jobs and Careers",
-
-        "AI Economy"
-
-    ],
-
-
-    # --------------------------------------------------------
-    # REJECTED TOPIC CATEGORIES
-    # --------------------------------------------------------
-
+    "approved_topic_categories": CONFIG["channel"]["sub_niches"],
     "blocked_topic_categories": [
-
-        "Celebrity Gossip",
-
-        "General Entertainment",
-
-        "Sports",
-
-        "Unrelated Politics",
-
-        "General Cooking",
-
-        "Random Gaming",
-
-        "Unrelated Travel",
-
-        "Unrelated News",
-
-        "Adult Content",
-
-        "Copyrighted Reuploads"
-
+        "Celebrity Gossip","General Entertainment","Sports","Unrelated Politics",
+        "General Cooking","Random Gaming","Unrelated Travel","Unrelated News",
+        "Adult Content","Copyrighted Reuploads"
     ],
-
-
-    # --------------------------------------------------------
-    # PERFORMANCE LEARNING
-    # --------------------------------------------------------
-
     "performance_learning": {
-
         "enabled": True,
-
         "learning_mode": "CONTINUOUS",
-
-        "track": [
-
-            "views",
-
-            "click_through_rate",
-
-            "average_view_duration",
-
-            "audience_retention",
-
-            "watch_time",
-
-            "likes",
-
-            "comments",
-
-            "shares",
-
-            "subscribers_gained",
-
-            "impressions",
-
-            "returning_viewers"
-
-        ],
-
+        "track": ["views","click_through_rate","average_view_duration","audience_retention",
+                  "watch_time","likes","comments","shares","subscribers_gained",
+                  "impressions","returning_viewers"],
         "use_performance_for_future_topics": True,
-
         "use_performance_for_title_strategy": True,
-
         "use_performance_for_thumbnail_strategy": True,
-
         "use_performance_for_content_strategy": True
-
     },
-
-
-    # --------------------------------------------------------
-    # CHANNEL HISTORY
-    # --------------------------------------------------------
-
     "channel_history": {
-
         "videos_published": 0,
-
         "topics_used": [],
-
         "successful_topics": [],
-
         "weak_topics": [],
-
         "rejected_topics": [],
-
         "best_performing_topic": None,
-
         "best_performing_video": None
-
     },
-
-
-    # --------------------------------------------------------
-    # NEW CHANNEL DETECTION
-    # --------------------------------------------------------
-
     "new_channel_opportunities": {
-
         "enabled": True,
-
         "detect_other_profitable_niches": True,
-
         "never_switch_current_channel_automatically": True,
-
         "create_new_channel_recommendation": True
-
     }
-
 }
 
 
