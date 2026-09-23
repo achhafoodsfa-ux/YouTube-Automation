@@ -1,797 +1,364 @@
+from __future__ import annotations
+
 import json
 import os
-from datetime import datetime
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.parse import urlparse
 
+from google import genai
 
-# ============================================================
-# WEB FACT VERIFICATION ENGINE
-# ============================================================
-#
-# Purpose:
-# Convert research_queue dossiers into a structured
-# fact-verification workspace.
-#
-# IMPORTANT:
-# This engine does NOT invent verification.
-# It creates a verification record for every story.
-#
-# Human/web research evidence can later be inserted into
-# the evidence section.
-#
-# ============================================================
+try:
+    from .config_loader import CONFIG
+except ImportError:
+    from config_loader import CONFIG
 
+INPUT_FILE = Path(CONFIG["paths"]["verification_queue"])
+OUTPUT_DIR = Path("research/web_fact_verification")
+OUTPUT_JSON = OUTPUT_DIR / "web_fact_verification_database.json"
+OUTPUT_REPORT = OUTPUT_DIR / "web_fact_verification_report.txt"
 
-INPUT_FILE = (
-    "research/verified_story_research/"
-    "verified_story_research_queue.json"
-)
-
-OUTPUT_DIR = "research/web_fact_verification"
-
-OUTPUT_JSON = os.path.join(
-    OUTPUT_DIR,
-    "web_fact_verification_database.json"
-)
-
-OUTPUT_REPORT = os.path.join(
-    OUTPUT_DIR,
-    "web_fact_verification_report.txt"
-)
-
-
-# ------------------------------------------------------------
-# CHANNEL
-# ------------------------------------------------------------
-
-CHANNEL = {
-    "name": "AI & Future Technology",
-    "target_market": "United States",
-    "language": "English",
-    "style": "Faceless Documentary / Explainer",
-    "format": "Long-form YouTube"
+TRUSTED_INDEPENDENT = {
+    "reuters.com", "apnews.com", "bloomberg.com", "cnbc.com",
+    "ft.com", "wsj.com", "techcrunch.com", "theverge.com",
+    "wired.com", "nytimes.com", "bbc.com", "forbes.com", "fortune.com"
 }
 
-
-# ------------------------------------------------------------
-# SOURCE QUALITY
-# ------------------------------------------------------------
-
-PRIMARY_SOURCE_TYPES = [
-    "official company website",
-    "official newsroom",
-    "investor relations",
-    "official filing",
-    "government source",
-    "official regulatory document"
-]
-
-INDEPENDENT_SOURCE_TYPES = [
-    "Reuters",
-    "Associated Press",
-    "Bloomberg",
-    "CNBC",
-    "Financial Times",
-    "Wall Street Journal",
-    "TechCrunch",
-    "The Verge",
-    "Wired"
-]
-
-
-# ------------------------------------------------------------
-# HELPERS
-# ------------------------------------------------------------
+SEARCH_DOMAINS = {
+    "google.com", "google.co.uk", "news.google.com", "bing.com",
+    "search.yahoo.com", "yahoo.com", "duckduckgo.com"
+}
 
 def clean(value):
+    return str(value or "").strip()
 
-    if value is None:
+def normalize_url(url):
+    return clean(url).rstrip("/")
+
+def domain(url):
+    try:
+        host = urlparse(clean(url)).netloc.lower().split(":")[0]
+        if host.startswith("www."):
+            host = host[4:]
+        return host
+    except Exception:
         return ""
 
-    return str(value).strip()
+def field(obj, name, default=None):
+    if obj is None:
+        return default
+    if isinstance(obj, dict):
+        return obj.get(name, default)
+    return getattr(obj, name, default)
 
+def extract_citations(interaction):
+    rows = []
+    steps = field(interaction, "steps", []) or []
+    for step in steps:
+        if field(step, "type", "") != "model_output":
+            continue
+        for block in field(step, "content", []) or []:
+            annotations = field(block, "annotations", []) or []
+            for ann in annotations:
+                if field(ann, "type", "") != "url_citation":
+                    continue
+                url = normalize_url(field(ann, "url", ""))
+                title = clean(field(ann, "title", ""))
+                if url and not any(x["url"] == url for x in rows):
+                    rows.append({"url": url, "title": title})
+    return rows
 
-def as_list(value):
+def get_output_text(interaction):
+    return clean(field(interaction, "output_text", ""))
 
-    if isinstance(value, list):
-        return value
+def parse_json_response(raw):
+    text = clean(raw)
+    fence = chr(96) * 3
+    if text.startswith(fence):
+        text = text[len(fence):]
+        if text.lower().startswith("json"):
+            text = text[4:]
+        if text.endswith(fence):
+            text = text[:-len(fence)]
+    return json.loads(text.strip())
 
-    return []
+def source_lookup(citations):
+    return {normalize_url(x["url"]): x for x in citations}
 
+def classify_sources(citations, claimed_roles):
+    citation_map = source_lookup(citations)
+    role_map = {
+        normalize_url(x.get("url")): clean(x.get("role")).upper()
+        for x in (claimed_roles or [])
+        if isinstance(x, dict) and x.get("url")
+    }
 
-def source_type(url, title=""):
+    sources = []
+    for url, citation in citation_map.items():
+        d = domain(url)
+        if d in SEARCH_DOMAINS:
+            continue
+        role = role_map.get(url, "OTHER")
+        if role not in {"PRIMARY", "INDEPENDENT", "OTHER"}:
+            role = "OTHER"
+        if d in TRUSTED_INDEPENDENT:
+            role = "INDEPENDENT"
+        sources.append({
+            "url": url,
+            "title": citation["title"],
+            "source_domain": d,
+            "role": role,
+            "source_type": role
+        })
+    return sources
 
-    text = (
-        clean(url) + " " + clean(title)
-    ).lower()
+def build_prompt(item):
+    story = item.get("story") or {}
+    title = clean(story.get("normalized_title") or story.get("news_title"))
+    entities = item.get("entities") or []
+    events = item.get("event_types") or []
+    queries = item.get("search_queries") or []
+    requirements = item.get("evidence_requirements") or []
 
-    primary_domains = [
-        ".gov",
-        "nasa.gov",
-        "sec.gov",
-        "openai.com",
-        "about.fb.com",
-        "investor.nvidia.com",
-        "microsoft.com",
-        "google.com",
-        "amazon.com"
-    ]
+    return f"""You are a strict factual verification agent for a US-focused AI & Future Technology YouTube channel.
 
-    for domain in primary_domains:
+Use CURRENT Google Search results. Do not rely on memory. Verify the underlying event, not just whether the headline exists.
 
-        if domain in text:
-            return "PRIMARY"
+CANDIDATE:
+{title}
 
-    independent_names = [
-        "reuters",
-        "associated press",
-        "bloomberg",
-        "cnbc",
-        "financial times",
-        "wall street journal",
-        "techcrunch",
-        "the verge",
-        "wired"
-    ]
+ENTITIES:
+{", ".join(map(str, entities))}
 
-    for name in independent_names:
+EVENT TYPES:
+{", ".join(map(str, events))}
 
-        if name in text:
-            return "INDEPENDENT"
+SEARCH PLAN:
+{json.dumps(queries, ensure_ascii=False)}
 
-    return "OTHER"
+REQUIRED CHECKS:
+{json.dumps(requirements, ensure_ascii=False)}
 
+VERIFICATION RULES:
+1. Search for an official or primary source whenever one should reasonably exist.
+2. Also find at least two genuinely independent credible sources.
+3. Do not count search engines, syndicated copies, press-release mirrors, or multiple pages repeating the same wire story as independent.
+4. Verify the event date, entity identity, central claim, headline accuracy, and financial numbers when present.
+5. State contradictions explicitly.
+6. A PASS is allowed only when the evidence supports the central claim.
+7. Source URLs in source_roles MUST be URLs actually returned by Google Search. Never invent a URL.
+8. Be conservative. Missing evidence means FAIL.
+9. Return JSON only.
 
-def create_search_plan(story):
+Return exactly this structure:
+{{
+  "verdict": "PASS" or "FAIL",
+  "central_claim_verified": true,
+  "entity_verified": true,
+  "dates_verified": true,
+  "headline_accuracy_checked": true,
+  "source_independence_checked": true,
+  "contradictions_checked": true,
+  "financial_claims_verified": true,
+  "verified_facts": ["fact 1", "fact 2"],
+  "financial_facts": [],
+  "date_facts": [],
+  "contradictions": [],
+  "headline_accuracy_notes": [],
+  "source_roles": [
+    {{"url": "actual cited URL", "role": "PRIMARY", "reason": "why this is primary"}},
+    {{"url": "actual cited URL", "role": "INDEPENDENT", "reason": "why this is independent"}}
+  ],
+  "recommended_angle": "one sentence",
+  "confidence": 0
+}}
+"""
 
-    title = clean(
-        story.get("normalized_title")
-        or story.get("news_title")
+def run_story(item, client, model):
+    interaction = client.interactions.create(
+        model=model,
+        input=build_prompt(item),
+        tools=[{"type": "google_search"}],
+    )
+    result = parse_json_response(get_output_text(interaction))
+    citations = extract_citations(interaction)
+    result["classified_sources"] = classify_sources(citations, result.get("source_roles"))
+    result["citation_count"] = len(citations)
+    return result
+
+def build_dossier(item, result):
+    sources = result.get("classified_sources", [])
+    primary = [s for s in sources if s["role"] == "PRIMARY"]
+    independent = [s for s in sources if s["role"] == "INDEPENDENT"]
+    other = [s for s in sources if s["role"] == "OTHER"]
+    domains = {s["source_domain"] for s in sources if s["source_domain"]}
+
+    facts = [clean(x) for x in (result.get("verified_facts") or []) if clean(x)]
+    contradictions = [clean(x) for x in (result.get("contradictions") or []) if clean(x)]
+
+    gate_ok = (
+        result.get("verdict") == "PASS"
+        and result.get("central_claim_verified") is True
+        and result.get("entity_verified") is True
+        and result.get("dates_verified") is True
+        and result.get("headline_accuracy_checked") is True
+        and result.get("source_independence_checked") is True
+        and result.get("contradictions_checked") is True
+        and len(primary) >= int(CONFIG["verification"]["minimum_primary_sources"])
+        and len(independent) >= int(CONFIG["verification"]["minimum_independent_sources"])
+        and len(domains) >= int(CONFIG["verification"]["minimum_unique_independent_domains"])
+        and len(facts) >= 2
+        and not contradictions
     )
 
-    entities = as_list(
-        story.get("entities")
-    )
-
-    event_types = as_list(
-        story.get("event_types")
-    )
-
-    queries = []
-
-    if title:
-        queries.append(
-            f'"{title}"'
-        )
-
-    if title:
-        queries.append(
-            f'{title} Reuters'
-        )
-
-    if title:
-        queries.append(
-            f'{title} Bloomberg'
-        )
-
-    if title:
-        queries.append(
-            f'{title} TechCrunch'
-        )
-
-    if entities:
-
-        entity_text = " ".join(
-            str(x) for x in entities
-        )
-
-        queries.append(
-            f'{entity_text} official announcement'
-        )
-
-        queries.append(
-            f'{entity_text} funding valuation revenue'
-        )
-
-    if event_types:
-
-        event_text = " ".join(
-            str(x) for x in event_types
-        )
-
-        queries.append(
-            f'{title} {event_text}'
-        )
-
-    # Remove duplicates while preserving order
-
-    unique = []
-
-    for query in queries:
-
-        if query not in unique:
-            unique.append(query)
-
-    return unique
-
-
-def create_claim_checklist(story):
-
-    event_types = as_list(
-        story.get("event_types")
-    )
-
-    checklist = [
-
-        {
-            "claim_type": "CENTRAL_CLAIM",
-            "question": (
-                "Is the main claim supported by "
-                "reliable evidence?"
-            ),
-            "required": True
-        },
-
-        {
-            "claim_type": "DATE",
-            "question": (
-                "What is the actual event date, "
-                "separate from publication date?"
-            ),
-            "required": True
-        },
-
-        {
-            "claim_type": "ENTITY",
-            "question": (
-                "Are all major companies, people "
-                "and organizations correctly identified?"
-            ),
-            "required": True
-        },
-
-        {
-            "claim_type": "SOURCE_INDEPENDENCE",
-            "question": (
-                "Are multiple sources genuinely "
-                "independent?"
-            ),
-            "required": True
-        }
-    ]
-
-    if "FUNDING" in event_types:
-
-        checklist.append({
-            "claim_type": "FUNDING",
-            "question": (
-                "What was the exact funding amount "
-                "and financing type?"
-            ),
-            "required": True
-        })
-
-        checklist.append({
-            "claim_type": "INVESTORS",
-            "question": (
-                "Which investors participated?"
-            ),
-            "required": True
-        })
-
-    if "VALUATION" in event_types:
-
-        checklist.append({
-            "claim_type": "VALUATION",
-            "question": (
-                "What was the valuation and "
-                "valuation date?"
-            ),
-            "required": True
-        })
-
-        checklist.append({
-            "claim_type": "VALUATION_TYPE",
-            "question": (
-                "Is the figure post-money, pre-money, "
-                "estimated value or market cap?"
-            ),
-            "required": True
-        })
-
-    if "PRODUCT_LAUNCH" in event_types:
-
-        checklist.append({
-            "claim_type": "PRODUCT_LAUNCH",
-            "question": (
-                "Did the product/company actually "
-                "launch as claimed?"
-            ),
-            "required": True
-        })
-
-    if "REGULATION" in event_types:
-
-        checklist.append({
-            "claim_type": "REGULATION",
-            "question": (
-                "What regulation/policy actually "
-                "changed and when?"
-            ),
-            "required": True
-        })
-
-    if "ROBOTICS" in event_types:
-
-        checklist.append({
-            "claim_type": "ROBOTICS",
-            "question": (
-                "Are the robot capabilities, "
-                "deployment and production claims verified?"
-            ),
-            "required": True
-        })
-
-    if "AI_AGENT" in event_types:
-
-        checklist.append({
-            "claim_type": "AI_AGENT",
-            "question": (
-                "Is the claimed AI-agent capability "
-                "actually documented?"
-            ),
-            "required": True
-        })
-
-    return checklist
-
-
-# ------------------------------------------------------------
-# CREATE DOSSIER
-# ------------------------------------------------------------
-
-def create_verification_dossier(item):
-
-    story = item.get("story", {})
-
-    title = clean(
-        story.get("normalized_title")
-        or story.get("news_title")
-    )
-
-    dossier = {
-
-        "research_id": clean(
-            item.get("research_id")
-        ),
-
-        "verification_rank": item.get(
-            "verification_rank"
-        ),
-
-        "created_at": datetime.now().isoformat(),
-
+    story = item.get("story") or {}
+    return {
+        "research_id": clean(item.get("research_id")),
+        "verification_rank": item.get("verification_rank"),
+        "created_at": datetime.now(timezone.utc).isoformat(),
         "story": {
-
-            "news_title": story.get(
-                "news_title"
-            ),
-
-            "normalized_title": story.get(
-                "normalized_title"
-            ),
-
-            "original_opportunity_score": story.get(
-                "original_opportunity_score"
-            ),
-
-            "verification_priority": story.get(
-                "verification_priority"
-            )
+            "news_title": story.get("news_title"),
+            "normalized_title": story.get("normalized_title"),
+            "original_opportunity_score": story.get("original_opportunity_score"),
+            "verification_priority": story.get("verification_priority"),
         },
-
-        "entities": as_list(
-            item.get("entities")
-        ),
-
-        "event_types": as_list(
-            item.get("event_types")
-        ),
-
-        "financial_signals": as_list(
-            item.get("financial_signals")
-        ),
-
-        "verification_objective": (
-            "Determine whether the story can be "
-            "used safely as the factual foundation "
-            "of an original YouTube documentary."
-        ),
-
-        "search_plan": create_search_plan(
-            story
-        ),
-
-        "claim_checklist": create_claim_checklist(
-            story
-        ),
-
-        # ----------------------------------------------------
-        # EVIDENCE
-        # ----------------------------------------------------
-
+        "entities": item.get("entities") or [],
+        "event_types": item.get("event_types") or [],
+        "financial_signals": item.get("money_signals") or [],
+        "verification_objective": "Determine whether the story is factually supportable as the basis of an original YouTube documentary.",
         "evidence": {
-
-            "primary_sources": [],
-
-            "independent_sources": [],
-
-            "other_sources": [],
-
-            "verified_facts": [],
-
-            "financial_facts": [],
-
-            "date_facts": [],
-
-            "contradictions": [],
-
-            "headline_accuracy_notes": [],
-
+            "primary_sources": primary,
+            "independent_sources": independent,
+            "other_sources": other,
+            "verified_facts": facts,
+            "financial_facts": result.get("financial_facts") or [],
+            "date_facts": result.get("date_facts") or [],
+            "contradictions": contradictions,
+            "headline_accuracy_notes": result.get("headline_accuracy_notes") or [],
             "source_relationship_notes": []
         },
-
-        # ----------------------------------------------------
-        # VERIFICATION STATUS
-        # ----------------------------------------------------
-
         "verification": {
-
-            "primary_source_found": False,
-
-            "independent_source_1_found": False,
-
-            "independent_source_2_found": False,
-
-            "central_claim_verified": False,
-
-            "financial_claims_verified": False,
-
-            "dates_verified": False,
-
-            "contradictions_checked": False,
-
-            "headline_accuracy_checked": False,
-
-            "source_independence_checked": False,
-
-            "final_confidence": None,
-
-            "final_status": (
-                "PENDING_WEB_VERIFICATION"
-            )
+            "primary_source_found": len(primary) >= 1,
+            "independent_source_1_found": len(independent) >= 1,
+            "independent_source_2_found": len(independent) >= 2,
+            "central_claim_verified": bool(result.get("central_claim_verified")),
+            "financial_claims_verified": bool(result.get("financial_claims_verified")),
+            "dates_verified": bool(result.get("dates_verified")),
+            "contradictions_checked": bool(result.get("contradictions_checked")),
+            "headline_accuracy_checked": bool(result.get("headline_accuracy_checked")),
+            "source_independence_checked": bool(result.get("source_independence_checked")),
+            "entity_verified": bool(result.get("entity_verified")),
+            "entities_verified": bool(result.get("entity_verified")),
+            "final_confidence": result.get("confidence"),
+            "final_status": "VERIFIED" if gate_ok else "FAILED_WEB_VERIFICATION",
+            "verification_angle": result.get("recommended_angle", ""),
+            "citation_count": result.get("citation_count", 0)
         },
-
-        # ----------------------------------------------------
-        # PRODUCTION GATE
-        # ----------------------------------------------------
-
         "production_gate": {
-
-            "allowed": False,
-
-            "reason": (
-                "Story must pass factual "
-                "verification first."
-            )
-        },
-
-        # ----------------------------------------------------
-        # FUTURE ANGLE
-        # ----------------------------------------------------
-
-        "story_development": {
-
-            "recommended_angle": "",
-
-            "title_options": [],
-
-            "hook_options": [],
-
-            "visual_opportunities": [],
-
-            "narrative_structure": []
+            "allowed": gate_ok,
+            "reason": "All factual verification gates passed." if gate_ok else "Web verification requirements not satisfied."
         }
     }
 
-    return dossier
-
-
-# ------------------------------------------------------------
-# MAIN
-# ------------------------------------------------------------
-
 def main():
+    print("=" * 72)
+    print("WEB FACT VERIFICATION ENGINE v2.0 — LIVE GOOGLE SEARCH")
+    print("=" * 72)
 
-    print("=" * 70)
-    print("             WEB FACT VERIFICATION ENGINE")
-    print("=" * 70)
+    if not INPUT_FILE.exists():
+        print("ERROR: Verification queue missing:", INPUT_FILE)
+        return 1
 
-    print("\nLoading research queue...")
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        print("ERROR: GEMINI_API_KEY is missing.")
+        return 1
 
-    if not os.path.exists(INPUT_FILE):
+    queue = json.loads(INPUT_FILE.read_text(encoding="utf-8")).get("research_queue", [])
+    if not queue:
+        print("ERROR: No research dossiers available.")
+        return 1
 
-        print("\nERROR:")
-        print("Input file not found:")
-        print(INPUT_FILE)
-
-        return
-
-    with open(
-        INPUT_FILE,
-        "r",
-        encoding="utf-8"
-    ) as file:
-
-        data = json.load(file)
-
-    queue = data.get(
-        "research_queue",
-        []
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    models = CONFIG["ai"]["preferred_models"]
+    client = genai.Client(
+        api_key=api_key,
+        http_options={"api_version": CONFIG["ai"].get("api_version", "v1")}
     )
 
-    if not isinstance(queue, list):
-
-        print("\nERROR:")
-        print("'research_queue' is not a list.")
-
-        return
-
-    print(
-        "Research dossiers loaded:",
-        len(queue)
-    )
-
-    os.makedirs(
-        OUTPUT_DIR,
-        exist_ok=True
-    )
-
-    dossiers = []
-
-    for index, item in enumerate(
-        queue,
-        start=1
-    ):
-
-        dossier = create_verification_dossier(
-            item
-        )
-
-        dossiers.append(dossier)
-
-        title = clean(
-            dossier["story"]["normalized_title"]
-        )
-
-        print(
-            f"[{index:02d}] "
-            f"{dossier['research_id']} | "
-            f"PENDING | "
-            f"{title[:65]}"
-        )
-
-    # --------------------------------------------------------
-    # DATABASE
-    # --------------------------------------------------------
+    records = []
+    for index, item in enumerate(queue, 1):
+        title = clean((item.get("story") or {}).get("normalized_title"))
+        print(f"[{index:02d}/{len(queue)}] Verifying: {title[:90]}")
+        result = None
+        last_error = ""
+        for model in models:
+            try:
+                result = run_story(item, client, model)
+                break
+            except Exception as exc:
+                last_error = str(exc)
+                print(f"  {model} failed: {exc}")
+        if result is None:
+            result = {
+                "verdict": "FAIL",
+                "central_claim_verified": False,
+                "entity_verified": False,
+                "dates_verified": False,
+                "headline_accuracy_checked": False,
+                "source_independence_checked": False,
+                "contradictions_checked": False,
+                "financial_claims_verified": False,
+                "verified_facts": [],
+                "financial_facts": [],
+                "date_facts": [],
+                "contradictions": [f"Verifier error: {last_error}"],
+                "headline_accuracy_notes": [],
+                "source_roles": [],
+                "classified_sources": [],
+                "citation_count": 0
+            }
+        records.append(build_dossier(item, result))
 
     database = {
-
-        "generated_at": datetime.now().isoformat(),
-
-        "engine": "Web Fact Verification Engine",
-
-        "version": "1.0",
-
-        "channel": CHANNEL,
-
-        "verification_policy": {
-
-            "minimum_primary_sources": 1,
-
-            "minimum_independent_sources": 2,
-
-            "unverified_claims_allowed": False,
-
-            "contradictions_must_be_checked": True,
-
-            "headline_accuracy_must_be_checked": True,
-
-            "production_requires_verified_status": True
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "engine": "Web Fact Verification Engine v2.0",
+        "channel": {
+            "name": CONFIG["channel"]["primary_niche"],
+            "target_market": CONFIG["channel"]["primary_market"],
+            "language": CONFIG["channel"]["language"],
+            "style": CONFIG["channel"]["style"],
+            "format": CONFIG["channel"]["format"]
         },
-
-        "total_stories": len(dossiers),
-
-        "stories": dossiers
+        "verification_policy": CONFIG["verification"],
+        "total_stories": len(records),
+        "verified_stories": sum(1 for r in records if r["verification"]["final_status"] == "VERIFIED"),
+        "stories": records
     }
+    OUTPUT_JSON.write_text(json.dumps(database, indent=4, ensure_ascii=False), encoding="utf-8")
 
-    # --------------------------------------------------------
-    # SAVE JSON
-    # --------------------------------------------------------
+    lines = [
+        "WEB FACT VERIFICATION REPORT",
+        "=" * 72,
+        f"Stories checked: {len(records)}",
+        f"Verified: {database['verified_stories']}",
+        ""
+    ]
+    for r in records:
+        v = r["verification"]
+        src = r["evidence"]["primary_sources"] + r["evidence"]["independent_sources"]
+        domains = len({s["source_domain"] for s in src if s.get("source_domain")})
+        lines.append(f"{r['research_id']} | {v['final_status']} | {r['story']['normalized_title']}")
+        lines.append(f"  Sources: primary={len(r['evidence']['primary_sources'])}, independent={len(r['evidence']['independent_sources'])}, domains={domains}, citations={v.get('citation_count', 0)}")
+        if v.get("verification_angle"):
+            lines.append(f"  Angle: {v['verification_angle']}")
+        if r["evidence"]["contradictions"]:
+            lines.append("  Contradictions: " + " | ".join(r["evidence"]["contradictions"][:3]))
+    OUTPUT_REPORT.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
-    with open(
-        OUTPUT_JSON,
-        "w",
-        encoding="utf-8"
-    ) as file:
-
-        json.dump(
-            database,
-            file,
-            indent=4,
-            ensure_ascii=False
-        )
-
-    # --------------------------------------------------------
-    # REPORT
-    # --------------------------------------------------------
-
-    with open(
-        OUTPUT_REPORT,
-        "w",
-        encoding="utf-8"
-    ) as file:
-
-        file.write(
-            "WEB FACT VERIFICATION REPORT\n"
-        )
-
-        file.write(
-            "=" * 70 + "\n\n"
-        )
-
-        file.write(
-            f"Generated: "
-            f"{database['generated_at']}\n"
-        )
-
-        file.write(
-            f"Stories: "
-            f"{len(dossiers)}\n\n"
-        )
-
-        file.write(
-            "VERIFICATION POLICY\n"
-        )
-
-        file.write(
-            "-" * 70 + "\n"
-        )
-
-        file.write(
-            "Minimum primary sources: 1\n"
-        )
-
-        file.write(
-            "Minimum independent sources: 2\n"
-        )
-
-        file.write(
-            "Unverified claims allowed: NO\n"
-        )
-
-        file.write(
-            "Contradictions must be checked: YES\n"
-        )
-
-        file.write(
-            "Headline accuracy must be checked: YES\n"
-        )
-
-        file.write(
-            "Production requires verified status: YES\n\n"
-        )
-
-        file.write(
-            "STORIES\n"
-        )
-
-        file.write(
-            "-" * 70 + "\n"
-        )
-
-        for dossier in dossiers:
-
-            file.write(
-                f"\n{dossier['research_id']}\n"
-            )
-
-            file.write(
-                f"Title: "
-                f"{dossier['story']['normalized_title']}\n"
-            )
-
-            file.write(
-                f"Status: "
-                f"{dossier['verification']['final_status']}\n"
-            )
-
-            file.write(
-                "\nSearch Queries:\n"
-            )
-
-            for query in dossier[
-                "search_plan"
-            ]:
-
-                file.write(
-                    f"  - {query}\n"
-                )
-
-            file.write(
-                "\nClaim Checks:\n"
-            )
-
-            for check in dossier[
-                "claim_checklist"
-            ]:
-
-                file.write(
-                    f"  - "
-                    f"{check['claim_type']}: "
-                    f"{check['question']}\n"
-                )
-
-    # --------------------------------------------------------
-    # FINAL CONSOLE
-    # --------------------------------------------------------
-
-    print("\n")
-    print("=" * 70)
-    print("       VERIFICATION WORKSPACE CREATED")
-    print("=" * 70)
-
-    print(
-        "\nTotal stories:",
-        len(dossiers)
-    )
-
-    print(
-        "\nAll stories currently remain:"
-    )
-
-    print(
-        "PENDING_WEB_VERIFICATION"
-    )
-
-    print(
-        "\nThis is intentional."
-    )
-
-    print(
-        "No story has been marked verified "
-        "without evidence."
-    )
-
-    print(
-        "\nJSON:"
-    )
-
-    print(
-        OUTPUT_JSON
-    )
-
-    print(
-        "\nReport:"
-    )
-
-    print(
-        OUTPUT_REPORT
-    )
-
-    print(
-        "\n" + "=" * 70
-    )
-
+    print("Verified stories:", database["verified_stories"])
+    print("Saved:", OUTPUT_JSON)
+    return 0
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
