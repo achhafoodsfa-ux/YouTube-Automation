@@ -209,7 +209,10 @@ def run_final_selector() -> int:
             "verification_quality_score": round(verification_quality_score(verification_item), 2),
             "opportunity_score": round(opportunity_score(queue_item), 2),
             "final_selection_score": candidate_score(queue_item, verification_item) if passed else 0.0,
-            "source_domains": sorted(source_domains(sum([verification_item.get("evidence", {}).get(k, []) for k in ("primary_sources", "independent_sources", "other_sources")], []))),
+            "source_domains": sorted(source_domains([
+                source for key in ("primary_sources", "independent_sources", "other_sources")
+                for source in (verification_item.get("evidence", {}).get(key, []) or [])
+            ])),
             "independent_source_count": len(verification_item.get("evidence", {}).get("independent_sources", []) or []),
             "passed_gate": passed,
             "gate_reasons": reasons,
@@ -278,7 +281,7 @@ def run_final_selector() -> int:
     OUTPUT_TXT.write_text("\n".join(report), encoding="utf-8")
 
     if selected:
-        print(f"SELECTED: {selected["title"]}")
+        print(f"SELECTED: {selected['title']}")
         print("Production gate: PASS")
         return 0
 
