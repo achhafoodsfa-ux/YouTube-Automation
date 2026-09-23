@@ -41,6 +41,9 @@ channel = {
     },
     "strategy": {
         **CONFIG["channel_guardrails"],
+        # Backward-compatible aliases used by the display/reporting section.
+        "market_locked": CONFIG["channel_guardrails"].get("primary_market_locked", True),
+        "style_locked": CONFIG["channel_guardrails"].get("format_locked", True),
         "allow_major_niche_change": False,
         "new_channel_required_for_different_niche": True
     },
