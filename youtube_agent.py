@@ -107,7 +107,7 @@ def main() -> int:
         record = run_stage(name, script, expected_output)
         records.append(record)
 
-        if record["status"] != "OK" and name == "final_story_selection_engine" and record["exit_code"] == 2":
+        if record["status"] == "MISSING":
             print(f"BLOCKED: stage file missing: {script}")
             save_run_log(records, "BLOCKED")
             return 1
