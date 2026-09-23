@@ -82,7 +82,7 @@ def build_search_topics(sub_niches):
     queries = []
     seen = set()
     for niche in sub_niches:
-        niche = clean_title(niche)
+        niche = re.sub(r'\s+', ' ', str(niche or '').strip())
         for template in templates:
             q = template.format(niche=niche)
             key = q.lower()
