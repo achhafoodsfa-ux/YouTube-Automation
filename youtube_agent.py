@@ -1,137 +1,110 @@
-import os
+"""Main entry point for the YouTube Automation Agent.
+
+This version intentionally stops at the factual verification gate.
+It never converts high YouTube demand into a publication decision by itself.
+"""
+
+from __future__ import annotations
+
 import json
-import time
+import subprocess
+import sys
 from datetime import datetime, timezone
-from googleapiclient.discovery import build
-from google import genai
-from dotenv import load_dotenv
+from pathlib import Path
 
-PROJECT_ROOT = os.path.abspath(os.path.dirname(__file__))
-load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
+PROJECT_ROOT = Path(__file__).resolve().parent
+LOG_DIR = PROJECT_ROOT / "logs"
+RUN_LOG = LOG_DIR / "agent_run_latest.json"
 
-INPUT_DB = os.path.join(PROJECT_ROOT, "agent", "web_evidence_database_v5.json")
-OUTPUT_SELECTION = os.path.join(PROJECT_ROOT, "research", "final_story_selection", "final_story_selection.json")
-HISTORY_FILE = os.path.join(PROJECT_ROOT, "published_history.txt")
+SUCCESSFUL_STAGES = {
+    "channel_manager",
+    "topic_signal_collector",
+    "youtube_competition_engine",
+    "source_verification_engine_v2",
+    "verified_story_research_engine",
+    "web_fact_verification_engine",
+    "final_story_selection_engine",
+}
 
-YOUTUBE_API_KEY = os.environ.get("YOUTUBE_API_KEY")
-GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
+STAGES = [
+    ("channel_manager", PROJECT_ROOT / "agent" / "channel_manager.py"),
+    ("topic_signal_collector", PROJECT_ROOT / "agent" / "topic_signal_collector.py"),
+    ("youtube_competition_engine", PROJECT_ROOT / "agent" / "youtube_competition_engine.py"),
+    ("source_verification_engine_v2", PROJECT_ROOT / "agent" / "source_verification_engine_v2.py"),
+    ("verified_story_research_engine", PROJECT_ROOT / "agent" / "verified_story_research_engine.py"),
+    ("web_fact_verification_engine", PROJECT_ROOT / "agent" / "web_fact_verification_engine.py"),
+    ("final_story_selection_engine", PROJECT_ROOT / "agent" / "final_story_selection_engine.py"),
+]
 
-def get_view_velocity(youtube, query):
-    try:
-        search_response = youtube.search().list(
-            q=query, part="id", type="video", regionCode="US",
-            relevanceLanguage="en", order="viewCount",
-            publishedAfter="2023-01-01T00:00:00Z", maxResults=3
-        ).execute()
+def run_stage(name: str, script: Path) -> dict:
+    print()
+    print("=" * 72)
+    print(f"STAGE: {name}")
+    print("=" * 72)
+    print(f"Script: {script}")
 
-        video_ids = [item["id"]["videoId"] for item in search_response.get("items", [])]
-        if not video_ids:
-            return 0
+    if not script.exists():
+        return {"stage": name, "status": "MISSING", "exit_code": None}
 
-        stats_response = youtube.videos().list(id=",".join(video_ids), part="statistics,snippet").execute()
+    result = subprocess.run(
+        [sys.executable, str(script)],
+        cwd=PROJECT_ROOT,
+        text=True,
+        capture_output=False,
+    )
 
-        total_velocity = 0
-        valid_videos = 0
+    status = "OK" if result.returncode == 0 else "FAILED"
+    return {"stage": name, "status": status, "exit_code": result.returncode}
 
-        for item in stats_response.get("items", []):
-            views = int(item["statistics"].get("viewCount", 0))
-            published_at = datetime.strptime(item["snippet"]["publishedAt"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-            hours_alive = max(1, (datetime.now(timezone.utc) - published_at).total_seconds() / 3600)
-            
-            velocity = views / hours_alive
-            total_velocity += velocity
-            valid_videos += 1
+def save_run_log(records: list[dict], final_status: str) -> None:
+    LOG_DIR.mkdir(parents=True, exist_ok=True)
+    payload = {
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "final_status": final_status,
+        "stages": records,
+    }
+    RUN_LOG.write_text(json.dumps(payload, indent=4, ensure_ascii=False), encoding="utf-8")
 
-        return total_velocity / valid_videos if valid_videos > 0 else 0
-    except Exception as e:
-        print(f"  [!] YouTube API Error on query '{query}': {e}")
-        return 0
+def main() -> int:
+    print("=" * 72)
+    print("YOUTUBE AUTOMATION AGENT — GATED PIPELINE V1")
+    print("=" * 72)
+    print("Channel: AI & Future Technology")
+    print("Market: United States")
+    print("Mode: Evidence-first / verification-gated")
 
-def rank_and_select_story():
-    print("=" * 80)
-    print("YOUTUBE DATA RANKER & GEMINI 1.5 FLASH SELECTOR (USA MARKET)")
-    print("=" * 80)
+    records = []
 
-    if not YOUTUBE_API_KEY or not GEMINI_API_KEY:
-        print("[CRITICAL] Missing YOUTUBE_API_KEY or GEMINI_API_KEY in .env")
-        return
+    for name, script in STAGES:
+        record = run_stage(name, script)
+        records.append(record)
 
-    published_topics = ""
-    if os.path.exists(HISTORY_FILE):
-        with open(HISTORY_FILE, "r", encoding="utf-8") as f:
-            published_topics = f.read()
+        if record["status"] == "MISSING":
+            print(f"BLOCKED: stage file missing: {script}")
+            save_run_log(records, "BLOCKED")
+            return 1
 
-    with open(INPUT_DB, "r", encoding="utf-8") as f:
-        stories = json.load(f).get("verified_stories", [])
+        if name == "final_story_selection_engine" and record["exit_code"] == 2:
+            print()
+            print("SAFE STOP: No story passed the production verification gate.")
+            print("Nothing downstream was generated.")
+            save_run_log(records, "VERIFICATION_BLOCKED")
+            return 2
 
-    youtube = build("youtube", "v3", developerKey=YOUTUBE_API_KEY)
-    print("Calculating View Velocity (Views/Hour) for USA Market...")
-    
-    scored_stories = []
-    for i, s in enumerate(stories[:5]):
-        print(f"Testing Topic: {s['title'][:50]}...")
-        search_query = f"{s['source_niche']} {s['title'][:30]}"
-        velocity = get_view_velocity(youtube, search_query)
-        scored_stories.append({
-            "id": i, "title": s['title'], "summary": s['summary'], "view_velocity_score": round(velocity, 2)
-        })
-        time.sleep(1)
+        if record["status"] == "FAILED":
+            print()
+            print(f"STOP: required stage failed: {name}")
+            save_run_log(records, "FAILED")
+            return int(record["exit_code"] or 1)
 
-    scored_stories = sorted(scored_stories, key=lambda x: x["view_velocity_score"], reverse=True)
-
-    print("\n--- FINAL DATA RANKING ---")
-    for s in scored_stories:
-        print(f"Score: {s['view_velocity_score']} VPH | Title: {s['title'][:50]}")
-
-    print("\nCross-referencing scores with Memory via Gemini 1.5 Flash...")
-    
-    prompt = f"""
-    You are an elite YouTube Strategist. I have pulled the mathematical "View Velocity" (Views per Hour) for today's tech news in the USA market.
-    Rule 1: NEVER select a topic similar to these previously published ones:
-    {published_topics if published_topics.strip() else "None yet."}
-    Rule 2: Select the story with the highest 'view_velocity_score' unless it violates Rule 1.
-    Ranked Stories Data:
-    {json.dumps(scored_stories, indent=2)}
-    Return ONLY a raw JSON object (no markdown formatting):
-    {{
-        "selected_id": 0,
-        "reason": "[Explain why based on the view velocity and USA market trend]"
-    }}
-    """
-
-    try:
-        # NEW GENAI SDK SYNTAX
-        client = genai.Client(api_key=GEMINI_API_KEY)
-        response = client.models.generate_content(
-            model='gemini-1.5-flash',
-            contents=prompt,
-        )
-        
-        result_text = response.text.replace("```json", "").replace("```", "").strip()
-        result_json = json.loads(result_text)
-        
-        selected_id = int(result_json.get("selected_id", scored_stories[0]['id']))
-        if selected_id >= len(stories):
-            selected_id = 0
-            
-        selected_story = stories[selected_id]
-        
-        print(f"\n=> WINNING TOPIC: {selected_story['title']}")
-        print(f"=> REASON: {result_json.get('reason')}")
-
-        os.makedirs(os.path.dirname(OUTPUT_SELECTION), exist_ok=True)
-        with open(OUTPUT_SELECTION, "w", encoding="utf-8") as f:
-            json.dump({"selected_story": selected_story}, f, indent=4)
-
-        with open(HISTORY_FILE, "a", encoding="utf-8") as f:
-            f.write(f"- {selected_story['title']}\n")
-
-    except Exception as e:
-        print(f"[!] Engine Error: {e}. Defaulting to mathematically highest ranked story.")
-        selected_story = stories[scored_stories[0]['id']]
-        os.makedirs(os.path.dirname(OUTPUT_SELECTION), exist_ok=True)
-        with open(OUTPUT_SELECTION, "w", encoding="utf-8") as f:
-            json.dump({"selected_story": selected_story}, f, indent=4)
+    save_run_log(records, "RESEARCH_GATE_COMPLETE")
+    print()
+    print("=" * 72)
+    print("RESEARCH PIPELINE COMPLETE")
+    print("=" * 72)
+    print("The video-production stages are intentionally not called until a story is verified.")
+    print(f"Run log: {RUN_LOG}")
+    return 0
 
 if __name__ == "__main__":
-    rank_and_select_story()
+    raise SystemExit(main())
