@@ -12,8 +12,8 @@ from datetime import datetime, timezone
 # ============================================================
 
 INPUT_FILE = (
-    "research/topic_signals/"
-    "topic_signal_candidates.json"
+    "research/topic_memory/"
+    "topic_memory_filtered_candidates.json"
 )
 
 OUTPUT_DIR = "research/youtube_competition"
@@ -38,7 +38,7 @@ os.makedirs(
 # SETTINGS
 # ============================================================
 
-MAX_TOPICS = 30
+MAX_TOPICS = 40
 
 RESULTS_PER_TOPIC = 15
 
@@ -69,7 +69,7 @@ if not os.path.exists(INPUT_FILE):
     )
 
     print(
-        "python agent\\topic_signal_collector.py"
+        "python agent\\topic_memory_engine.py"
     )
 
     raise SystemExit
