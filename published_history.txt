@@ -1,0 +1,1 @@
+# One published/reserved video title per line. Topic memory uses this file to block core-story repetition.\n
