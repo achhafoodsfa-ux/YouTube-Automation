@@ -27,21 +27,28 @@ TIMEOUT_SECONDS = 300
 # ============================================================
 # PROMPT ENGINEERING
 # ============================================================
-def build_prompt(story_title):
-    return f"""You are a professional YouTube documentary scriptwriter for an "AI & Future Technology" channel.
-Write an engaging, 800-word script about the following verified headline:
+def build_prompt(story_title, story_context):
+    return f"""You are a professional YouTube documentary scriptwriter for an AI & Future Technology channel.
+Write an original, factual 8-12 minute English narration about the verified story below.
 
-"{story_title}"
+VERIFIED STORY:
+{story_title}
 
-Follow these strict rules:
-1. START IMMEDIATELY with a powerful, curiosity-driven hook. (Do not say "Welcome back to the channel").
-2. Use simple, conversational English. Keep sentences short.
-3. Structure: Hook -> The Problem -> The Core Concept -> Real World Impact -> Conclusion.
-4. Focus on WHY humanoid robotics companies are valued at billions before they generate profit.
-5. Do not write visual instructions, camera angles, or music cues. ONLY write the spoken narration.
-6. Do not use asterisks, bolding, or markdown. Just plain text paragraphs.
+VERIFIED EVIDENCE CONTEXT:
+{story_context[:7000]}
+
+Rules:
+1. Start with a strong curiosity-driven hook. Do not say "Welcome back to the channel".
+2. Use simple conversational English with short, natural sentences.
+3. Structure: Hook -> What happened -> Why it matters -> Evidence and context -> Implications -> Conclusion.
+4. Use only claims supported by the verified evidence context. Do not invent numbers, quotes, capabilities, dates, or motives.
+5. Distinguish confirmed facts from analysis using careful language such as "the evidence shows" or "this could mean".
+6. Do not write visual instructions, camera directions, or music cues. Narration only.
+7. Produce approximately 1,200-1,600 words.
+8. Plain text only; no markdown.
 
 Write the narration now:"""
+
 
 # ============================================================
 # MAIN ENGINE
@@ -64,12 +71,13 @@ def generate_script():
         print("ERROR: No selected story found in the JSON file.")
         return
 
-    story_title = winner.get("title", "Unknown Robotics Topic")
+    story_title = winner.get("title", "AI Technology Story")
+    story_context = json.dumps({"evidence": winner.get("evidence", {}), "verification": winner.get("verification", {})}, indent=2, ensure_ascii=False)
     print(f"Target Story: {story_title}")
     print(f"Connecting to Ollama model: {MODEL_NAME}...\n(This may take 1-3 minutes on a CPU. Please wait...)")
 
     os.makedirs(OUTPUT_DIR, exist_ok=True)
-    prompt = build_prompt(story_title)
+    prompt = build_prompt(story_title, story_context)
 
     # 2. Call Ollama API
     payload = {
