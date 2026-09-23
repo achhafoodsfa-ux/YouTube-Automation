@@ -1,0 +1,162 @@
+{
+  "config_version": "1.0.0",
+  "project": {
+    "name": "YouTube Automation Agent",
+    "entrypoint": "youtube_agent.py",
+    "source_of_truth": "GitHub",
+    "design_principle": "gated_autonomous_pipeline"
+  },
+  "channel": {
+    "channel_id": "CHANNEL_001",
+    "status": "ACTIVE",
+    "primary_niche": "AI & Future Technology",
+    "sub_niches": [
+      "AI Tools",
+      "AI Agents",
+      "AI Automation",
+      "AI Companies",
+      "AI Business",
+      "AI Startups",
+      "AI Productivity",
+      "AI Software",
+      "Generative AI",
+      "Robotics",
+      "Future Technology",
+      "Technology Business",
+      "AI Industry Trends",
+      "AI Jobs and Careers",
+      "AI Economy"
+    ],
+    "primary_market": "United States",
+    "secondary_markets": [
+      "United Kingdom",
+      "Canada",
+      "Australia"
+    ],
+    "language": "English",
+    "style": "Faceless Documentary / Explainer",
+    "format": "Long-form YouTube"
+  },
+  "channel_guardrails": {
+    "niche_locked": true,
+    "primary_market_locked": true,
+    "language_locked": true,
+    "format_locked": true,
+    "allow_related_topics": true,
+    "allow_sub_niche_topics": true,
+    "unrelated_topic_action": "REJECT_CURRENT_CHANNEL_AND_LOG_NEW_CHANNEL_OPPORTUNITY",
+    "never_auto_switch_channel_niche": true
+  },
+  "topic_selection": {
+    "minimum_candidates": 30,
+    "maximum_candidates": 100,
+    "youtube_sample_size_per_topic": 15,
+    "recent_window_days": 90,
+    "minimum_niche_relevance": 70,
+    "minimum_us_relevance": 60,
+    "minimum_story_depth": 60,
+    "minimum_opportunity_score_for_research": 55
+  },
+  "verification": {
+    "minimum_primary_sources": 1,
+    "minimum_independent_sources": 2,
+    "minimum_unique_independent_domains": 2,
+    "require_central_claim_verified": true,
+    "require_entity_verified": true,
+    "require_date_verified": true,
+    "require_headline_accuracy_checked": true,
+    "require_source_independence_checked": true,
+    "require_contradictions_checked": true,
+    "unverified_claims_allowed": false,
+    "approved_statuses": [
+      "VERIFIED",
+      "FACTUALLY_VERIFIED",
+      "APPROVED",
+      "PASS"
+    ],
+    "production_gate": "NO_APPROVED_VERIFICATION_NO_PRODUCTION"
+  },
+  "story_selection": {
+    "selection_mode": "EVIDENCE_FIRST_THEN_AUDIENCE_THEN_PRODUCTION",
+    "never_select_from_unverified_evidence": true,
+    "never_fallback_to_highest_view_velocity_if_verification_fails": true,
+    "never_treat_source_count_as_claim_verification": true,
+    "max_contradictions_allowed": 0,
+    "preserve_runner_ups": true,
+    "preserve_rejection_reasons": true
+  },
+  "content_production": {
+    "video_length_minutes": {
+      "minimum": 8,
+      "maximum": 20
+    },
+    "shot_duration_seconds": {
+      "preferred_minimum": 3,
+      "preferred_maximum": 5,
+      "hard_minimum": 2.5,
+      "hard_maximum": 6
+    },
+    "resolution": "1920x1080",
+    "fps": 30,
+    "voiceover_required": true,
+    "captions_required": true,
+    "music_optional": true,
+    "sfx_optional": true,
+    "thumbnail_required": true,
+    "publish_package_required": true
+  },
+  "visual_policy": {
+    "priority_order": [
+      "licensed_stock_video",
+      "licensed_historical_image",
+      "public_domain_archive_asset",
+      "official_company_press_asset_with_reuse_rights",
+      "original_motion_graphic",
+      "approved_ai_generated_asset"
+    ],
+    "youtube_competitor_downloads": "PROHIBITED",
+    "unverified_copyrighted_reuploads": "PROHIBITED",
+    "every_asset_requires_source_record": true,
+    "every_asset_requires_license_status": true,
+    "repeated_clip_within_video": false
+  },
+  "ai": {
+    "cloud_provider": "Google Gemini",
+    "preferred_models": [
+      "gemini-3.8-flash",
+      "gemini-3.5-flash-lite",
+      "gemini-2.5-flash"
+    ],
+    "api_version": "v1",
+    "prefer_interactions_api": true,
+    "allow_generate_content_fallback": true,
+    "local_model": "llama3.2",
+    "local_model_role": "optional_cpu_fallback_for_small_noncritical_tasks",
+    "never_make_local_llm_a_single_point_of_failure": true
+  },
+  "runtime": {
+    "fail_fast_on_missing_secrets": true,
+    "continue_optional_modules_on_failure": true,
+    "stop_on_quality_gate_failure": true,
+    "write_machine_readable_logs": true,
+    "write_human_readable_reports": true,
+    "keep_intermediate_artifacts": true,
+    "resume_enabled": true
+  },
+  "paths": {
+    "channel": "research/channel/channel_identity.json",
+    "topic_signals": "research/topic_signals/topic_signal_candidates.json",
+    "youtube_competition": "research/youtube_competition/youtube_competition_results_v2.json",
+    "verification_queue": "research/verified_story_research/verified_story_research_queue.json",
+    "verification_database": "research/web_fact_verification/web_fact_verification_database.json",
+    "evidence_database": "research/web_fact_verification/web_evidence_database_v5.json",
+    "final_selection": "research/final_story_selection/final_story_selection.json",
+    "history": "published_history.txt",
+    "scripts": "scripts",
+    "voice": "voice",
+    "visuals": "visuals",
+    "music": "music",
+    "output": "output",
+    "logs": "logs"
+  }
+}
