@@ -1,0 +1,12 @@
+google-genai
+google-api-python-client
+python-dotenv
+requests
+feedparser
+beautifulsoup4
+yt-dlp
+edge-tts
+Pillow
+mutagen
+lxml
+newspaper4k
