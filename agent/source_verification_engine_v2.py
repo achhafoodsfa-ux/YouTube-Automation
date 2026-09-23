@@ -621,8 +621,8 @@ def build_verification_record(
     }
 
     opportunity_score = item.get(
-        "final_score",
-        0
+        "final_opportunity_score",
+        item.get("final_score", 0)
     )
 
     entities = detect_entities(
