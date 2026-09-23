@@ -259,7 +259,7 @@ def run_final_selector() -> int:
             f"Verification quality: {selected['verification_quality_score']}",
             f"Opportunity score: {selected['opportunity_score']}",
             f"Independent sources: {selected['independent_source_count']}",
-            f"Domains: {", ".join(selected['source_domains'])}",
+            "Domains: " + ", ".join(selected["source_domains"]),
             ""
         ])
     else:
