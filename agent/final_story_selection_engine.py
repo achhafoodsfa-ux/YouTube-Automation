@@ -1,175 +1,290 @@
-import os
+"""Final story selection engine.
+
+This engine is the last gate before production.
+It never treats traffic alone as permission to publish.
+"""
+
+from __future__ import annotations
+
 import json
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urlparse
 
-# ============================================================
-# CONFIGURATION & PATHS
-# ============================================================
-PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+from config_loader import CONFIG
 
-QUEUE_FILE = os.path.join(
-    PROJECT_ROOT,
-    "research",
-    "verified_story_research",
-    "verified_story_research_queue.json"
-)
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+QUEUE_FILE = PROJECT_ROOT / CONFIG["paths"]["verification_queue"]
+VERIFICATION_FILE = PROJECT_ROOT / CONFIG["paths"]["verification_database"]
+OUTPUT_DIR = PROJECT_ROOT / "research" / "final_story_selection"
+OUTPUT_JSON = OUTPUT_DIR / "final_story_selection.json"
+OUTPUT_TXT = OUTPUT_DIR / "final_story_selection_report.txt"
 
-EVIDENCE_FILE = os.path.join(
-    PROJECT_ROOT,
-    "research",
-    "web_fact_verification",
-    "web_evidence_database_v5.json"
-)
+SEARCH_ENGINE_DOMAINS = {
+    "google.com", "google.co.uk", "news.google.com", "bing.com",
+    "search.yahoo.com", "yahoo.com", "duckduckgo.com", "yandex.com"
+}
 
-OUTPUT_DIR = os.path.join(
-    PROJECT_ROOT,
-    "research",
-    "final_story_selection"
-)
+TRUSTED_INDEPENDENT_PUBLISHERS = {
+    "reuters.com", "apnews.com", "bloomberg.com", "cnbc.com",
+    "ft.com", "wsj.com", "techcrunch.com", "theverge.com", "wired.com",
+    "nytimes.com", "forbes.com", "fortune.com", "bbc.com"
+}
 
-OUTPUT_JSON = os.path.join(OUTPUT_DIR, "final_story_selection.json")
-OUTPUT_TXT = os.path.join(OUTPUT_DIR, "final_story_selection_report.txt")
+def clean(value) -> str:
+    return str(value or "").strip()
 
-# Penalty thresholds for selection
-MIN_REQUIRED_EVIDENCE = 2
+def domain_from_url(url: str) -> str:
+    try:
+        host = urlparse(url).netloc.lower().split(":")[0]
+        if host.startswith("www."):
+            host = host[4:]
+        return host
+    except Exception:
+        return ""
 
-# ============================================================
-# MAIN ENGINE
-# ============================================================
-def run_final_selector():
-    print("=" * 65)
-    print("FINAL STORY SELECTION ENGINE V2 (DETERMINISTIC)")
-    print("=" * 65)
+def source_domains(evidence: list[dict]) -> set[str]:
+    domains = set()
+    for item in evidence:
+        domain = clean(item.get("source_domain")) or domain_from_url(clean(item.get("url")))
+        if not domain or domain in SEARCH_ENGINE_DOMAINS:
+            continue
+        if any(domain == d or domain.endswith("." + d) for d in SEARCH_ENGINE_DOMAINS):
+            continue
+        domains.add(domain)
+    return domains
 
-    if not os.path.exists(QUEUE_FILE) or not os.path.exists(EVIDENCE_FILE):
-        print(f"ERROR: Missing input files.\nQueue: {os.path.exists(QUEUE_FILE)}\nEvidence: {os.path.exists(EVIDENCE_FILE)}")
-        return
+def count_trusted_independent_sources(evidence: list[dict]) -> int:
+    domains = source_domains(evidence)
+    return sum(
+        1 for domain in domains
+        if any(domain == trusted or domain.endswith("." + trusted) for trusted in TRUSTED_INDEPENDENT_PUBLISHERS)
+    )
 
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
-
-    with open(QUEUE_FILE, "r", encoding="utf-8") as f:
-        queue_data = json.load(f).get("research_queue", [])
-        
-    with open(EVIDENCE_FILE, "r", encoding="utf-8") as f:
-        evidence_data = json.load(f).get("evidence_database", [])
-
-    # Map evidence by research_id for fast lookup
-    evidence_map = {item["research_id"]: item for item in evidence_data}
-
-    print(f"Loaded {len(queue_data)} stories from verification queue.")
-    print(f"Loaded {len(evidence_map)} stories with web evidence.")
-
-    scored_stories = []
-
-    for idx, story in enumerate(queue_data):
-        r_id = story.get("research_id")
-        
-        # Extract title safely
-        raw_story = story.get("story", {})
-        title = str(raw_story.get("normalized_title", raw_story.get("news_title", "Unknown Story")))
-        
-        # Get baseline verification score (invert the rank: Rank 1 = High Score)
-        base_rank = story.get("verification_rank", 99)
-        base_score = max(0, 100 - (base_rank * 2))
-        
-        # Get evidence density
-        ev_item = evidence_map.get(r_id, {})
-        evidence_count = ev_item.get("total_evidence_found", 0)
-        
-        # Calculate Final Selection Score
-        # Weighting: 40% Base Rank, 60% Evidence Density (Capped at 15 sources)
-        evidence_cap = min(evidence_count, 15)
-        evidence_score = (evidence_cap / 15) * 100
-        
-        final_score = (base_score * 0.4) + (evidence_score * 0.6)
-        
-        # Penalties
-        disqualified = False
-        rejection_reason = None
-        
-        if evidence_count < MIN_REQUIRED_EVIDENCE:
-            disqualified = True
-            rejection_reason = f"Insufficient evidence ({evidence_count} sources found)"
-            final_score = 0
-            
-        scored_stories.append({
-            "research_id": r_id,
-            "title": title,
-            "verification_rank": base_rank,
-            "evidence_count": evidence_count,
-            "final_score": round(final_score, 2),
-            "disqualified": disqualified,
-            "rejection_reason": rejection_reason,
-            "original_data": story,
-            "top_evidence_urls": [e["url"] for e in ev_item.get("evidence", [])][:3]
-        })
-
-    # Sort by final score descending
-    scored_stories.sort(key=lambda x: x["final_score"], reverse=True)
-    
-    # Pick the winner
-    winner = None
-    for s in scored_stories:
-        if not s["disqualified"]:
-            winner = s
-            break
-            
-    # Generate Output
-    output_data = {
-        "generated_at": datetime.now().isoformat(),
-        "total_evaluated": len(scored_stories),
-        "selected_story": winner,
-        "runner_ups": [s for s in scored_stories if not s["disqualified"] and s["research_id"] != (winner["research_id"] if winner else None)][:4],
-        "disqualified_stories": [s for s in scored_stories if s["disqualified"]]
+def approved_status(status: str) -> bool:
+    return clean(status).upper() in {
+        str(x).upper() for x in CONFIG["verification"]["approved_statuses"]
     }
-    
-    # Write JSON
-    with open(OUTPUT_JSON, "w", encoding="utf-8") as f:
-        json.dump(output_data, f, indent=4)
-        
-    # Write Report
+
+def verification_passes(item: dict) -> tuple[bool, list[str]]:
+    reasons: list[str] = []
+    verification = item.get("verification") or {}
+    gate = item.get("production_gate") or {}
+    evidence = item.get("evidence") or {}
+    all_evidence = []
+    for key in ("primary_sources", "independent_sources", "other_sources"):
+        values = evidence.get(key)
+        if isinstance(values, list):
+            all_evidence.extend(values)
+
+    domains = source_domains(all_evidence)
+    primary_count = len(evidence.get("primary_sources") or [])
+    independent_count = len(evidence.get("independent_sources") or [])
+    verified_facts = len(evidence.get("verified_facts") or [])
+    status = clean(verification.get("final_status")).upper()
+
+    if not approved_status(status):
+        reasons.append(f"verification_status={status or \"MISSING\"}")
+
+    if gate.get("allowed") is not True:
+        reasons.append("production_gate=BLOCKED")
+
+    if CONFIG["verification"].get("require_central_claim_verified") and verification.get("central_claim_verified") is not True:
+        reasons.append("central_claim_not_verified")
+
+    if CONFIG["verification"].get("require_entity_verified") and not (verification.get("entity_verified") is True or verification.get("entities_verified") is True):
+        reasons.append("entity_verification_missing")
+
+    if CONFIG["verification"].get("require_date_verified") and verification.get("dates_verified") is not True:
+        reasons.append("date_verification_missing")
+
+    if CONFIG["verification"].get("require_headline_accuracy_checked") and verification.get("headline_accuracy_checked") is not True:
+        reasons.append("headline_accuracy_not_checked")
+
+    if CONFIG["verification"].get("require_source_independence_checked") and verification.get("source_independence_checked") is not True:
+        reasons.append("source_independence_not_checked")
+
+    if CONFIG["verification"].get("require_contradictions_checked") and verification.get("contradictions_checked") is not True:
+        reasons.append("contradictions_not_checked")
+
+    if primary_count < int(CONFIG["verification"]["minimum_primary_sources"]):
+        reasons.append(f"primary_sources={primary_count}")
+
+    if independent_count < int(CONFIG["verification"]["minimum_independent_sources"]):
+        reasons.append(f"independent_sources={independent_count}")
+
+    if len(domains) < int(CONFIG["verification"]["minimum_unique_independent_domains"]):
+        reasons.append(f"unique_evidence_domains={len(domains)}")
+
+    if verified_facts < 2:
+        reasons.append(f"verified_facts={verified_facts}")
+
+    if len(evidence.get("contradictions") or []) > int(CONFIG["story_selection"]["max_contradictions_allowed"]):
+        reasons.append("unresolved_contradictions_present")
+
+    return len(reasons) == 0, reasons
+
+def opportunity_score(queue_item: dict) -> float:
+    story = queue_item.get("story") or {}
+    raw = story.get("original_opportunity_score", 0)
+    try:
+        return max(0.0, min(100.0, float(raw)))
+    except (TypeError, ValueError):
+        return 0.0
+
+def verification_quality_score(item: dict) -> float:
+    evidence = item.get("evidence") or {}
+    verification = item.get("verification") or {}
+    score = 0.0
+    if verification.get("central_claim_verified") is True:
+        score += 30
+    if verification.get("dates_verified") is True:
+        score += 10
+    if verification.get("headline_accuracy_checked") is True:
+        score += 10
+    if verification.get("source_independence_checked") is True:
+        score += 10
+    if verification.get("contradictions_checked") is True:
+        score += 10
+    if verification.get("financial_claims_verified") is True:
+        score += 10
+    primary = len(evidence.get("primary_sources") or [])
+    independent = len(evidence.get("independent_sources") or [])
+    score += min(primary, 3) * 4
+    score += min(independent, 5) * 2
+    return min(100.0, score)
+
+def candidate_score(queue_item: dict, verification_item: dict) -> float:
+    demand = opportunity_score(queue_item)
+    quality = verification_quality_score(verification_item)
+    priority = queue_item.get("verification_priority") or 0
+    try:
+        priority = max(0.0, min(100.0, float(priority)))
+    except (TypeError, ValueError):
+        priority = 0.0
+    return round((quality * 0.60) + (demand * 0.30) + (priority * 0.10), 2)
+
+def run_final_selector() -> int:
+    print("=" * 72)
+    print("FINAL STORY SELECTION ENGINE v3 — VERIFICATION GATED")
+    print("=" * 72)
+
+    if not QUEUE_FILE.exists() or not VERIFICATION_FILE.exists():
+        print("ERROR: Required verification files are missing.")
+        print("Queue:", QUEUE_FILE.exists())
+        print("Verification database:", VERIFICATION_FILE.exists())
+        return 1
+
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+
+    queue_data = json.loads(QUEUE_FILE.read_text(encoding="utf-8"))
+    verification_data = json.loads(VERIFICATION_FILE.read_text(encoding="utf-8"))
+
+    queue_items = queue_data.get("research_queue", [])
+    verification_items = verification_data.get("stories", [])
+    verification_map = {clean(item.get("research_id")): item for item in verification_items}
+
+    candidates = []
+    disqualified = []
+
+    for queue_item in queue_items:
+        research_id = clean(queue_item.get("research_id"))
+        verification_item = verification_map.get(research_id)
+        title_data = queue_item.get("story") or {}
+        title = clean(title_data.get("normalized_title") or title_data.get("news_title"))
+
+        if not verification_item:
+            disqualified.append({
+                "research_id": research_id,
+                "title": title,
+                "reason": "No verification dossier exists."
+            })
+            continue
+
+        passed, reasons = verification_passes(verification_item)
+        item = {
+            "research_id": research_id,
+            "title": title,
+            "verification_status": clean((verification_item.get("verification") or {}).get("final_status")),
+            "verification_quality_score": round(verification_quality_score(verification_item), 2),
+            "opportunity_score": round(opportunity_score(queue_item), 2),
+            "final_selection_score": candidate_score(queue_item, verification_item) if passed else 0.0,
+            "source_domains": sorted(source_domains(sum([verification_item.get("evidence", {}).get(k, []) for k in ("primary_sources", "independent_sources", "other_sources")], []))),
+            "independent_source_count": len(verification_item.get("evidence", {}).get("independent_sources", []) or []),
+            "passed_gate": passed,
+            "gate_reasons": reasons,
+            "source_story": title_data,
+            "verification": verification_item.get("verification", {}),
+            "evidence": verification_item.get("evidence", {})
+        }
+
+        if passed:
+            candidates.append(item)
+        else:
+            disqualified.append(item)
+
+    candidates.sort(key=lambda x: (x["final_selection_score"], x["verification_quality_score"], x["opportunity_score"]), reverse=True)
+    selected = candidates[0] if candidates else None
+
+    output = {
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "engine": "Final Story Selection Engine v3",
+        "selection_policy": CONFIG["story_selection"],
+        "verification_policy": CONFIG["verification"],
+        "total_evaluated": len(queue_items),
+        "verified_candidates": len(candidates),
+        "selected_story": selected,
+        "runner_ups": candidates[1:5],
+        "disqualified_stories": disqualified,
+        "production_ready": bool(selected)
+    }
+
+    OUTPUT_JSON.write_text(json.dumps(output, indent=4, ensure_ascii=False), encoding="utf-8")
+
     report = [
-        "============================================================",
         "FINAL STORY SELECTION REPORT",
-        f"Generated: {output_data['generated_at']}",
-        "============================================================",
+        "=" * 72,
+        f"Generated: {output['generated_at']}",
+        f"Stories evaluated: {output['total_evaluated']}",
+        f"Verified candidates: {output['verified_candidates']}",
         ""
     ]
-    
-    if winner:
+
+    if selected:
         report.extend([
-            "WINNING STORY SELECTED FOR PRODUCTION:",
-            f"Title: {winner['title']}",
-            f"ID: {winner['research_id']}",
-            f"Score: {winner['final_score']}/100",
-            f"Evidence Backing: {winner['evidence_count']} independent sources",
-            "Top Evidence URLs:"
+            "SELECTED STORY:",
+            f"Research ID: {selected['research_id']}",
+            f"Title: {selected['title']}",
+            f"Selection score: {selected['final_selection_score']}",
+            f"Verification quality: {selected['verification_quality_score']}",
+            f"Opportunity score: {selected['opportunity_score']}",
+            f"Independent sources: {selected['independent_source_count']}",
+            f"Domains: {", ".join(selected['source_domains'])}",
+            ""
         ])
-        for url in winner["top_evidence_urls"]:
-            report.append(f"  - {url}")
     else:
-        report.append("CRITICAL: No stories met the minimum selection criteria!")
-        
-    report.extend(["", "------------------------------------------------------------", "RUNNER UPS:"])
-    for r in output_data["runner_ups"]:
-        report.append(f"- [{r['final_score']}] {r['title']} (Evidence: {r['evidence_count']})")
-        
-    report.extend(["", "------------------------------------------------------------", "DISQUALIFIED:"])
-    for d in output_data["disqualified_stories"]:
-        report.append(f"- {d['title']} -> Reason: {d['rejection_reason']}")
+        report.extend([
+            "NO STORY SELECTED.",
+            "Production is blocked because no story passed the verification gate.",
+            ""
+        ])
 
-    with open(OUTPUT_TXT, "w", encoding="utf-8") as f:
-        f.write("\n".join(report))
+    report.append("DISQUALIFIED / BLOCKED STORIES:")
+    for item in disqualified:
+        report.append(f"- {item.get('research_id', '-')} | {item.get('title', '-')}")
+        reasons = item.get("gate_reasons") or [item.get("reason", "blocked")]
+        report.append("  Reasons: " + "; ".join(str(x) for x in reasons))
 
-    if winner:
-        print(f"\nWINNER: {winner['title']}")
-        print(f"SCORE:  {winner['final_score']}")
-        print(f"SOURCES: {winner['evidence_count']}")
-    
-    print("\n" + "=" * 65)
-    print(f"Selection saved to: {OUTPUT_JSON}")
-    print("=" * 65)
+    OUTPUT_TXT.write_text("\n".join(report), encoding="utf-8")
+
+    if selected:
+        print(f"SELECTED: {selected["title"]}")
+        print("Production gate: PASS")
+        return 0
+
+    print("NO STORY SELECTED.")
+    print("Production gate: BLOCKED")
+    return 2
 
 if __name__ == "__main__":
-    run_final_selector()
+    raise SystemExit(run_final_selector())
