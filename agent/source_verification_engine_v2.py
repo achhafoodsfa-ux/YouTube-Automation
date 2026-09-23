@@ -29,8 +29,8 @@ BASE_DIR = os.getcwd()
 INPUT_FILE = os.path.join(
     BASE_DIR,
     "research",
-    "opportunity_ranking",
-    "opportunity_ranking_results.json"
+    "youtube_competition",
+    "youtube_competition_results_v2.json"
 )
 
 OUTPUT_DIR = os.path.join(
@@ -570,22 +570,18 @@ def build_verification_record(
 ):
 
     title = item.get(
-        "news_title",
-        ""
+        "topic_title",
+        item.get("news_title", "")
     )
 
+    # The YouTube competition record is intentionally treated as an
+    # opportunity signal, not as factual evidence.
     story = {
         "core_subject":
-            item.get(
-                "core_subject",
-                ""
-            ),
+            clean_text(title),
 
         "what_happened":
-            item.get(
-                "what_happened",
-                ""
-            ),
+            "",
 
         "who_is_involved":
             item.get(
@@ -686,6 +682,20 @@ def build_verification_record(
 
         "original_opportunity_score":
             opportunity_score,
+
+        "topic_type":
+            item.get("topic_type", ""),
+
+        "youtube_signal": {
+            "videos_sampled": item.get("videos_sampled", 0),
+            "highest_views": item.get("highest_views", 0),
+            "median_views": item.get("median_views", 0),
+            "recent_video_ratio": item.get("recent_video_ratio", 0),
+            "demand_score": item.get("demand_score", 0),
+            "competition_score": item.get("competition_score", 0),
+            "content_gap_score": item.get("content_gap_score", 0),
+            "originality_opportunity": item.get("originality_opportunity", 0)
+        },
 
         "entities":
             entities,
