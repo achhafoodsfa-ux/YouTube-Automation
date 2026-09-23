@@ -41,6 +41,7 @@ STAGES = [
     ("verified_story_research_engine", PROJECT_ROOT / "agent" / "verified_story_research_engine.py", PROJECT_ROOT / "research" / "verified_story_research" / "verified_story_research_queue.json"),
     ("web_fact_verification_engine", PROJECT_ROOT / "agent" / "web_fact_verification_engine.py", PROJECT_ROOT / "research" / "web_fact_verification" / "web_fact_verification_database.json"),
     ("final_story_selection_engine", PROJECT_ROOT / "agent" / "final_story_selection_engine.py", PROJECT_ROOT / "research" / "final_story_selection" / "final_story_selection.json"),
+    ("topic_memory_reserver", PROJECT_ROOT / "agent" / "topic_memory_reserver.py", PROJECT_ROOT / "research" / "topic_memory" / "topic_memory.json"),
 ]
 
 def run_stage(name: str, script: Path, expected_output: Path) -> dict:
