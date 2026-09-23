@@ -55,7 +55,11 @@
     "minimum_niche_relevance": 70,
     "minimum_us_relevance": 60,
     "minimum_story_depth": 60,
-    "minimum_opportunity_score_for_research": 55
+    "minimum_opportunity_score_for_research": 55,
+    "search_queries_per_sub_niche": 6,
+    "maximum_search_queries": 60,
+    "maximum_candidates_before_competition": 100,
+    "youtube_competition_topics": 40
   },
   "verification": {
     "minimum_primary_sources": 1,
@@ -157,6 +161,14 @@
     "visuals": "visuals",
     "music": "music",
     "output": "output",
-    "logs": "logs"
+    "logs": "logs",
+    "topic_memory": "research/topic_memory/topic_memory.json"
+  },
+  "topic_memory": {
+    "enabled": true,
+    "reject_exact_duplicates": true,
+    "reject_near_duplicates": true,
+    "reject_same_core_event": true,
+    "selected_topic_reservation": true
   }
 }
