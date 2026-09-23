@@ -16,6 +16,11 @@ PROJECT_ROOT = Path(__file__).resolve().parent
 LOG_DIR = PROJECT_ROOT / "logs"
 RUN_LOG = LOG_DIR / "agent_run_latest.json"
 
+# Always prefer the project's local virtual environment so stage dependencies
+# such as yt-dlp are resolved from the same environment as the agent itself.
+VENV_PYTHON = PROJECT_ROOT / ".venv" / "Scripts" / "python.exe"
+PYTHON_EXECUTABLE = str(VENV_PYTHON) if VENV_PYTHON.exists() else sys.executable
+
 SUCCESSFUL_STAGES = {
     "channel_manager",
     "topic_signal_collector",
@@ -50,7 +55,7 @@ def run_stage(name: str, script: Path, expected_output: Path) -> dict:
     previous_mtime = expected_output.stat().st_mtime if expected_output.exists() else None
 
     result = subprocess.run(
-        [sys.executable, str(script)],
+        [PYTHON_EXECUTABLE, str(script)],
         cwd=PROJECT_ROOT,
         text=True,
         capture_output=False,
@@ -100,6 +105,7 @@ def main() -> int:
     print("Channel: AI & Future Technology")
     print("Market: United States")
     print("Mode: Evidence-first / verification-gated")
+    print(f"Python: {PYTHON_EXECUTABLE}")
 
     records = []
 
@@ -135,4 +141,4 @@ def main() -> int:
     return 0
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    raise SystemExit(main())"
