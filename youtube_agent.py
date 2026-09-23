@@ -24,6 +24,7 @@ PYTHON_EXECUTABLE = str(VENV_PYTHON) if VENV_PYTHON.exists() else sys.executable
 SUCCESSFUL_STAGES = {
     "channel_manager",
     "topic_signal_collector",
+    "topic_memory_engine",
     "youtube_competition_engine",
     "source_verification_engine_v2",
     "verified_story_research_engine",
@@ -34,6 +35,7 @@ SUCCESSFUL_STAGES = {
 STAGES = [
     ("channel_manager", PROJECT_ROOT / "agent" / "channel_manager.py", PROJECT_ROOT / "research" / "channel" / "channel_identity.json"),
     ("topic_signal_collector", PROJECT_ROOT / "agent" / "topic_signal_collector.py", PROJECT_ROOT / "research" / "topic_signals" / "topic_signal_candidates.json"),
+    ("topic_memory_engine", PROJECT_ROOT / "agent" / "topic_memory_engine.py", PROJECT_ROOT / "research" / "topic_memory" / "topic_memory_filtered_candidates.json"),
     ("youtube_competition_engine", PROJECT_ROOT / "agent" / "youtube_competition_engine.py", PROJECT_ROOT / "research" / "youtube_competition" / "youtube_competition_results_v2.json"),
     ("source_verification_engine_v2", PROJECT_ROOT / "agent" / "source_verification_engine_v2.py", PROJECT_ROOT / "research" / "source_verification_v2" / "source_verification_queue.json"),
     ("verified_story_research_engine", PROJECT_ROOT / "agent" / "verified_story_research_engine.py", PROJECT_ROOT / "research" / "verified_story_research" / "verified_story_research_queue.json"),
