@@ -3,6 +3,7 @@ import json
 import subprocess
 import re
 import statistics
+import sys
 from datetime import datetime, timezone
 
 # ============================================================
@@ -42,6 +43,10 @@ MAX_TOPICS = 30
 RESULTS_PER_TOPIC = 15
 
 SEARCH_TIMEOUT = 90
+
+# Always run yt-dlp through the exact Python interpreter executing this script.
+# This avoids PATH/venv differences on Windows.
+YTDLP_COMMAND = [sys.executable, "-m", "yt_dlp"]
 
 
 # ============================================================
@@ -166,9 +171,7 @@ def youtube_search(query):
     )
 
     command = [
-
-        "yt-dlp",
-
+        *YTDLP_COMMAND,
         "--flat-playlist",
 
         "--dump-single-json",
@@ -241,13 +244,10 @@ def youtube_search(query):
         return []
 
     except FileNotFoundError:
-
         print()
-        print(
-            "ERROR: yt-dlp not found."
-        )
-
-        raise SystemExit
+        print("ERROR: Python could not start yt-dlp module.")
+        print("Install with: python -m pip install yt-dlp")
+        raise SystemExit(1)
 
     except Exception as error:
 
@@ -275,9 +275,7 @@ def get_video_details(video_id):
     )
 
     command = [
-
-        "yt-dlp",
-
+        *YTDLP_COMMAND,
         "--dump-json",
 
         "--skip-download",
@@ -320,8 +318,13 @@ def get_video_details(video_id):
             output
         )
 
-    except Exception:
+    except FileNotFoundError:
+        print()
+        print("ERROR: Python could not start yt-dlp module.")
+        print("Install with: python -m pip install yt-dlp")
+        raise SystemExit(1)
 
+    except Exception:
         return None
 
 
@@ -1002,6 +1005,28 @@ def analyze_topic(
 
 results = []
 
+# Preflight: fail before processing 30 topics if yt-dlp itself is unavailable.
+try:
+    check = subprocess.run(
+        [*YTDLP_COMMAND, "--version"],
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+        timeout=30,
+    )
+except FileNotFoundError:
+    print("ERROR: yt-dlp module is not installed for this Python interpreter.")
+    print("Install with: python -m pip install yt-dlp")
+    raise SystemExit(1)
+
+if check.returncode != 0:
+    print("ERROR: yt-dlp preflight failed.")
+    print(check.stderr.strip() or check.stdout.strip())
+    raise SystemExit(1)
+
+print("yt-dlp version:", check.stdout.strip())
+
 for index, topic in enumerate(
     topics,
     start=1
@@ -1074,6 +1099,20 @@ for index, topic in enumerate(
 
     print()
 
+
+# ============================================================
+# VALIDATION BEFORE SORT/SAVE
+# ============================================================
+
+total_sampled_videos = sum(item.get("videos_sampled", 0) for item in results)
+
+if not results or total_sampled_videos == 0:
+    print()
+    print("=" * 70)
+    print("ERROR: YouTube research produced no usable video metadata.")
+    print("Refusing to overwrite the previous competition database.")
+    print("=" * 70)
+    raise SystemExit(2)
 
 # ============================================================
 # SORT
