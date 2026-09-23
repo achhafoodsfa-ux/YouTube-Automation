@@ -1,5 +1,6 @@
 import os
 import json
+import os
 import re
 import requests
 import xml.etree.ElementTree as ET
@@ -69,48 +70,37 @@ TARGET_COUNTRY = channel[
 # SEARCH TOPICS
 # ============================================================
 
-SEARCH_TOPICS = [
+def build_search_topics(sub_niches):
+    templates = [
+        "{niche}",
+        "latest {niche}",
+        "new {niche} companies startups",
+        "{niche} funding business revenue",
+        "{niche} launches products breakthroughs",
+        "{niche} market adoption trends",
+    ]
+    queries = []
+    seen = set()
+    for niche in sub_niches:
+        niche = clean_title(niche)
+        for template in templates:
+            q = template.format(niche=niche)
+            key = q.lower()
+            if key not in seen:
+                seen.add(key)
+                queries.append(q)
+    for q in [
+        "AI technology business United States",
+        "AI industry trends United States",
+        "AI startup funding United States",
+        "future technology business trends",
+    ]:
+        if q.lower() not in seen:
+            seen.add(q.lower())
+            queries.append(q)
+    return queries[:60]
 
-    # AI Tools
-    "AI tools",
-    "new AI tools",
-    "AI software",
-
-    # AI Agents
-    "AI agents",
-    "AI agent companies",
-    "AI agent startups",
-
-    # AI Automation
-    "AI automation",
-    "AI automation business",
-
-    # AI Companies
-    "AI companies",
-    "AI startups",
-    "AI company launches",
-
-    # AI Business
-    "AI business",
-    "AI companies making money",
-    "AI business models",
-
-    # Future Technology
-    "future AI technology",
-    "AI technology breakthrough",
-    "future technology AI",
-
-    # Generative AI
-    "generative AI",
-    "AI models",
-    "new AI model",
-
-    # Robotics
-    "AI robotics",
-    "humanoid robots",
-    "robotics companies"
-
-]
+SEARCH_TOPICS = build_search_topics(SUB_NICHES)
 
 
 # ============================================================
