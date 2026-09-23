@@ -17,7 +17,10 @@ from typing import Any
 
 from google import genai
 
-from config_loader import CONFIG
+try:
+    from .config_loader import CONFIG
+except ImportError:
+    from config_loader import CONFIG
 
 class GeminiError(RuntimeError):
     """Raised when all configured Gemini calls fail."""
