@@ -84,7 +84,7 @@ def verification_passes(item: dict) -> tuple[bool, list[str]]:
     status = clean(verification.get("final_status")).upper()
 
     if not approved_status(status):
-        reasons.append(f"verification_status={status or \"MISSING\"}")
+        reasons.append(f"verification_status={status or 'MISSING'}")
 
     if gate.get("allowed") is not True:
         reasons.append("production_gate=BLOCKED")
