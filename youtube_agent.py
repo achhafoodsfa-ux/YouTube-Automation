@@ -123,11 +123,39 @@ def part_for_stage(stage_name: str) -> str:
     return "unknown"
 
 
+def web_verification_has_more_work() -> bool:
+    queue_path = PROJECT_ROOT / "research" / "verified_story_research" / "verified_story_research_queue.json"
+    cursor_path = PROJECT_ROOT / "research" / "web_fact_verification" / "verification_cursor.json"
+    selection_path = PROJECT_ROOT / "research" / "final_story_selection" / "final_story_selection.json"
+
+    selection = load_json_file(selection_path, {})
+    if selection.get("production_ready") is True:
+        return False
+
+    queue = load_json_file(queue_path, {}).get("research_queue", [])
+    if not isinstance(queue, list) or not queue:
+        return False
+
+    cursor = load_json_file(cursor_path, {"next_rank": 1})
+    try:
+        next_rank = int(cursor.get("next_rank", 1))
+    except (TypeError, ValueError):
+        next_rank = 1
+
+    return next_rank <= len(queue)
+
+
 def should_skip(stage_name: str, state: dict, forced_from: str | None) -> bool:
     if forced_from:
         ordered_names = [name for name, _, _ in STAGES]
         if stage_name in ordered_names:
             return ordered_names.index(stage_name) < ordered_names.index(forced_from)
+
+    if stage_name == "web_fact_verification_engine":
+        # This stage is intentionally resumable in batches. Do not mark it
+        # permanently complete until a story passes or the queue is exhausted.
+        return not web_verification_has_more_work()
+
     record = state.get("stages", {}).get(stage_name, {})
     return record.get("status") == "OK"
 
