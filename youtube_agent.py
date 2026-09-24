@@ -75,10 +75,38 @@ def load_json_file(path: Path, default):
 
 
 def load_stage_state() -> dict:
-    state = load_json_file(STATE_FILE, {"stages": {}})
-    if not isinstance(state, dict):
-        state = {"stages": {}}
-    state.setdefault("stages", {})
+    # First use the persistent checkpoint.
+    if STATE_FILE.exists():
+        state = load_json_file(STATE_FILE, {"stages": {}})
+        if not isinstance(state, dict):
+            state = {"stages": {}}
+        state.setdefault("stages", {})
+        return state
+
+    # Backward-compatible bootstrap from the last run before checkpoints
+    # were introduced. This prevents expensive research stages from running
+    # again after an interrupted/failed run.
+    legacy = load_json_file(RUN_LOG, {})
+    state = {"stages": {}}
+    for record in legacy.get("stages", []) if isinstance(legacy, dict) else []:
+        name = record.get("stage")
+        status = record.get("status")
+        if name and status == "OK":
+            state["stages"][name] = {
+                "stage": name,
+                "status": "OK",
+                "exit_code": record.get("exit_code", 0),
+                "expected_output": record.get("expected_output"),
+                "bootstrapped_from_last_run": True,
+            }
+        elif name:
+            state["stages"][name] = {
+                "stage": name,
+                "status": status or "UNKNOWN",
+                "exit_code": record.get("exit_code"),
+            }
+
+    save_stage_state(state)
     return state
 
 
