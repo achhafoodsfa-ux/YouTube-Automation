@@ -422,7 +422,15 @@ def main():
     if not INPUT_FILE.exists():
         print("ERROR: Verification queue missing:", INPUT_FILE)
         return 1
-    if not requests.get(OLLAMA_URL.replace("/api/generate", "/api/tags"), timeout=10).ok:
+    try:
+        ollama_online = requests.get(
+            OLLAMA_URL.replace("/api/generate", "/api/tags"),
+            timeout=10,
+        ).ok
+    except Exception:
+        ollama_online = False
+
+    if not ollama_online:
         print("WARNING: Ollama is not reachable; deterministic fallback will be used.")
 
     queue = load_json(INPUT_FILE, {}).get("research_queue", [])
