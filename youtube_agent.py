@@ -44,19 +44,96 @@ STAGES = [
     ("topic_memory_reserver", PROJECT_ROOT / "agent" / "topic_memory_reserver.py", PROJECT_ROOT / "research" / "topic_memory" / "topic_memory.json"),
 ]
 
-def run_stage(name: str, script: Path, expected_output: Path) -> dict:
+PARTS = {
+    "research": {
+        "channel_manager",
+        "topic_signal_collector",
+        "topic_memory_engine",
+        "youtube_competition_engine",
+    },
+    "verification": {
+        "source_verification_engine_v2",
+        "verified_story_research_engine",
+        "web_fact_verification_engine",
+        "final_story_selection_engine",
+        "topic_memory_reserver",
+    },
+    "production": set(),
+    "publish": set(),
+}
+
+STATE_FILE = LOG_DIR / "agent_stage_state.json"
+
+
+def load_json_file(path: Path, default):
+    if not path.exists():
+        return default
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return default
+
+
+def load_stage_state() -> dict:
+    state = load_json_file(STATE_FILE, {"stages": {}})
+    if not isinstance(state, dict):
+        state = {"stages": {}}
+    state.setdefault("stages", {})
+    return state
+
+
+def save_stage_state(state: dict) -> None:
+    LOG_DIR.mkdir(parents=True, exist_ok=True)
+    state["updated_at"] = datetime.now(timezone.utc).isoformat()
+    STATE_FILE.write_text(json.dumps(state, indent=4, ensure_ascii=False), encoding="utf-8")
+
+
+def part_for_stage(stage_name: str) -> str:
+    for part, stages in PARTS.items():
+        if stage_name in stages:
+            return part
+    return "unknown"
+
+
+def should_skip(stage_name: str, state: dict, forced_from: str | None) -> bool:
+    if forced_from:
+        ordered_names = [name for name, _, _ in STAGES]
+        if stage_name in ordered_names:
+            return ordered_names.index(stage_name) < ordered_names.index(forced_from)
+    record = state.get("stages", {}).get(stage_name, {})
+    return record.get("status") == "OK"
+
+
+def run_stage(name: str, script: Path, expected_output: Path, state: dict, forced_from: str | None = None) -> dict:
+    if should_skip(name, state, forced_from):
+        print()
+        print("=" * 72)
+        print(f"STAGE: {name}")
+        print("=" * 72)
+        print("STATUS: SKIPPED — already completed.")
+        print(f"Part: {part_for_stage(name)}")
+        return {
+            "stage": name,
+            "status": "SKIPPED",
+            "exit_code": 0,
+            "expected_output": str(expected_output),
+            "reason": "Previously completed checkpoint."
+        }
+
     print()
     print("=" * 72)
     print(f"STAGE: {name}")
     print("=" * 72)
+    print(f"Part: {part_for_stage(name)}")
     print(f"Script: {script}")
 
     if not script.exists():
-        return {"stage": name, "status": "MISSING", "exit_code": None}
+        record = {"stage": name, "status": "MISSING", "exit_code": None}
+        state["stages"][name] = record
+        save_stage_state(state)
+        return record
 
     started_at = datetime.now(timezone.utc)
-    previous_mtime = expected_output.stat().st_mtime if expected_output.exists() else None
-
     result = subprocess.run(
         [PYTHON_EXECUTABLE, str(script)],
         cwd=PROJECT_ROOT,
@@ -65,32 +142,39 @@ def run_stage(name: str, script: Path, expected_output: Path) -> dict:
     )
 
     if result.returncode != 0:
-        return {"stage": name, "status": "FAILED", "exit_code": result.returncode}
+        record = {
+            "stage": name,
+            "status": "FAILED",
+            "exit_code": result.returncode,
+            "started_at": started_at.isoformat(),
+        }
+        state["stages"][name] = record
+        save_stage_state(state)
+        return record
 
     if not expected_output.exists():
-        return {
+        record = {
             "stage": name,
             "status": "FAILED_NO_OUTPUT",
             "exit_code": result.returncode,
             "expected_output": str(expected_output),
+            "started_at": started_at.isoformat(),
         }
+        state["stages"][name] = record
+        save_stage_state(state)
+        return record
 
-    current_mtime = expected_output.stat().st_mtime
-    if previous_mtime is not None and current_mtime <= previous_mtime:
-        return {
-            "stage": name,
-            "status": "FAILED_STALE_OUTPUT",
-            "exit_code": result.returncode,
-            "expected_output": str(expected_output),
-        }
-
-    return {
+    record = {
         "stage": name,
         "status": "OK",
         "exit_code": result.returncode,
         "expected_output": str(expected_output),
-        "started_at": started_at.isoformat(),
+        "completed_at": datetime.now(timezone.utc).isoformat(),
     }
+    state["stages"][name] = record
+    save_stage_state(state)
+    return record
+
 
 def save_run_log(records: list[dict], final_status: str) -> None:
     LOG_DIR.mkdir(parents=True, exist_ok=True)
@@ -101,19 +185,67 @@ def save_run_log(records: list[dict], final_status: str) -> None:
     }
     RUN_LOG.write_text(json.dumps(payload, indent=4, ensure_ascii=False), encoding="utf-8")
 
+
+def parse_args():
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Resumable YouTube Automation Agent")
+    parser.add_argument(
+        "--part",
+        choices=["research", "verification", "production", "publish", "all"],
+        default="all",
+        help="Run only one pipeline part; completed stages are skipped."
+    )
+    parser.add_argument(
+        "--rerun-from",
+        choices=[name for name, _, _ in STAGES],
+        default=None,
+        help="Explicitly rerun from this stage onward. Use only when a stage implementation/input needs refreshing."
+    )
+    parser.add_argument(
+        "--reset",
+        action="store_true",
+        help="Clear all local stage checkpoints before running."
+    )
+    return parser.parse_args()
+
+
 def main() -> int:
+    args = parse_args()
+
     print("=" * 72)
-    print("YOUTUBE AUTOMATION AGENT — GATED PIPELINE V1")
+    print("YOUTUBE AUTOMATION AGENT — RESUMABLE GATED PIPELINE V2")
     print("=" * 72)
     print("Channel: AI & Future Technology")
     print("Market: United States")
     print("Mode: Evidence-first / verification-gated")
     print(f"Python: {PYTHON_EXECUTABLE}")
+    print(f"Requested part: {args.part}")
+
+    if args.reset:
+        state = {"stages": {}}
+        save_stage_state(state)
+        print("Checkpoint reset: all stages are eligible to run.")
+    else:
+        state = load_stage_state()
+
+    if args.part == "all":
+        allowed = None
+    else:
+        allowed = PARTS[args.part]
 
     records = []
-
     for name, script, expected_output in STAGES:
-        record = run_stage(name, script, expected_output)
+        if allowed is not None and name not in allowed:
+            continue
+
+        record = run_stage(
+            name,
+            script,
+            expected_output,
+            state,
+            forced_from=args.rerun_from,
+        )
         records.append(record)
 
         if record["status"] == "MISSING":
@@ -121,27 +253,28 @@ def main() -> int:
             save_run_log(records, "BLOCKED")
             return 1
 
-        if name == "final_story_selection_engine" and record["exit_code"] == 2:
+        if name == "final_story_selection_engine" and record["exit_code"] == 2 and record["status"] != "SKIPPED":
             print()
             print("SAFE STOP: No story passed the production verification gate.")
             print("Nothing downstream was generated.")
             save_run_log(records, "VERIFICATION_BLOCKED")
             return 2
 
-        if record["status"] != "OK":
+        if record["status"] not in {"OK", "SKIPPED"}:
             print()
             print(f"STOP: required stage failed: {name}")
             save_run_log(records, "FAILED")
             return int(record["exit_code"] or 1)
 
-    save_run_log(records, "RESEARCH_GATE_COMPLETE")
+    save_run_log(records, "COMPLETE")
     print()
     print("=" * 72)
-    print("RESEARCH PIPELINE COMPLETE")
+    print("REQUESTED PIPELINE PART COMPLETE")
     print("=" * 72)
-    print("The video-production stages are intentionally not called until a story is verified.")
+    print(f"Checkpoint file: {STATE_FILE}")
     print(f"Run log: {RUN_LOG}")
     return 0
+
 
 if __name__ == "__main__":
     raise SystemExit(main())
