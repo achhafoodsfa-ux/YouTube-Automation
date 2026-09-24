@@ -6,8 +6,6 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
-from google import genai
-
 try:
     from .config_loader import CONFIG
 except ImportError:
@@ -261,6 +259,13 @@ def build_dossier(item, result):
     }
 
 def main():
+    try:
+        from google import genai
+    except ImportError:
+        print("ERROR: google-genai is not installed in this project virtual environment.")
+        print(r'Install once with: .\\.venv\\Scripts\\python.exe -m pip install -U google-genai')
+        return 1
+
     print("=" * 72)
     print("WEB FACT VERIFICATION ENGINE v2.0 — LIVE GOOGLE SEARCH")
     print("=" * 72)
