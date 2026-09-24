@@ -5,8 +5,9 @@ import os
 import re
 import time
 from datetime import datetime, timezone
+from html import unescape
 from pathlib import Path
-from urllib.parse import quote, urlparse
+from urllib.parse import parse_qs, quote, unquote, urlparse
 
 import feedparser
 import requests
@@ -31,8 +32,9 @@ OLLAMA_MODEL = os.environ.get("OLLAMA_MODEL", CONFIG["ai"].get("local_model", "l
 OLLAMA_TIMEOUT = int(os.environ.get("OLLAMA_TIMEOUT", "180"))
 
 BATCH_SIZE = 5
-MAX_SEARCH_QUERIES_PER_STORY = 5
-MAX_SOURCES_PER_STORY = 6
+MAX_SEARCH_QUERIES_PER_STORY = 6
+MAX_RESULTS_PER_QUERY = 6
+MAX_SOURCES_PER_STORY = 8
 PAGE_TIMEOUT = 15
 
 SEARCH_ENGINE_DOMAINS = {
@@ -85,7 +87,7 @@ def relevant_tokens(text):
     stop = {
         "the","and","for","with","from","that","this","are","was","were","has","have",
         "into","about","after","new","how","why","what","you","your","its","will",
-        "can","more","than","over","their","they","says","said","this","business",
+        "can","more","than","over","their","they","says","said","business",
         "company","companies","startup","startups"
     }
     return {
@@ -93,66 +95,49 @@ def relevant_tokens(text):
         if len(token) >= 4 and token not in stop
     }
 
-def resolve_url(url):
+def decode_search_url(url):
+    url = unescape(clean(url))
+    if url.startswith("//"):
+        url = "https:" + url
+    parsed = urlparse(url)
+    if "duckduckgo.com" in parsed.netloc and parsed.path.startswith("/l/"):
+        params = parse_qs(parsed.query)
+        uddg = params.get("uddg", [""])[0]
+        if uddg:
+            return unquote(uddg)
+    return url
+
+def search_duckduckgo(query):
+    endpoint = "https://html.duckduckgo.com/html/"
     try:
         response = requests.get(
-            url,
+            endpoint,
+            params={"q": query},
             headers={"User-Agent": "Mozilla/5.0"},
             timeout=PAGE_TIMEOUT,
-            allow_redirects=True,
         )
-        final_url = response.url or url
-        if "google.com" in domain(final_url) and "news" in final_url:
-            return ""
-        return final_url
-    except Exception:
-        return ""
-
-def fetch_page(url):
-    try:
-        response = requests.get(
-            url,
-            headers={"User-Agent": "Mozilla/5.0"},
-            timeout=PAGE_TIMEOUT,
-            allow_redirects=True,
-        )
-        if response.status_code >= 400:
-            return None
-
+        response.raise_for_status()
         soup = BeautifulSoup(response.text, "html.parser")
+        results = []
+        for anchor in soup.select("a.result__a")[:MAX_RESULTS_PER_QUERY]:
+            href = decode_search_url(anchor.get("href", ""))
+            title = clean(anchor.get_text(" ", strip=True))
+            parent = anchor.find_parent("div", class_="result")
+            snippet_node = parent.select_one(".result__snippet") if parent else None
+            snippet = clean(snippet_node.get_text(" ", strip=True)) if snippet_node else ""
+            if href and title:
+                results.append({
+                    "url": href,
+                    "title": title,
+                    "snippet": snippet,
+                    "search_engine": "DuckDuckGo",
+                })
+        return results
+    except Exception as exc:
+        print(f"  DuckDuckGo search failed: {exc}")
+        return []
 
-        canonical = soup.find("link", rel="canonical")
-        canonical_url = clean(canonical.get("href")) if canonical else response.url
-
-        title = ""
-        og_title = soup.find("meta", property="og:title")
-        if og_title:
-            title = clean(og_title.get("content"))
-        if not title and soup.title:
-            title = clean(soup.title.get_text(" ", strip=True))
-
-        article = soup.find("article")
-        root = article if article else soup
-        paragraphs = [
-            clean(p.get_text(" ", strip=True))
-            for p in root.find_all("p")
-        ]
-        text_parts = [x for x in paragraphs if len(x) >= 35]
-        text = " ".join(text_parts[:80])
-
-        if len(text) < 300:
-            text = clean(root.get_text(" ", strip=True))
-
-        return {
-            "url": canonical_url or response.url,
-            "domain": domain(canonical_url or response.url),
-            "title": title,
-            "text": text[:12000],
-        }
-    except Exception:
-        return None
-
-def google_news(query):
+def google_news_search(query):
     url = (
         "https://news.google.com/rss/search?"
         f"q={quote(query)}&hl=en-US&gl=US&ceid=US:en"
@@ -165,30 +150,132 @@ def google_news(query):
         )
         response.raise_for_status()
         feed = feedparser.parse(response.content)
-        return feed.entries
-    except Exception:
+        results = []
+        for entry in feed.entries[:MAX_RESULTS_PER_QUERY]:
+            results.append({
+                "url": clean(getattr(entry, "link", "")),
+                "title": clean(getattr(entry, "title", "")),
+                "snippet": clean(getattr(entry, "summary", "")),
+                "search_engine": "Google News RSS",
+            })
+        return results
+    except Exception as exc:
+        print(f"  Google News search failed: {exc}")
         return []
+
+def resolve_url(url):
+    url = decode_search_url(url)
+    if not url:
+        return ""
+    # Direct links returned by DDG are already publisher URLs.
+    if domain(url) not in SEARCH_ENGINE_DOMAINS:
+        return url.split("#")[0]
+    try:
+        response = requests.get(
+            url,
+            headers={"User-Agent": "Mozilla/5.0"},
+            timeout=PAGE_TIMEOUT,
+            allow_redirects=True,
+        )
+        final_url = decode_search_url(response.url or url)
+        if domain(final_url) in SEARCH_ENGINE_DOMAINS:
+            return ""
+        return final_url.split("#")[0]
+    except Exception:
+        return ""
+
+def fetch_page(url, fallback_title="", fallback_snippet=""):
+    try:
+        response = requests.get(
+            url,
+            headers={
+                "User-Agent": (
+                    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                    "AppleWebKit/537.36 Chrome/153 Safari/537.36"
+                )
+            },
+            timeout=PAGE_TIMEOUT,
+            allow_redirects=True,
+        )
+        final_url = response.url or url
+        status = response.status_code
+
+        soup = BeautifulSoup(response.text or "", "html.parser")
+
+        canonical = soup.find("link", rel="canonical")
+        canonical_url = clean(canonical.get("href")) if canonical else final_url
+
+        title = ""
+        og_title = soup.find("meta", property="og:title")
+        if og_title:
+            title = clean(og_title.get("content"))
+        if not title and soup.title:
+            title = clean(soup.title.get_text(" ", strip=True))
+        title = title or fallback_title
+
+        description = ""
+        meta_desc = soup.find("meta", attrs={"name": "description"})
+        if meta_desc:
+            description = clean(meta_desc.get("content"))
+
+        article = soup.find("article")
+        root = article if article else soup
+        paragraphs = [
+            clean(p.get_text(" ", strip=True))
+            for p in root.find_all("p")
+        ]
+        text_parts = [x for x in paragraphs if len(x) >= 35]
+        text = " ".join(text_parts[:100])
+
+        if len(text) < 300:
+            text = " ".join(x for x in [description, fallback_snippet] if x)
+
+        if len(text) < 120 and status >= 400:
+            return None
+
+        return {
+            "url": canonical_url or final_url,
+            "domain": domain(canonical_url or final_url),
+            "title": title,
+            "text": text[:14000],
+            "access": "page" if len(text) >= 300 else "search_snippet",
+            "status_code": status,
+        }
+    except Exception:
+        if fallback_title or fallback_snippet:
+            return {
+                "url": url,
+                "domain": domain(url),
+                "title": fallback_title,
+                "text": fallback_snippet[:4000],
+                "access": "search_snippet",
+                "status_code": 0,
+            }
+        return None
 
 def build_queries(item):
     title = clean((item.get("story") or {}).get("normalized_title"))
     entities = item.get("entities") or []
     existing = item.get("search_plan", {}).get("queries") or []
+
     queries = []
-    for value in existing:
-        if value and value not in queries:
-            queries.append(value)
-    for value in [
+    candidates = list(existing) + [
         f'"{title}"',
         f'"{title}" Reuters',
         f'"{title}" official',
         f'"{title}" Bloomberg',
-    ]:
-        if value and value not in queries:
-            queries.append(value)
-    if entities:
-        value = f'"{entities[0]}" "{title}"'
-        if value not in queries:
-            queries.append(value)
+    ]
+
+    for entity in entities[:2]:
+        candidates.append(f'"{entity}" "{title}"')
+
+    seen = set()
+    for query in candidates:
+        query = clean(query)
+        if query and query.lower() not in seen:
+            seen.add(query.lower())
+            queries.append(query)
+
     return queries[:MAX_SEARCH_QUERIES_PER_STORY]
 
 def official_domains_for_entities(entities):
@@ -203,72 +290,90 @@ def official_domains_for_entities(entities):
 def classify_role(source_domain, source_title, entities):
     if source_domain in SEARCH_ENGINE_DOMAINS:
         return "SEARCH"
+
     if source_domain in TRUSTED_INDEPENDENT or any(
-        source_domain == d or source_domain.endswith("." + d)
-        for d in TRUSTED_INDEPENDENT
+        source_domain.endswith("." + d) for d in TRUSTED_INDEPENDENT
     ):
         return "INDEPENDENT"
+
     official = official_domains_for_entities(entities)
     if source_domain in official or any(source_domain.endswith("." + d) for d in official):
         return "PRIMARY"
-    entity_text = " ".join(map(str, entities)).lower()
-    source_text = f"{source_domain} {source_title}".lower()
-    if entity_text and any(part for part in re.findall(r"[a-z0-9]+", entity_text) if len(part) >= 5 and part in source_text):
-        return "POTENTIAL_PRIMARY"
+
     return "OTHER"
 
 def collect_sources(item):
-    entities = item.get("entities") or []
-    title = clean((item.get("story") or {}).get("normalized_title"))
+    entities = item.get("entities") or {}
+    if not isinstance(entities, list):
+        entities = []
+
+    queries = build_queries(item)
     candidates = {}
-    for query in build_queries(item):
+    title = clean((item.get("story") or {}).get("normalized_title"))
+
+    # Prefer direct web-search results because Google News RSS commonly
+    # returns news.google.com wrapper URLs that cannot always be resolved
+    # from a local HTTP client.
+    for query in queries:
         print(f"  Search: {query[:110]}")
-        entries = google_news(query)
-        for entry in entries[:8]:
-            raw_url = clean(getattr(entry, "link", ""))
-            if not raw_url:
+        results = search_duckduckgo(query)
+
+        # Supplement with Google News RSS, but never depend on it alone.
+        if len(results) < 3:
+            results.extend(google_news_search(query)[:3])
+
+        for result in results:
+            raw_url = clean(result.get("url"))
+            resolved = resolve_url(raw_url)
+            if not resolved:
                 continue
-            final_url = resolve_url(raw_url)
-            if not final_url:
-                continue
-            d = domain(final_url)
+
+            d = domain(resolved)
             if not d or d in SEARCH_ENGINE_DOMAINS:
                 continue
-            key = final_url.split("?")[0]
+
+            key = resolved.split("?")[0].rstrip("/")
             if key in candidates:
                 continue
-            source_title = clean(getattr(entry, "title", "")) or title
-            page = fetch_page(final_url)
-            if not page or len(page.get("text", "")) < 300:
+
+            page = fetch_page(
+                resolved,
+                fallback_title=clean(result.get("title")) or title,
+                fallback_snippet=clean(result.get("snippet")),
+            )
+            if not page:
                 continue
-            candidates[key] = {
-                "url": page["url"],
-                "source_domain": page["domain"],
-                "title": page["title"] or source_title,
-                "published": clean(getattr(entry, "published", "")),
-                "text": page["text"],
-            }
+
+            page["search_query"] = query
+            candidates[key] = page
+
             if len(candidates) >= MAX_SOURCES_PER_STORY:
                 return list(candidates.values())
+
+        time.sleep(0.4)
+
     return list(candidates.values())
 
 def compact_sources(sources):
-    rows = []
-    for index, source in enumerate(sources, 1):
-        rows.append({
+    return [
+        {
             "id": index,
-            "domain": source["source_domain"],
+            "domain": source["domain"],
             "title": source["title"],
             "url": source["url"],
-            "text": source["text"][:3500],
-        })
-    return rows
+            "access": source.get("access", "page"),
+            "text": source["text"][:4500],
+        }
+        for index, source in enumerate(sources, 1)
+    ]
 
 def ollama_verify(item, sources):
     title = clean((item.get("story") or {}).get("normalized_title"))
     event_types = item.get("event_types") or []
-    prompt = f"""You are a strict fact-checker. Use ONLY the source excerpts supplied below.
-Do not use outside knowledge. Do not invent facts or URLs.
+
+    prompt = f"""You are a strict fact-checker for a US-focused AI & Future Technology channel.
+
+Use ONLY the source excerpts supplied below. Do not use outside knowledge. Do not invent URLs.
 
 STORY:
 {title}
@@ -287,7 +392,7 @@ Return JSON only:
   "source_independence_checked": true,
   "contradictions_checked": true,
   "financial_claims_verified": true,
-  "verified_facts": ["fact supported by at least two sources"],
+  "verified_facts": ["fact supported by at least two independent source excerpts"],
   "financial_facts": [],
   "date_facts": [],
   "contradictions": [],
@@ -297,10 +402,12 @@ Return JSON only:
 
 Rules:
 - Be conservative.
-- A fact must be supported by the supplied excerpts.
-- Put conflicting figures/dates/descriptions in contradictions.
+- A fact must be directly supported by the supplied excerpts.
+- Prefer facts confirmed by multiple independent domains.
+- Put conflicting figures, dates, or descriptions in contradictions.
 - If evidence is insufficient, set the relevant boolean to false.
-- Do not mark PASS/FAIL; the program handles the final gate.
+- Search-result snippets are weaker than full article text.
+- Do not mark PASS/FAIL; the program applies the gate.
 """
 
     payload = {
@@ -313,94 +420,94 @@ Rules:
             "num_ctx": 8192,
         },
     }
-    response = requests.post(OLLAMA_URL, json=payload, timeout=OLLAMA_TIMEOUT)
+
+    response = requests.post(
+        OLLAMA_URL,
+        json=payload,
+        timeout=OLLAMA_TIMEOUT,
+    )
     response.raise_for_status()
     raw = response.json().get("response", "")
     return json.loads(raw)
 
-def fallback_verification(title, sources, roles):
-    tokens = relevant_tokens(title)
-    relevant = []
-    for source in sources:
-        stokens = relevant_tokens(source["title"] + " " + source["text"][:5000])
-        overlap = len(tokens & stokens)
-        if overlap >= 3:
-            relevant.append(source)
-    unique_domains = {s["source_domain"] for s in relevant}
+def deterministic_review(item, sources):
+    title_tokens = relevant_tokens((item.get("story") or {}).get("normalized_title", ""))
+    scored = []
 
+    for source in sources:
+        source_tokens = relevant_tokens(
+            source.get("title", "") + " " + source.get("text", "")[:5000]
+        )
+        overlap = len(title_tokens & source_tokens)
+        if overlap >= 3:
+            scored.append(source)
+
+    domains = {s["domain"] for s in scored}
     return {
-        "central_claim_verified": len(relevant) >= 3,
-        "dates_verified": len(relevant) >= 2,
-        "headline_accuracy_checked": len(relevant) >= 3,
-        "source_independence_checked": len(unique_domains) >= 3,
+        "central_claim_verified": False,
+        "dates_verified": False,
+        "headline_accuracy_checked": False,
+        "source_independence_checked": len(domains) >= 2,
         "contradictions_checked": True,
-        "financial_claims_verified": True,
+        "financial_claims_verified": False,
         "verified_facts": [],
         "financial_facts": [],
         "date_facts": [],
         "contradictions": [],
         "recommended_angle": "",
-        "confidence": 30 if len(relevant) >= 3 else 0,
+        "confidence": 10 if len(scored) >= 2 else 0,
     }
 
 def verify_story(item, sources):
     entities = item.get("entities") or []
     roles = [
-        {**source, "role": classify_role(source["source_domain"], source["title"], entities)}
+        {**source, "role": classify_role(source["domain"], source["title"], entities)}
         for source in sources
     ]
 
     primary = [s for s in roles if s["role"] == "PRIMARY"]
     independent = [s for s in roles if s["role"] == "INDEPENDENT"]
-    domains = {s["source_domain"] for s in roles if s["role"] in {"PRIMARY", "INDEPENDENT"}}
+    usable_independent_domains = {s["domain"] for s in independent}
 
-    if len(roles) < 3:
-        result = fallback_verification(
-            (item.get("story") or {}).get("normalized_title", ""),
-            roles,
-            roles,
-        )
-        ollama_error = "Too few usable source pages."
-    else:
+    if len(roles) >= 3:
         try:
-            result = ollama_verify(item, roles)
-            ollama_error = ""
+            review = ollama_verify(item, roles)
+            verifier_error = ""
         except Exception as exc:
             print(f"  Local Ollama verification unavailable: {exc}")
-            result = fallback_verification(
-                (item.get("story") or {}).get("normalized_title", ""),
-                roles,
-                roles,
-            )
-            ollama_error = str(exc)
+            review = deterministic_review(item, roles)
+            verifier_error = str(exc)
+    else:
+        review = deterministic_review(item, roles)
+        verifier_error = "Too few usable source pages."
 
-    facts = [clean(x) for x in result.get("verified_facts", []) if clean(x)]
-    contradictions = [clean(x) for x in result.get("contradictions", []) if clean(x)]
+    facts = [clean(x) for x in review.get("verified_facts", []) if clean(x)]
+    contradictions = [clean(x) for x in review.get("contradictions", []) if clean(x)]
 
-    # Conservative gate: evidence sources + source diversity + factual review.
     gate_ok = (
         len(primary) >= int(CONFIG["verification"]["minimum_primary_sources"])
         and len(independent) >= int(CONFIG["verification"]["minimum_independent_sources"])
-        and len(domains) >= int(CONFIG["verification"]["minimum_unique_independent_domains"])
+        and len(usable_independent_domains) >= int(CONFIG["verification"]["minimum_unique_independent_domains"])
         and len(facts) >= 2
-        and result.get("central_claim_verified") is True
-        and result.get("dates_verified") is True
-        and result.get("headline_accuracy_checked") is True
-        and result.get("source_independence_checked") is True
-        and result.get("contradictions_checked") is True
+        and review.get("central_claim_verified") is True
+        and review.get("dates_verified") is True
+        and review.get("headline_accuracy_checked") is True
+        and review.get("source_independence_checked") is True
+        and review.get("contradictions_checked") is True
         and not contradictions
     )
 
-    return roles, result, gate_ok, ollama_error
+    return roles, review, gate_ok, verifier_error
 
 def load_or_create_database():
     if OUTPUT_JSON.exists():
         data = load_json(OUTPUT_JSON, {})
         if isinstance(data, dict) and isinstance(data.get("stories"), list):
             return data
+
     return {
         "generated_at": datetime.now(timezone.utc).isoformat(),
-        "engine": "Free Web Fact Verification Engine v3.0",
+        "engine": "Free Web Fact Verification Engine v4.0",
         "channel": {
             "name": CONFIG["channel"]["primary_niche"],
             "target_market": CONFIG["channel"]["primary_market"],
@@ -414,24 +521,27 @@ def load_or_create_database():
         "stories": [],
     }
 
+def ollama_is_online():
+    try:
+        response = requests.get(
+            OLLAMA_URL.replace("/api/generate", "/api/tags"),
+            timeout=10,
+        )
+        return response.ok
+    except Exception:
+        return False
+
 def main():
     print("=" * 72)
-    print("WEB FACT VERIFICATION ENGINE v3.0 — FREE WEB + LOCAL OLLAMA")
+    print("WEB FACT VERIFICATION ENGINE v4.0 — FREE WEB + LOCAL OLLAMA")
     print("=" * 72)
 
     if not INPUT_FILE.exists():
         print("ERROR: Verification queue missing:", INPUT_FILE)
         return 1
-    try:
-        ollama_online = requests.get(
-            OLLAMA_URL.replace("/api/generate", "/api/tags"),
-            timeout=10,
-        ).ok
-    except Exception:
-        ollama_online = False
 
-    if not ollama_online:
-        print("WARNING: Ollama is not reachable; deterministic fallback will be used.")
+    if not ollama_is_online():
+        print("WARNING: Ollama is not reachable. Stories will remain unverified.")
 
     queue = load_json(INPUT_FILE, {}).get("research_queue", [])
     if not queue:
@@ -439,24 +549,29 @@ def main():
         return 1
 
     database = load_or_create_database()
-    existing_ids = {x.get("research_id") for x in database.get("stories", [])}
-
     cursor_data = load_json(CURSOR_FILE, {"next_rank": 1})
-    next_rank = int(cursor_data.get("next_rank", 1))
+
+    try:
+        next_rank = int(cursor_data.get("next_rank", 1))
+    except (TypeError, ValueError):
+        next_rank = 1
 
     ordered = sorted(
         queue,
         key=lambda x: int(x.get("verification_rank", 9999))
     )
-    pending = [x for x in ordered if int(x.get("verification_rank", 9999)) >= next_rank]
+    pending = [
+        x for x in ordered
+        if int(x.get("verification_rank", 9999)) >= next_rank
+    ]
     batch = pending[:BATCH_SIZE]
 
     if not batch:
-        print("All queued stories have already been checked in previous batches.")
-        print("Delete verification_cursor.json only when you intentionally want to restart verification.")
+        print("All queued stories have already been checked.")
+        print("Delete verification_cursor.json only if you intentionally want to restart verification.")
         return 0
 
-    for index, item in enumerate(batch, 1):
+    for item in batch:
         rank = int(item.get("verification_rank", next_rank))
         title = clean((item.get("story") or {}).get("normalized_title"))
         print(f"[{rank:02d}] Verifying: {title[:95]}")
@@ -495,8 +610,8 @@ def main():
                 "contradictions_checked": bool(review.get("contradictions_checked")),
                 "headline_accuracy_checked": bool(review.get("headline_accuracy_checked")),
                 "source_independence_checked": bool(review.get("source_independence_checked")),
-                "entity_verified": True if item.get("entities") else bool(review.get("central_claim_verified")),
-                "entities_verified": True if item.get("entities") else bool(review.get("central_claim_verified")),
+                "entity_verified": bool(review.get("central_claim_verified")),
+                "entities_verified": bool(review.get("central_claim_verified")),
                 "final_confidence": review.get("confidence"),
                 "final_status": "VERIFIED" if gate_ok else "FAILED_WEB_VERIFICATION",
                 "verification_angle": review.get("recommended_angle", ""),
@@ -508,19 +623,26 @@ def main():
             },
         }
 
-        # Replace the same research_id if this story is rechecked.
-        database["stories"] = [x for x in database["stories"] if x.get("research_id") != record["research_id"]]
+        database["stories"] = [
+            x for x in database["stories"]
+            if x.get("research_id") != record["research_id"]
+        ]
         database["stories"].append(record)
+
         print("  Result:", record["verification"]["final_status"])
-        print("  Primary:", len(record["evidence"]["primary_sources"]), "| Independent:", len(record["evidence"]["independent_sources"]))
+        print(
+            "  Primary:", len(record["evidence"]["primary_sources"]),
+            "| Independent:", len(record["evidence"]["independent_sources"]),
+        )
         if verifier_error:
-            print("  Note:", verifier_error[:180])
+            print("  Note:", verifier_error[:220])
 
     database["stories"].sort(key=lambda x: int(x.get("verification_rank", 9999)))
     database["generated_at"] = datetime.now(timezone.utc).isoformat()
     database["total_stories"] = len(database["stories"])
     database["verified_stories"] = sum(
-        1 for x in database["stories"] if x.get("verification", {}).get("final_status") == "VERIFIED"
+        1 for x in database["stories"]
+        if x.get("verification", {}).get("final_status") == "VERIFIED"
     )
     save_json(OUTPUT_JSON, database)
 
@@ -544,9 +666,14 @@ def main():
     for record in database["stories"]:
         v = record.get("verification", {})
         report_lines.append(
-            f"{record.get('verification_rank')} | {v.get('final_status')} | {record.get('story', {}).get('normalized_title', '')}"
+            f"{record.get('verification_rank')} | {v.get('final_status')} | "
+            f"{record.get('story', {}).get('normalized_title', '')}"
         )
-    OUTPUT_REPORT.write_text("\n".join(report_lines) + "\n", encoding="utf-8")
+
+    OUTPUT_REPORT.write_text(
+        "\n".join(report_lines) + "\n",
+        encoding="utf-8",
+    )
 
     print("Saved:", OUTPUT_JSON)
     print("Next verification rank:", last_rank + 1)
