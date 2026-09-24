@@ -3,6 +3,8 @@ from __future__ import annotations
 import json
 import os
 from datetime import datetime, timezone
+
+from dotenv import load_dotenv
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -259,6 +261,7 @@ def build_dossier(item, result):
     }
 
 def main():
+    load_dotenv(Path(".env"))
     try:
         from google import genai
     except ImportError:
