@@ -15,6 +15,11 @@ from bs4 import BeautifulSoup
 from dotenv import load_dotenv
 
 try:
+    from duckduckgo_search import DDGS
+except ImportError:
+    DDGS = None
+
+try:
     from .config_loader import CONFIG
 except ImportError:
     from config_loader import CONFIG
@@ -45,7 +50,9 @@ SEARCH_ENGINE_DOMAINS = {
 TRUSTED_INDEPENDENT = {
     "reuters.com", "apnews.com", "bloomberg.com", "cnbc.com",
     "ft.com", "wsj.com", "techcrunch.com", "theverge.com",
-    "wired.com", "nytimes.com", "bbc.com", "forbes.com", "fortune.com"
+    "wired.com", "nytimes.com", "bbc.com", "forbes.com", "fortune.com",
+    "fastcompany.com", "businessinsider.com", "venturebeat.com",
+    "siliconangle.com", "entrepreneur.com", "inc.com", "axios.com"
 }
 
 OFFICIAL_DOMAINS = {
@@ -108,6 +115,43 @@ def decode_search_url(url):
     return url
 
 def search_duckduckgo(query):
+    results = []
+
+    # Preferred: maintained DuckDuckGo Python client, which returns direct
+    # publisher URLs instead of HTML redirect wrappers.
+    if DDGS is not None:
+        try:
+            with DDGS() as ddgs:
+                try:
+                    rows = ddgs.text(
+                        query,
+                        region="us-en",
+                        safesearch="moderate",
+                        max_results=MAX_RESULTS_PER_QUERY,
+                    )
+                except TypeError:
+                    rows = ddgs.text(
+                        query,
+                        region="us-en",
+                        max_results=MAX_RESULTS_PER_QUERY,
+                    )
+                for row in rows or []:
+                    href = clean(row.get("href") or row.get("url"))
+                    title = clean(row.get("title"))
+                    snippet = clean(row.get("body") or row.get("snippet"))
+                    if href and title:
+                        results.append({
+                            "url": href,
+                            "title": title,
+                            "snippet": snippet,
+                            "search_engine": "DuckDuckGo",
+                        })
+                if results:
+                    return results
+        except Exception as exc:
+            print(f"  DuckDuckGo client failed: {exc}")
+
+    # Fallback to the HTML endpoint.
     endpoint = "https://html.duckduckgo.com/html/"
     try:
         response = requests.get(
@@ -118,7 +162,6 @@ def search_duckduckgo(query):
         )
         response.raise_for_status()
         soup = BeautifulSoup(response.text, "html.parser")
-        results = []
         for anchor in soup.select("a.result__a")[:MAX_RESULTS_PER_QUERY]:
             href = decode_search_url(anchor.get("href", ""))
             title = clean(anchor.get_text(" ", strip=True))
@@ -130,12 +173,14 @@ def search_duckduckgo(query):
                     "url": href,
                     "title": title,
                     "snippet": snippet,
-                    "search_engine": "DuckDuckGo",
+                    "search_engine": "DuckDuckGo HTML",
                 })
         return results
     except Exception as exc:
-        print(f"  DuckDuckGo search failed: {exc}")
+        print(f"  DuckDuckGo HTML fallback failed: {exc}")
         return []
+
+
 
 def google_news_search(query):
     url = (
@@ -253,21 +298,50 @@ def fetch_page(url, fallback_title="", fallback_snippet=""):
             }
         return None
 
+def clean_search_title(title):
+    title = clean(title)
+    known_publishers = [
+        "Fast Company", "Business Insider", "The Business Times",
+        "Yahoo Finance", "CNBC", "TechCrunch", "The Verge",
+        "SiliconANGLE", "Fortune", "Forbes", "LinkedIn", "PR Newswire",
+        "Business Wire", "Financial Times", "Wall Street Journal",
+    ]
+    lowered = title.lower()
+    for publisher in known_publishers:
+        suffix = " - " + publisher.lower()
+        if lowered.endswith(suffix):
+            title = title[:-(len(suffix))].strip()
+            break
+    return title
+
 def build_queries(item):
-    title = clean((item.get("story") or {}).get("normalized_title"))
+    story_title = clean_search_title(
+        (item.get("story") or {}).get("normalized_title")
+    )
     entities = item.get("entities") or []
     existing = item.get("search_plan", {}).get("queries") or []
 
     queries = []
-    candidates = list(existing) + [
-        f'"{title}"',
-        f'"{title}" Reuters',
-        f'"{title}" official',
-        f'"{title}" Bloomberg',
-    ]
+    candidates = []
+
+    # Prefer concise article headline queries over publisher-suffixed strings.
+    if story_title:
+        candidates.extend([
+            f'"{story_title}"',
+            f'"{story_title}" Reuters',
+            f'"{story_title}" official',
+        ])
 
     for entity in entities[:2]:
-        candidates.append(f'"{entity}" "{title}"')
+        entity = clean(entity)
+        if entity:
+            candidates.extend([
+                f'"{entity}" {story_title}',
+                f'"{entity}" official announcement',
+                f'"{entity}" Reuters',
+            ])
+
+    candidates.extend(existing)
 
     seen = set()
     for query in candidates:
@@ -277,6 +351,8 @@ def build_queries(item):
             queries.append(query)
 
     return queries[:MAX_SEARCH_QUERIES_PER_STORY]
+
+
 
 def official_domains_for_entities(entities):
     out = set()
@@ -542,6 +618,23 @@ def main():
 
     if not ollama_is_online():
         print("WARNING: Ollama is not reachable. Stories will remain unverified.")
+
+    if DDGS is None:
+        print("ERROR: duckduckgo-search is not installed.")
+        print("Install once with: .\\.venv\\Scripts\\python.exe -m pip install -U duckduckgo-search")
+        return 1
+
+    try:
+        test_results = search_duckduckgo("OpenAI AI technology")
+    except Exception as exc:
+        print("ERROR: web search preflight failed:", exc)
+        return 1
+
+    print("Web search preflight results:", len(test_results))
+    if not test_results:
+        print("ERROR: Free web search returned no usable results.")
+        print("The verifier will not consume a verification batch until web search works.")
+        return 1
 
     queue = load_json(INPUT_FILE, {}).get("research_queue", [])
     if not queue:
