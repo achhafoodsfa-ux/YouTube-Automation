@@ -61,11 +61,99 @@ jobs:
       - name: Pull local verification model
         run: ollama pull llama3.2
 
+      - name: Warm local verification model
+        run: |
+          curl -sf http://127.0.0.1:11434/api/generate \
+            -H "Content-Type: application/json" \
+            -d '{"model":"llama3.2","prompt":"Return OK","stream":false,"options":{"num_predict":8}}' \
+            > /tmp/ollama_warmup.json
+          cat /tmp/ollama_warmup.json
+
       - name: Run verification pipeline
         env:
-          OLLAMA_TIMEOUT: "120"
+          OLLAMA_TIMEOUT: "240"
           OLLAMA_URL: "http://127.0.0.1:11434/api/generate"
-        run: python youtube_agent.py --part verification
+          OLLAMA_MODEL: "llama3.2"
+        run: |
+          set +e
+          MAX_BATCHES=4
+          for batch_no in $(seq 1 $MAX_BATCHES); do
+            echo "=== VERIFICATION PASS $batch_no/$MAX_BATCHES ==="
+            python youtube_agent.py --part verification --rerun-from web_fact_verification_engine
+            code=$?
+
+            python - <<'PY'
+          import json
+          from pathlib import Path
+          path=Path("research/final_story_selection/final_story_selection.json")
+          if path.exists():
+              data=json.loads(path.read_text(encoding="utf-8"))
+              print("PRODUCTION_READY:", data.get("production_ready") is True)
+          else:
+              print("PRODUCTION_READY: False")
+          PY
+
+            ready=$(python - <<'PY'
+          import json
+          from pathlib import Path
+          path=Path("research/final_story_selection/final_story_selection.json")
+          if not path.exists():
+              print("false")
+          else:
+              try:
+                  print("true" if json.loads(path.read_text(encoding="utf-8")).get("production_ready") is True else "false")
+              except Exception:
+                  print("false")
+          PY
+          )
+
+            if [ "$ready" = "true" ]; then
+              echo "Verification gate passed."
+              exit 0
+            fi
+
+            if [ "$code" -ne 0 ] && [ "$code" -ne 2 ]; then
+              echo "Verification pipeline failed with unexpected exit code: $code"
+              exit "$code"
+            fi
+
+            next_rank=$(python - <<'PY'
+          import json
+          from pathlib import Path
+          path=Path("research/web_fact_verification/verification_cursor.json")
+          if not path.exists():
+              print("999999")
+          else:
+              try:
+                  print(int(json.loads(path.read_text(encoding="utf-8")).get("next_rank", 999999)))
+              except Exception:
+                  print("999999")
+          PY
+          )
+            queue_len=$(python - <<'PY'
+          import json
+          from pathlib import Path
+          path=Path("research/verified_story_research/verified_story_research_queue.json")
+          if not path.exists():
+              print("0")
+          else:
+              try:
+                  print(len(json.loads(path.read_text(encoding="utf-8")).get("research_queue", [])))
+              except Exception:
+                  print("0")
+          PY
+          )
+
+            if [ "$next_rank" -gt "$queue_len" ]; then
+              echo "All verification candidates have been consumed."
+              break
+            fi
+
+            echo "No verified story yet; continuing with next verification batch."
+          done
+
+          echo "No story passed the verification gate after all available batches."
+          exit 2
 
       - name: Run production pipeline
         if: success()
