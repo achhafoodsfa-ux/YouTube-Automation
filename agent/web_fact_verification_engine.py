@@ -40,10 +40,12 @@ CURSOR_FILE = OUTPUT_DIR / "verification_cursor.json"
 
 OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://localhost:11434/api/generate")
 OLLAMA_MODEL = os.environ.get("OLLAMA_MODEL", CONFIG["ai"].get("local_model", "llama3.2"))
-OLLAMA_TIMEOUT = int(os.environ.get("OLLAMA_TIMEOUT", "180"))
+VERIFICATION_ENGINE_VERSION = "4.1.0"
+
+OLLAMA_TIMEOUT = int(os.environ.get("OLLAMA_TIMEOUT", "240"))
 
 BATCH_SIZE = 5
-MAX_SEARCH_QUERIES_PER_STORY = 6
+MAX_SEARCH_QUERIES_PER_STORY = 9
 MAX_RESULTS_PER_QUERY = 6
 MAX_SOURCES_PER_STORY = 8
 TARGETED_INDEPENDENT_DOMAINS = [
@@ -333,27 +335,31 @@ def build_queries(item):
     )
     entities = item.get("entities") or []
     existing = item.get("search_plan", {}).get("queries") or []
+    origin_domain = infer_origin_domain(item)
 
     candidates = []
     if story_title:
-        # Put targeted independent-source searches first. MAX_SEARCH_QUERIES_PER_STORY
-        # is small, so these must not be pushed out by entity/existing queries.
+        # Start with the original publisher (when known), entity/official
+        # searches, then independent corroboration. This avoids spending the
+        # whole query budget on secondary-source searches.
+        candidates.append(f'"{story_title}"')
+
+        if origin_domain:
+            candidates.append(f'{story_title} site:{origin_domain}')
+
+        for entity in entities[:2]:
+            entity = clean(entity)
+            if entity:
+                candidates.append(f'"{entity}" official announcement')
+                candidates.append(f'"{entity}" official funding launch')
+        
         candidates.extend([
-            f'"{story_title}"',
             f'{story_title} site:reuters.com',
             f'{story_title} site:apnews.com',
             f'{story_title} site:cnbc.com',
             f'{story_title} site:techcrunch.com',
             f'{story_title} site:theverge.com',
         ])
-
-    for entity in entities[:2]:
-        entity = clean(entity)
-        if entity:
-            candidates.extend([
-                f'"{entity}" official announcement',
-                f'"{entity}" Reuters',
-            ])
 
     candidates.extend(existing)
 
@@ -390,6 +396,15 @@ def infer_origin_domain(item):
         "Financial Times": "ft.com",
         "Wall Street Journal": "wsj.com",
         "Associated Press": "apnews.com",
+        "Tech Funding News": "techfundingnews.com",
+        "Gadget Review": "gadgetreview.com",
+        "LinkedIn": "linkedin.com",
+        "Harvard Business Review": "hbr.org",
+        "AGBI": "agbi.com",
+        "Arabian Gulf Business Insight": "agbi.com",
+        "Mexico Business News": "mexicobusiness.news",
+        "SiliconANGLE": "siliconangle.com",
+        "Silicon Angle": "siliconangle.com",
     }
     lowered = news_title.lower()
     for publisher, publisher_domain in publishers.items():
@@ -478,7 +493,7 @@ def collect_sources(item):
 
 def compact_sources(sources):
     # Keep the local CPU verifier fast; use only the strongest few sources.
-    selected = sources[:4]
+    selected = sources[:3]
     return [
         {
             "id": index,
@@ -486,7 +501,7 @@ def compact_sources(sources):
             "title": source["title"],
             "url": source["url"],
             "access": source.get("access", "page"),
-            "text": source["text"][:1800],
+            "text": source["text"][:1400],
         }
         for index, source in enumerate(selected, 1)
     ]
@@ -540,8 +555,8 @@ Rules:
         "format": "json",
         "options": {
             "temperature": 0.1,
-            "num_ctx": 4096,
-            "num_predict": 700,
+            "num_ctx": 3072,
+            "num_predict": 450,
         },
     }
 
@@ -657,7 +672,7 @@ def load_or_create_database():
 
     return {
         "generated_at": datetime.now(timezone.utc).isoformat(),
-        "engine": "Free Web Fact Verification Engine v4.0",
+        "engine": f"Free Web Fact Verification Engine {VERIFICATION_ENGINE_VERSION}",
         "channel": {
             "name": CONFIG["channel"]["primary_niche"],
             "target_market": CONFIG["channel"]["primary_market"],
@@ -669,6 +684,7 @@ def load_or_create_database():
         "total_stories": 0,
         "verified_stories": 0,
         "stories": [],
+        "engine_version": VERIFICATION_ENGINE_VERSION,
     }
 
 def ollama_is_online():
@@ -721,10 +737,20 @@ def main():
     database = load_or_create_database()
     cursor_data = load_json(CURSOR_FILE, {"next_rank": 1})
 
-    try:
-        next_rank = int(cursor_data.get("next_rank", 1))
-    except (TypeError, ValueError):
+    # Verification rules are code, so a verifier upgrade must re-check the
+    # existing batch instead of silently inheriting old failures.
+    if cursor_data.get("engine_version") != VERIFICATION_ENGINE_VERSION:
+        print(
+            "Verification engine changed "
+            f"({cursor_data.get('engine_version', 'unknown')} -> {VERIFICATION_ENGINE_VERSION}); "
+            "resetting cursor to rank 1."
+        )
         next_rank = 1
+    else:
+        try:
+            next_rank = int(cursor_data.get("next_rank", 1))
+        except (TypeError, ValueError):
+            next_rank = 1
 
     ordered = sorted(
         queue,
@@ -809,6 +835,8 @@ def main():
 
     database["stories"].sort(key=lambda x: int(x.get("verification_rank", 9999)))
     database["generated_at"] = datetime.now(timezone.utc).isoformat()
+    database["engine"] = f"Free Web Fact Verification Engine {VERIFICATION_ENGINE_VERSION}"
+    database["engine_version"] = VERIFICATION_ENGINE_VERSION
     database["total_stories"] = len(database["stories"])
     database["verified_stories"] = sum(
         1 for x in database["stories"]
@@ -818,6 +846,7 @@ def main():
 
     last_rank = int(batch[-1].get("verification_rank", next_rank))
     save_json(CURSOR_FILE, {
+        "engine_version": VERIFICATION_ENGINE_VERSION,
         "next_rank": last_rank + 1,
         "batch_size": BATCH_SIZE,
         "updated_at": datetime.now(timezone.utc).isoformat(),
