@@ -11,3 +11,4 @@ mutagen
 lxml
 newspaper4k
 duckduckgo-search
+ddgs
