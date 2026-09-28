@@ -1,5 +1,9 @@
 name: Agent Verification Runner
 
+concurrency:
+  group: youtube-agent-main
+  cancel-in-progress: true
+
 on:
   push:
     branches: [main]
