@@ -11,7 +11,7 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -76,7 +76,7 @@ jobs:
           OLLAMA_MODEL: "llama3.2"
         run: |
           set +e
-          MAX_BATCHES=4
+          MAX_BATCHES=2
           for batch_no in $(seq 1 $MAX_BATCHES); do
             echo "=== VERIFICATION PASS $batch_no/$MAX_BATCHES ==="
             python youtube_agent.py --part verification --rerun-from web_fact_verification_engine
