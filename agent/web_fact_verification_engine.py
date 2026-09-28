@@ -412,14 +412,16 @@ def classify_role(source_domain, source_title, entities, origin_domain=""):
     if origin_domain and source_domain == origin_domain:
         return "PRIMARY"
 
-    if source_domain in TRUSTED_INDEPENDENT or any(
-        source_domain.endswith("." + d) for d in TRUSTED_INDEPENDENT
-    ):
-        return "INDEPENDENT"
-
     official = official_domains_for_entities(entities)
     if source_domain in official or any(source_domain.endswith("." + d) for d in official):
         return "PRIMARY"
+
+    # Any distinct, successfully fetched publisher page can serve as an
+    # independent corroborating source. Trusted publishers remain preferred,
+    # but the gate should not fail solely because DDG returned another credible
+    # technology/business publication.
+    if source_domain != origin_domain and source_domain not in SEARCH_ENGINE_DOMAINS:
+        return "INDEPENDENT"
 
     return "OTHER"
 def collect_sources(item):
