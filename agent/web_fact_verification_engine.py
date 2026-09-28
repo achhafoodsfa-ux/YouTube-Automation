@@ -396,6 +396,15 @@ def infer_origin_domain(item):
         if publisher.lower() in lowered:
             return publisher_domain
     return ""
+def official_domains_for_entities(entities):
+    out = set()
+    for entity in entities:
+        key = clean(entity).lower().replace(" ", "")
+        for known, domains in OFFICIAL_DOMAINS.items():
+            if known in key or key in known:
+                out.update(domains)
+    return out
+
 def classify_role(source_domain, source_title, entities, origin_domain=""):
     if source_domain in SEARCH_ENGINE_DOMAINS:
         return "SEARCH"
