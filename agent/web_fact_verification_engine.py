@@ -15,9 +15,15 @@ from bs4 import BeautifulSoup
 from dotenv import load_dotenv
 
 try:
-    from duckduckgo_search import DDGS
+    from ddgs import DDGS
+    DDGS_PACKAGE = "ddgs"
 except ImportError:
-    DDGS = None
+    try:
+        from duckduckgo_search import DDGS
+        DDGS_PACKAGE = "duckduckgo_search"
+    except ImportError:
+        DDGS = None
+        DDGS_PACKAGE = ""
 
 try:
     from .config_loader import CONFIG
@@ -620,19 +626,22 @@ def main():
         print("WARNING: Ollama is not reachable. Stories will remain unverified.")
 
     if DDGS is None:
-        print("ERROR: duckduckgo-search is not installed.")
-        print("Install once with: .\\.venv\\Scripts\\python.exe -m pip install -U duckduckgo-search")
+        print("ERROR: No DuckDuckGo search client is installed.")
+        print("Install once with: .\\.venv\\Scripts\\python.exe -m pip install -U ddgs")
         return 1
 
     try:
         test_results = search_duckduckgo("OpenAI AI technology")
+        if not test_results:
+            test_results = google_news_search("OpenAI AI technology")
     except Exception as exc:
         print("ERROR: web search preflight failed:", exc)
         return 1
 
+    print("Web search client:", DDGS_PACKAGE or "none")
     print("Web search preflight results:", len(test_results))
     if not test_results:
-        print("ERROR: Free web search returned no usable results.")
+        print("ERROR: Free web search returned no usable results from DuckDuckGo or Google News.")
         print("The verifier will not consume a verification batch until web search works.")
         return 1
 
