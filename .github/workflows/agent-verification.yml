@@ -1,0 +1,79 @@
+name: Agent Verification Runner
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Install Ollama
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+
+      - name: Start Ollama
+        run: |
+          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          for i in {1..30}; do
+            if curl -sf http://127.0.0.1:11434/api/tags >/dev/null; then
+              break
+            fi
+            sleep 2
+          done
+          curl -sf http://127.0.0.1:11434/api/tags
+
+      - name: Pull local verification model
+        run: ollama pull llama3.2
+
+      - name: Run verification pipeline
+        env:
+          OLLAMA_TIMEOUT: "120"
+          OLLAMA_URL: "http://127.0.0.1:11434/api/generate"
+        run: python youtube_agent.py --part verification
+
+      - name: Show final selection
+        if: always()
+        run: |
+          echo "=== FINAL SELECTION ==="
+          if [ -f research/final_story_selection/final_story_selection_report.txt ]; then
+            cat research/final_story_selection/final_story_selection_report.txt
+          else
+            echo "Final selection report not generated."
+          fi
+          echo "=== VERIFICATION REPORT ==="
+          if [ -f research/web_fact_verification/web_fact_verification_report.txt ]; then
+            cat research/web_fact_verification/web_fact_verification_report.txt
+          else
+            echo "Verification report not generated."
+          fi
+
+      - name: Upload diagnostic artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: agent-verification-run
+          path: |
+            research/web_fact_verification/
+            research/final_story_selection/
+            logs/
+            !research/**/__pycache__/**
+          if-no-files-found: ignore
