@@ -58,7 +58,10 @@ TRUSTED_INDEPENDENT = {
     "ft.com", "wsj.com", "techcrunch.com", "theverge.com",
     "wired.com", "nytimes.com", "bbc.com", "forbes.com", "fortune.com",
     "fastcompany.com", "businessinsider.com", "venturebeat.com",
-    "siliconangle.com", "entrepreneur.com", "inc.com", "axios.com"
+    "siliconangle.com", "entrepreneur.com", "inc.com", "axios.com",
+    "sifted.eu", "tech.eu", "eu-startups.com", "crunchbase.com",
+    "pitchbook.com", "geekwire.com", "technologyreview.com", "zdnet.com",
+    "arstechnica.com", "theregister.com"
 }
 
 OFFICIAL_DOMAINS = {
