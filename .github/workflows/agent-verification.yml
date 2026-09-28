@@ -21,6 +21,20 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Restore agent state cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            research
+            logs
+            scripts
+            voice
+            visuals
+            output
+          key: agent-state-${{ github.ref_name }}-${{ github.run_id }}
+          restore-keys: |
+            agent-state-${{ github.ref_name }}-
+
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
@@ -72,6 +86,19 @@ jobs:
           else
             echo "Verification report not generated."
           fi
+
+      - name: Save agent state cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            research
+            logs
+            scripts
+            voice
+            visuals
+            output
+          key: agent-state-${{ github.ref_name }}-${{ github.run_id }}
 
       - name: Upload diagnostic artifacts
         if: always()
