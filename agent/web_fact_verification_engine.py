@@ -437,6 +437,8 @@ def collect_sources(item):
     return list(candidates.values())
 
 def compact_sources(sources):
+    # Keep the local CPU verifier fast; use only the strongest few sources.
+    selected = sources[:4]
     return [
         {
             "id": index,
@@ -444,11 +446,10 @@ def compact_sources(sources):
             "title": source["title"],
             "url": source["url"],
             "access": source.get("access", "page"),
-            "text": source["text"][:4500],
+            "text": source["text"][:1800],
         }
-        for index, source in enumerate(sources, 1)
+        for index, source in enumerate(selected, 1)
     ]
-
 def ollama_verify(item, sources):
     title = clean((item.get("story") or {}).get("normalized_title"))
     event_types = item.get("event_types") or []
@@ -499,7 +500,8 @@ Rules:
         "format": "json",
         "options": {
             "temperature": 0.1,
-            "num_ctx": 8192,
+            "num_ctx": 4096,
+            "num_predict": 700,
         },
     }
 
@@ -551,17 +553,28 @@ def verify_story(item, sources):
     independent = [s for s in roles if s["role"] == "INDEPENDENT"]
     usable_independent_domains = {s["domain"] for s in independent}
 
-    if len(roles) >= 3:
+    minimum_primary = int(CONFIG["verification"]["minimum_primary_sources"])
+    minimum_independent = int(CONFIG["verification"]["minimum_independent_sources"])
+    source_gate_ready = (
+        len(primary) >= minimum_primary
+        and len(independent) >= minimum_independent
+        and len(usable_independent_domains) >= int(
+            CONFIG["verification"]["minimum_unique_independent_domains"]
+        )
+    )
+
+    if source_gate_ready:
+        prioritized = primary[:1] + independent[:3]
         try:
-            review = ollama_verify(item, roles)
+            review = ollama_verify(item, prioritized)
             verifier_error = ""
         except Exception as exc:
             print(f"  Local Ollama verification unavailable: {exc}")
-            review = deterministic_review(item, roles)
+            review = deterministic_review(item, prioritized)
             verifier_error = str(exc)
     else:
         review = deterministic_review(item, roles)
-        verifier_error = "Too few usable source pages."
+        verifier_error = "Source gate not met; local LLM skipped."
 
     facts = [clean(x) for x in review.get("verified_facts", []) if clean(x)]
     contradictions = [clean(x) for x in review.get("contradictions", []) if clean(x)]
