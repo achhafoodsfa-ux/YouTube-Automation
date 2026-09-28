@@ -46,6 +46,10 @@ BATCH_SIZE = 5
 MAX_SEARCH_QUERIES_PER_STORY = 6
 MAX_RESULTS_PER_QUERY = 6
 MAX_SOURCES_PER_STORY = 8
+TARGETED_INDEPENDENT_DOMAINS = [
+    "reuters.com", "apnews.com", "cnbc.com", "techcrunch.com",
+    "theverge.com", "wired.com", "forbes.com", "fortune.com"
+]
 PAGE_TIMEOUT = 15
 
 SEARCH_ENGINE_DOMAINS = {
@@ -350,6 +354,12 @@ def build_queries(item):
                 f'"{entity}" Reuters',
             ])
 
+    # Force searches across multiple independent publishers so that the
+    # evidence gate does not depend on whatever domain DDG happens to rank.
+    for target_domain in TARGETED_INDEPENDENT_DOMAINS[:4]:
+        if story_title:
+            candidates.append(f'{story_title} site:{target_domain}')
+
     candidates.extend(existing)
 
     seen = set()
@@ -372,9 +382,36 @@ def official_domains_for_entities(entities):
                 out.update(domains)
     return out
 
-def classify_role(source_domain, source_title, entities):
+def infer_origin_domain(item):
+    news_title = clean((item.get("story") or {}).get("news_title"))
+    publishers = {
+        "Crunchbase News": "crunchbase.com",
+        "TechCrunch": "techcrunch.com",
+        "The Verge": "theverge.com",
+        "CNBC": "cnbc.com",
+        "Reuters": "reuters.com",
+        "Business Insider": "businessinsider.com",
+        "Forbes": "forbes.com",
+        "Fortune": "fortune.com",
+        "Fast Company": "fastcompany.com",
+        "Wired": "wired.com",
+        "The Wall Street Journal": "wsj.com",
+        "Financial Times": "ft.com",
+        "Bloomberg": "bloomberg.com",
+        "Associated Press": "apnews.com",
+    }
+    lowered = news_title.lower()
+    for publisher, publisher_domain in publishers.items():
+        if publisher.lower() in lowered:
+            return publisher_domain
+    return ""
+
+def classify_role(source_domain, source_title, entities, origin_domain=""):
     if source_domain in SEARCH_ENGINE_DOMAINS:
         return "SEARCH"
+
+    if origin_domain and source_domain == origin_domain:
+        return "PRIMARY"
 
     if source_domain in TRUSTED_INDEPENDENT or any(
         source_domain.endswith("." + d) for d in TRUSTED_INDEPENDENT
@@ -386,7 +423,6 @@ def classify_role(source_domain, source_title, entities):
         return "PRIMARY"
 
     return "OTHER"
-
 def collect_sources(item):
     entities = item.get("entities") or {}
     if not isinstance(entities, list):
@@ -547,8 +583,11 @@ def deterministic_review(item, sources):
 
 def verify_story(item, sources):
     entities = item.get("entities") or []
+    origin_domain = infer_origin_domain(item)
     roles = [
-        {**source, "role": classify_role(source["domain"], source["title"], entities)}
+        {**source, "role": classify_role(
+            source["domain"], source["title"], entities, origin_domain
+        )}
         for source in sources
     ]
 
