@@ -558,12 +558,24 @@ def verify_story(item, sources):
 
     minimum_primary = int(CONFIG["verification"]["minimum_primary_sources"])
     minimum_independent = int(CONFIG["verification"]["minimum_independent_sources"])
+
+    # Trend/list stories may not have a single official announcement.
+    entities = item.get("entities") or []
+    event_types = {clean(x).lower() for x in (item.get("event_types") or [])}
+    primary_required = bool(entities) or bool(
+        event_types & {
+            "funding", "acquisition", "launch", "product_launch",
+            "partnership", "earnings", "revenue", "investment",
+            "layoffs", "merger", "announcement"
+        }
+    )
+
     source_gate_ready = (
-        len(primary) >= minimum_primary
-        and len(independent) >= minimum_independent
+        len(independent) >= minimum_independent
         and len(usable_independent_domains) >= int(
             CONFIG["verification"]["minimum_unique_independent_domains"]
         )
+        and (not primary_required or len(primary) >= minimum_primary)
     )
 
     if source_gate_ready:
@@ -583,7 +595,7 @@ def verify_story(item, sources):
     contradictions = [clean(x) for x in review.get("contradictions", []) if clean(x)]
 
     gate_ok = (
-        len(primary) >= int(CONFIG["verification"]["minimum_primary_sources"])
+        (not primary_required or len(primary) >= int(CONFIG["verification"]["minimum_primary_sources"]))
         and len(independent) >= int(CONFIG["verification"]["minimum_independent_sources"])
         and len(usable_independent_domains) >= int(CONFIG["verification"]["minimum_unique_independent_domains"])
         and len(facts) >= 2
