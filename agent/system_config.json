@@ -78,7 +78,18 @@
       "APPROVED",
       "PASS"
     ],
-    "production_gate": "NO_APPROVED_VERIFICATION_NO_PRODUCTION"
+    "production_gate": "NO_APPROVED_VERIFICATION_NO_PRODUCTION",
+    "demo_production": {
+      "enabled": true,
+      "purpose": "Generate one end-to-end test video without treating partial evidence as publication approval.",
+      "requires_primary_sources": 1,
+      "requires_independent_sources": 2,
+      "requires_unique_independent_domains": 2,
+      "minimum_verified_facts": 1,
+      "require_central_claim_verified": true,
+      "require_zero_contradictions": true,
+      "publish_allowed": false
+    }
   },
   "story_selection": {
     "selection_mode": "EVIDENCE_FIRST_THEN_AUDIENCE_THEN_PRODUCTION",
@@ -145,7 +156,8 @@
     "write_machine_readable_logs": true,
     "write_human_readable_reports": true,
     "keep_intermediate_artifacts": true,
-    "resume_enabled": true
+    "resume_enabled": true,
+    "demo_mode": true
   },
   "paths": {
     "channel": "research/channel/channel_identity.json",
