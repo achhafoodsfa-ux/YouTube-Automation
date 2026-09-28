@@ -50,6 +50,13 @@ jobs:
           OLLAMA_URL: "http://127.0.0.1:11434/api/generate"
         run: python youtube_agent.py --part verification
 
+      - name: Run production pipeline
+        if: success()
+        env:
+          OLLAMA_TIMEOUT: "300"
+          OLLAMA_URL: "http://127.0.0.1:11434/api/generate"
+        run: python production_pipeline.py
+
       - name: Show final selection
         if: always()
         run: |
@@ -74,6 +81,10 @@ jobs:
           path: |
             research/web_fact_verification/
             research/final_story_selection/
+            scripts/
+            voice/
+            visuals/
+            output/
             logs/
             !research/**/__pycache__/**
           if-no-files-found: ignore
