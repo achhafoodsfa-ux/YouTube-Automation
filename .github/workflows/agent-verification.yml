@@ -42,7 +42,10 @@ jobs:
 
       - name: Install Ollama
         run: |
-          curl -fsSL https://ollama.com/install.sh | sh
+          sudo apt-get update
+          sudo apt-get install -y zstd
+          curl -fsSL https://ollama.com/download/ollama-linux-amd64.tar.zst | sudo tar x -C /usr
+          ollama -v
 
       - name: Start Ollama
         run: |
