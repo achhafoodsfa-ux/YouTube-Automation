@@ -334,35 +334,31 @@ def build_queries(item):
     entities = item.get("entities") or []
     existing = item.get("search_plan", {}).get("queries") or []
 
-    queries = []
     candidates = []
-
-    # Prefer concise article headline queries over publisher-suffixed strings.
     if story_title:
+        # Put targeted independent-source searches first. MAX_SEARCH_QUERIES_PER_STORY
+        # is small, so these must not be pushed out by entity/existing queries.
         candidates.extend([
             f'"{story_title}"',
-            f'"{story_title}" Reuters',
-            f'"{story_title}" official',
+            f'{story_title} site:reuters.com',
+            f'{story_title} site:apnews.com',
+            f'{story_title} site:cnbc.com',
+            f'{story_title} site:techcrunch.com',
+            f'{story_title} site:theverge.com',
         ])
 
     for entity in entities[:2]:
         entity = clean(entity)
         if entity:
             candidates.extend([
-                f'"{entity}" {story_title}',
                 f'"{entity}" official announcement',
                 f'"{entity}" Reuters',
             ])
 
-    # Force searches across multiple independent publishers so that the
-    # evidence gate does not depend on whatever domain DDG happens to rank.
-    for target_domain in TARGETED_INDEPENDENT_DOMAINS[:4]:
-        if story_title:
-            candidates.append(f'{story_title} site:{target_domain}')
-
     candidates.extend(existing)
 
     seen = set()
+    queries = []
     for query in candidates:
         query = clean(query)
         if query and query.lower() not in seen:
@@ -370,22 +366,12 @@ def build_queries(item):
             queries.append(query)
 
     return queries[:MAX_SEARCH_QUERIES_PER_STORY]
-
-
-
-def official_domains_for_entities(entities):
-    out = set()
-    for entity in entities:
-        key = clean(entity).lower().replace(" ", "")
-        for known, domains in OFFICIAL_DOMAINS.items():
-            if known in key or key in known:
-                out.update(domains)
-    return out
-
 def infer_origin_domain(item):
     news_title = clean((item.get("story") or {}).get("news_title"))
     publishers = {
         "Crunchbase News": "crunchbase.com",
+        "Crunch": "crunchbase.com",
+        "Yahoo Finance": "finance.yahoo.com",
         "TechCrunch": "techcrunch.com",
         "The Verge": "theverge.com",
         "CNBC": "cnbc.com",
@@ -395,9 +381,14 @@ def infer_origin_domain(item):
         "Fortune": "fortune.com",
         "Fast Company": "fastcompany.com",
         "Wired": "wired.com",
-        "The Wall Street Journal": "wsj.com",
-        "Financial Times": "ft.com",
+        "McKinsey & Company": "mckinsey.com",
+        "Tech In Africa": "techinafrica.com",
+        "BusinessWire": "businesswire.com",
+        "businesswire.com": "businesswire.com",
+        "Bloomberg.com": "bloomberg.com",
         "Bloomberg": "bloomberg.com",
+        "Financial Times": "ft.com",
+        "Wall Street Journal": "wsj.com",
         "Associated Press": "apnews.com",
     }
     lowered = news_title.lower()
@@ -405,7 +396,6 @@ def infer_origin_domain(item):
         if publisher.lower() in lowered:
             return publisher_domain
     return ""
-
 def classify_role(source_domain, source_title, entities, origin_domain=""):
     if source_domain in SEARCH_ENGINE_DOMAINS:
         return "SEARCH"
