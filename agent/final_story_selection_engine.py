@@ -164,6 +164,42 @@ def candidate_score(queue_item: dict, verification_item: dict) -> float:
         priority = 0.0
     return round((quality * 0.60) + (demand * 0.30) + (priority * 0.10), 2)
 
+
+def demo_verification_passes(item: dict) -> tuple[bool, list[str]]:
+    """Controlled demo gate for generating one non-publishable test video.
+
+    This mode is intentionally softer than the publication gate, but it still
+    requires enough evidence to keep the generated demo grounded:
+    one primary source, two independent domains, one verified fact, a verified
+    central claim, and zero unresolved contradictions.
+    """
+    policy = CONFIG["verification"].get("demo_production") or {}
+    evidence = item.get("evidence") or {}
+    verification = item.get("verification") or {}
+    reasons: list[str] = []
+
+    if len(evidence.get("primary_sources") or []) < int(policy.get("requires_primary_sources", 1)):
+        reasons.append("demo_primary_sources_below_minimum")
+
+    independent = evidence.get("independent_sources") or []
+    if len(independent) < int(policy.get("requires_independent_sources", 2)):
+        reasons.append("demo_independent_sources_below_minimum")
+
+    domains = source_domains(independent)
+    if len(domains) < int(policy.get("requires_unique_independent_domains", 2)):
+        reasons.append("demo_unique_independent_domains_below_minimum")
+
+    if len(evidence.get("verified_facts") or []) < int(policy.get("minimum_verified_facts", 1)):
+        reasons.append("demo_verified_facts_below_minimum")
+
+    if policy.get("require_central_claim_verified", True) and verification.get("central_claim_verified") is not True:
+        reasons.append("demo_central_claim_not_verified")
+
+    if policy.get("require_zero_contradictions", True) and (evidence.get("contradictions") or []):
+        reasons.append("demo_unresolved_contradictions_present")
+
+    return len(reasons) == 0, reasons
+
 def run_final_selector() -> int:
     print("=" * 72)
     print("FINAL STORY SELECTION ENGINE v3 — VERIFICATION GATED")
@@ -185,6 +221,7 @@ def run_final_selector() -> int:
     verification_map = {clean(item.get("research_id")): item for item in verification_items}
 
     candidates = []
+    demo_candidates = []
     disqualified = []
 
     for queue_item in queue_items:
@@ -224,22 +261,48 @@ def run_final_selector() -> int:
         if passed:
             candidates.append(item)
         else:
+            demo_passed, demo_reasons = demo_verification_passes(verification_item)
+            item["demo_passed_gate"] = demo_passed
+            item["demo_gate_reasons"] = demo_reasons
+            if demo_passed:
+                demo_candidates.append(item)
             disqualified.append(item)
 
     candidates.sort(key=lambda x: (x["final_selection_score"], x["verification_quality_score"], x["opportunity_score"]), reverse=True)
     selected = candidates[0] if candidates else None
 
+    demo_selected = False
+    demo_policy = CONFIG["verification"].get("demo_production") or {}
+    if selected is None and demo_policy.get("enabled") is True and demo_candidates:
+        demo_candidates.sort(
+            key=lambda x: (
+                len(x.get("evidence", {}).get("verified_facts", []) or []),
+                len(x.get("evidence", {}).get("primary_sources", []) or []),
+                len(x.get("evidence", {}).get("independent_sources", []) or []),
+                x.get("opportunity_score", 0),
+            ),
+            reverse=True,
+        )
+        selected = demo_candidates[0]
+        demo_selected = True
+        selected["selection_mode"] = "DEMO_PREVIEW"
+        selected["publish_allowed"] = False
+        selected["demo_gate_reasons"] = []
+
     output = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
-        "engine": "Final Story Selection Engine v3",
+        "engine": "Final Story Selection Engine v4",
         "selection_policy": CONFIG["story_selection"],
         "verification_policy": CONFIG["verification"],
         "total_evaluated": len(queue_items),
         "verified_candidates": len(candidates),
+        "demo_candidates": len(demo_candidates),
         "selected_story": selected,
         "runner_ups": candidates[1:5],
         "disqualified_stories": disqualified,
-        "production_ready": bool(selected)
+        "production_ready": bool(selected),
+        "selection_mode": "DEMO_PREVIEW" if demo_selected else ("VERIFIED" if selected else "NONE"),
+        "publish_allowed": False if demo_selected else bool(selected)
     }
 
     OUTPUT_JSON.write_text(json.dumps(output, indent=4, ensure_ascii=False), encoding="utf-8")
@@ -258,11 +321,13 @@ def run_final_selector() -> int:
             "SELECTED STORY:",
             f"Research ID: {selected['research_id']}",
             f"Title: {selected['title']}",
+            f"Selection mode: {selected.get('selection_mode', 'VERIFIED')}",
             f"Selection score: {selected['final_selection_score']}",
             f"Verification quality: {selected['verification_quality_score']}",
             f"Opportunity score: {selected['opportunity_score']}",
             f"Independent sources: {selected['independent_source_count']}",
             "Domains: " + ", ".join(selected["source_domains"]),
+            f"Publish allowed: {output['publish_allowed']}",
             ""
         ])
     else:
@@ -282,7 +347,12 @@ def run_final_selector() -> int:
 
     if selected:
         print(f"SELECTED: {selected['title']}")
-        print("Production gate: PASS")
+        if demo_selected:
+            print("Production gate: DEMO PREVIEW")
+            print("Publish gate: BLOCKED")
+        else:
+            print("Production gate: PASS")
+            print("Publish gate: PASS")
         return 0
 
     print("NO STORY SELECTED.")
