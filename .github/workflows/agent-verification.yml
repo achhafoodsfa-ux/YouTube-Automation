@@ -167,6 +167,11 @@ jobs:
         env:
           OLLAMA_TIMEOUT: "300"
           OLLAMA_URL: "http://127.0.0.1:11434/api/generate"
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ENABLE_VEO: ${{ secrets.ENABLE_VEO || 'false' }}
+          ENABLE_AI_QC: "true"
+          MAX_VISUAL_RETRIES: "2"
         run: python production_pipeline.py
 
       - name: Show final selection
@@ -211,5 +216,6 @@ jobs:
             visuals/
             output/
             logs/
+            !output/temp_clips/**
             !research/**/__pycache__/**
           if-no-files-found: ignore
