@@ -115,10 +115,19 @@
     "fps": 30,
     "voiceover_required": true,
     "captions_required": true,
-    "music_optional": true,
-    "sfx_optional": true,
+    "music_optional": false,
+    "sfx_optional": false,
     "thumbnail_required": true,
-    "publish_package_required": true
+    "publish_package_required": true,
+    "avatar": {
+      "enabled": true,
+      "type": "lightweight_audio_driven_2d_presenter",
+      "placement": "intro_outro",
+      "intro_seconds": 8,
+      "outro_seconds": 8,
+      "lip_sync": "audio_amplitude_driven",
+      "future_backend": "replaceable"
+    }
   },
   "visual_policy": {
     "priority_order": [
