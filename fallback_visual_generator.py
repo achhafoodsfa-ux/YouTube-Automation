@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import subprocess
+import colorsys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -35,7 +36,8 @@ def main() -> int:
         label = " ".join(narration.split()[:12])
         outfile = OUT / f"shot_{n:03d}.mp4"
         hue = (n * 37) % 360
-        color = f"hsv({hue},0.35,0.22)"
+        r, g, b = colorsys.hsv_to_rgb(hue / 360.0, 0.35, 0.22)
+        color = f"0x{int(r * 255):02x}{int(g * 255):02x}{int(b * 255):02x}"
         draw = esc_text(label[:90])
         vf = (
             f"drawtext=text='{draw}':fontcolor=white:fontsize=46:"
