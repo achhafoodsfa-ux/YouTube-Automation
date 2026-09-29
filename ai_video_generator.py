@@ -1,0 +1,193 @@
+from __future__ import annotations
+
+import base64
+import hashlib
+import json
+import os
+import subprocess
+import time
+from pathlib import Path
+
+import requests
+
+ROOT = Path(__file__).resolve().parent
+PLAN_FILE = ROOT / "visuals" / "enriched_shot_plan.json"
+VISUALS_DIR = ROOT / "visuals" / "production"
+OUTPUT_DIR = ROOT / "visuals" / "ai_generated"
+
+API_KEY = os.environ.get("GEMINI_API_KEY", os.environ.get("GOOGLE_API_KEY", "")).strip()
+MODEL = os.environ.get("VEO_MODEL", "veo-3.1-fast-generate-preview")
+ENABLED = os.environ.get("ENABLE_VEO", "false").lower() in {"1", "true", "yes"}
+MAX_SHOTS = int(os.environ.get("VEO_MAX_SHOTS", "8"))
+API_BASE = "https://generativelanguage.googleapis.com/v1beta"
+
+
+def run(cmd: list[str]) -> None:
+    subprocess.run(cmd, check=True)
+
+
+def choose_shots(shots: list[dict]) -> list[dict]:
+    trigger_terms = (
+        "robot", "server", "laboratory", "newsroom", "developer",
+        "warehouse", "factory", "human machine", "computer", "meeting"
+    )
+    candidates = []
+    for shot in shots:
+        blob = f"{shot.get('visual_idea','')} {shot.get('search_query','')}".lower()
+        if shot.get("ai_video_candidate") or any(term in blob for term in trigger_terms):
+            candidates.append(shot)
+    return candidates[:MAX_SHOTS]
+
+
+def generate_video(prompt: str, duration_seconds: int, outfile: Path) -> None:
+    payload = {
+        "instances": [{"prompt": prompt}],
+        "parameters": {
+            "aspectRatio": "16:9",
+            "resolution": "720p",
+            "durationSeconds": str(duration_seconds),
+            "numberOfVideos": 1,
+        },
+    }
+    headers = {
+        "x-goog-api-key": API_KEY,
+        "Content-Type": "application/json",
+    }
+    start_url = f"{API_BASE}/models/{MODEL}:predictLongRunning"
+    response = requests.post(start_url, headers=headers, json=payload, timeout=60)
+    response.raise_for_status()
+    operation = response.json()
+    name = operation.get("name")
+    if not name:
+        raise RuntimeError(f"Veo operation name missing: {operation}")
+
+    deadline = time.time() + 900
+    while time.time() < deadline:
+        status = requests.get(f"{API_BASE}/{name}", headers=headers, timeout=30)
+        status.raise_for_status()
+        data = status.json()
+        if data.get("done"):
+            if "error" in data:
+                raise RuntimeError(data["error"])
+            samples = (
+                data.get("response", {})
+                .get("generateVideoResponse", {})
+                .get("generatedSamples", [])
+            )
+            if not samples:
+                raise RuntimeError("Veo completed without a generated video.")
+            uri = samples[0].get("video", {}).get("uri")
+            if not uri:
+                raise RuntimeError("Veo response did not include a video URI.")
+
+            with requests.get(
+                uri,
+                headers={"x-goog-api-key": API_KEY},
+                stream=True,
+                timeout=120,
+            ) as download:
+                download.raise_for_status()
+                with outfile.open("wb") as f:
+                    for chunk in download.iter_content(chunk_size=1024 * 256):
+                        if chunk:
+                            f.write(chunk)
+            return
+        time.sleep(10)
+
+    raise TimeoutError("Veo generation timed out after 15 minutes.")
+
+
+def normalize_and_mute(source: Path, target: Path, duration_seconds: float) -> None:
+    duration = max(2.5, min(8.0, duration_seconds))
+    run(
+        [
+            "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
+            "-i", str(source),
+            "-t", f"{duration:.3f}",
+            "-vf",
+            "scale=1920:1080:force_original_aspect_ratio=increase,"
+            "crop=1920:1080,setsar=1,fps=30,format=yuv420p",
+            "-an",
+            "-c:v", "libx264",
+            "-preset", "veryfast",
+            "-crf", "21",
+            "-pix_fmt", "yuv420p",
+            str(target),
+        ]
+    )
+
+
+def main() -> int:
+    print("=" * 82)
+    print("GOOGLE VEO 3.1 FAST VIDEO BACKEND")
+    print("Optional cinematic inserts; Pexels remains the primary stock source.")
+    print("=" * 82)
+
+    if not ENABLED:
+        print("Veo disabled. Set ENABLE_VEO=true to enable.")
+        return 0
+
+    if not API_KEY:
+        print("Veo enabled but GEMINI_API_KEY/GOOGLE_API_KEY is missing.")
+        return 2
+
+    if not PLAN_FILE.exists():
+        print(f"ERROR: Missing {PLAN_FILE}")
+        return 1
+
+    data = json.loads(PLAN_FILE.read_text(encoding="utf-8"))
+    shots = data.get("shots", [])
+    selected = choose_shots(shots)
+    if not selected:
+        print("No AI-video candidate shots selected.")
+        return 0
+
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+
+    for shot in selected:
+        n = int(shot["shot_number"])
+        final_path = VISUALS_DIR / f"shot_{n:03d}.mp4"
+        raw_path = OUTPUT_DIR / f"shot_{n:03d}_veo_raw.mp4"
+        temp_path = OUTPUT_DIR / f"shot_{n:03d}_veo_normalized.mp4"
+
+        target_duration = max(4, min(6, round(float(shot.get("estimated_duration", 4.0)))))
+        prompt = (
+            "Create a photorealistic cinematic documentary b-roll shot. "
+            "No text overlays, no fake news headlines, no watermarks, no logos, "
+            "no UI captions. Natural lighting, realistic motion, believable camera work, "
+            "professional technology/business documentary style. "
+            f"Scene: {shot.get('visual_idea', '')}. "
+            f"Search concept: {shot.get('search_query', '')}. "
+            "The shot must be visually distinct from generic futuristic CGI."
+        )
+
+        try:
+            print(f"[Veo] Generating shot {n:03d} ({target_duration}s)...")
+            generate_video(prompt, target_duration, raw_path)
+            normalize_and_mute(raw_path, temp_path, target_duration)
+            digest = hashlib.sha256(temp_path.read_bytes()).hexdigest()
+
+            # Never replace a real stock shot with an empty or suspiciously tiny file.
+            if temp_path.stat().st_size < 50_000:
+                raise RuntimeError("Generated video is unexpectedly small.")
+            temp_path.replace(final_path)
+            shot["visual_provider"] = "Google Veo 3.1 Fast"
+            shot["visual_sha256"] = digest
+            print(f"    -> Replaced shot {n:03d} with Veo visual {digest[:12]}")
+        except Exception as exc:
+            print(f"[!] Veo failed for shot {n:03d}: {exc}")
+            raw_path.unlink(missing_ok=True)
+            temp_path.unlink(missing_ok=True)
+            continue
+
+    # Persist provider decisions for debugging.
+    PLAN_FILE.write_text(
+        json.dumps(data, indent=2, ensure_ascii=False),
+        encoding="utf-8",
+    )
+    print("Veo stage complete.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
