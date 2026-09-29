@@ -46,6 +46,11 @@ def main() -> int:
         if not run("fallback_visual_generator.py"):
             return 1
 
+    # Generate the lightweight branded presenter avatar before final assembly.
+    # It is a true audio-driven mouth animation and is used for intro/outro only.
+    if not run("avatar_generator.py"):
+        print("[!] Avatar generation failed; continuing without presenter overlay.")
+
     # Original locally generated documentary music + timed SFX are now part
     # of every production, not optional extras.
     for script in ("music_generator.py", "sfx_generator.py", "video_assembler.py"):
