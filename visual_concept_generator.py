@@ -48,8 +48,7 @@ Output EXACTLY one line per shot:
 SHOT X | Type: STOCK_VIDEO or MOTION_GRAPHIC | Visual: ... | Query: ...
 
 Existing queries to avoid:
-""" + "
-".join(f"- {q}" for q in previous_queries[-30:])
+""" + "\n".join(f"- {q}" for q in previous_queries[-30:])
 
     for shot in batch:
         prompt += f'\nNarration for SHOT {shot["shot_number"]}: "{shot["narration"]}"\n'
