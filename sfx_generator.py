@@ -64,7 +64,7 @@ def important_text(shot: dict) -> bool:
     return any(ch.isdigit() for ch in text) or any(
         term in text for term in (
             "funding", "valuation", "billion", "million", "launches",
-            "acquired", "announces", "breakthrough", "first", "new",
+            "acquired", "announces", "breakthrough",
             "openai", "sierra", "robotics", "agent"
         )
     )
