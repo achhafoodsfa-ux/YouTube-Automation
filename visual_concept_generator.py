@@ -1,107 +1,167 @@
-import os
+from __future__ import annotations
+
 import json
-import requests
+import os
 import re
 import time
 
-# ============================================================
-# CONFIGURATION & PATHS
-# ============================================================
+import requests
+
 PROJECT_ROOT = os.path.abspath(os.path.dirname(__file__))
 INPUT_FILE = os.path.join(PROJECT_ROOT, "visuals", "shot_plan.json")
 OUTPUT_FILE = os.path.join(PROJECT_ROOT, "visuals", "enriched_shot_plan.json")
 
-OLLAMA_URL = "http://localhost:11434/api/generate"
-MODEL_NAME = "llama3.2"
-BATCH_SIZE = 10
-TIMEOUT_SECONDS = 180
+OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://localhost:11434/api/generate")
+MODEL_NAME = os.environ.get("OLLAMA_MODEL", "llama3.2")
+BATCH_SIZE = 8
+TIMEOUT_SECONDS = int(os.environ.get("OLLAMA_TIMEOUT", "180"))
 
-# ============================================================
-# MAIN ENGINE
-# ============================================================
-def generate_visual_concepts():
-    print("=" * 65)
-    print("VISUAL CONCEPT GENERATOR V2 (BATCHED FOR LOCAL CPU)")
-    print("=" * 65)
+
+def clean_query(value: str) -> str:
+    value = re.sub(r"[\"'|]+", " ", str(value or ""))
+    value = re.sub(r"\s+", " ", value).strip()
+    return value[:90]
+
+
+def generate_batch(batch: list[dict], previous_queries: list[str]) -> str:
+    prompt = """
+You are the visual director for a premium faceless documentary YouTube channel.
+
+For every narration shot, design a REAL, visually interesting 2-6 second visual.
+Default to LIVE-ACTION STOCK VIDEO. Think like a documentary editor, not a slide designer.
+
+Rules:
+- Prefer physical scenes: people, offices, laptops, factories, city streets, laboratories,
+  warehouses, meetings, typing, phones, screens, servers, robots, money, newspapers, etc.
+- Do NOT ask for generic "technology", "AI", "futuristic", "abstract", "animation", "background",
+  "graphic", or "business" alone.
+- Search queries must be 4-7 concrete words describing an actual filmable scene.
+- Never repeat the same visual concept across nearby shots.
+- Do not invent fake news headlines or fake company screenshots as the visual itself.
+- For company-specific claims, use realistic documentary b-roll unless an official asset is available.
+- Use MOTION_GRAPHIC only when a factual number/timeline/chart cannot be shown naturally with stock.
+- Never use the same search query for two shots in this batch.
+- Keep the camera direction useful: close-up, wide shot, over-the-shoulder, handheld, tracking,
+  desk-level, newsroom, server room, etc.
+
+Output EXACTLY one line per shot:
+SHOT X | Type: STOCK_VIDEO or MOTION_GRAPHIC | Visual: ... | Query: ...
+
+Existing queries to avoid:
+""" + "
+".join(f"- {q}" for q in previous_queries[-30:])
+
+    for shot in batch:
+        prompt += f'\nNarration for SHOT {shot["shot_number"]}: "{shot["narration"]}"\n'
+
+    response = requests.post(
+        OLLAMA_URL,
+        json={
+            "model": MODEL_NAME,
+            "prompt": prompt,
+            "stream": False,
+            "options": {"temperature": 0.55, "top_p": 0.9},
+        },
+        timeout=TIMEOUT_SECONDS,
+    )
+    response.raise_for_status()
+    return response.json().get("response", "")
+
+
+def parse_line(ai_text: str, shot_number: int) -> tuple[str, str, str] | None:
+    pattern = (
+        rf"SHOT\s+{shot_number}\s*\|\s*"
+        r"Type:\s*(STOCK_VIDEO|MOTION_GRAPHIC)\s*\|\s*"
+        r"Visual:\s*(.*?)\s*\|\s*Query:\s*(.+)$"
+    )
+    match = re.search(pattern, ai_text, re.IGNORECASE | re.MULTILINE)
+    if not match:
+        return None
+    return (
+        match.group(1).upper(),
+        re.sub(r"\s+", " ", match.group(2)).strip(),
+        clean_query(match.group(3)),
+    )
+
+
+def fallback_concept(shot: dict) -> tuple[str, str, str]:
+    narration = str(shot.get("narration", "")).lower()
+    if any(k in narration for k in ("funding", "valuation", "million", "billion", "revenue", "growth")):
+        return (
+            "MOTION_GRAPHIC",
+            "Clean documentary data visualization that makes the financial change easy to understand",
+            "financial growth chart close up",
+        )
+    return (
+        "STOCK_VIDEO",
+        "Relevant live-action documentary b-roll showing the people, place, device, or activity being discussed",
+        "documentary office technology close up",
+    )
+
+
+def generate_visual_concepts() -> int:
+    print("=" * 72)
+    print("VISUAL DIRECTOR V3 (REAL STOCK-FIRST, DIVERSE SEARCH QUERIES)")
+    print("=" * 72)
 
     if not os.path.exists(INPUT_FILE):
-        print(f"ERROR: Shot plan not found at {INPUT_FILE}")
-        return
+        print(f"ERROR: Shot plan not found: {INPUT_FILE}")
+        return 1
 
     with open(INPUT_FILE, "r", encoding="utf-8") as f:
         manifest = json.load(f)
-
     shots = manifest.get("shots", [])
     if not shots:
-        print("ERROR: No shots found in manifest.")
-        return
+        print("ERROR: No shots found.")
+        return 1
 
-    print(f"Loaded {len(shots)} shots. Processing in batches of {BATCH_SIZE}...")
-    
-    enriched_shots = []
+    enriched: list[dict] = []
+    previous_queries: list[str] = []
 
-    # Process in chunks
-    for i in range(0, len(shots), BATCH_SIZE):
-        batch = shots[i:i + BATCH_SIZE]
-        print(f"\nProcessing Batch {i//BATCH_SIZE + 1} (Shots {batch[0]['shot_number']} to {batch[-1]['shot_number']})...")
-        
-        # Build strict prompt
-        prompt_text = "You are a YouTube video editor. For each narration snippet below, provide a short visual description and a 2-3 word stock footage search query.\n"
-        prompt_text += "You MUST format your response EXACTLY like this for every shot, with no extra text:\n"
-        prompt_text += "SHOT X | Visual: [description] | Query: [search query]\n\n"
-        
-        for shot in batch:
-            prompt_text += f"Narrator (Shot {shot['shot_number']}): \"{shot['narration']}\"\n"
-            
-        payload = {
-            "model": MODEL_NAME,
-            "prompt": prompt_text,
-            "stream": False,
-            "options": {"temperature": 0.4, "top_p": 0.9} # Low temp for strict formatting
-        }
-
+    for start in range(0, len(shots), BATCH_SIZE):
+        batch = shots[start:start + BATCH_SIZE]
+        print(f"Batch {start // BATCH_SIZE + 1}: shots {batch[0]['shot_number']}-{batch[-1]['shot_number']}")
         try:
-            response = requests.post(OLLAMA_URL, json=payload, timeout=TIMEOUT_SECONDS)
-            response.raise_for_status()
-            
-            ai_text = response.json().get("response", "")
-            
-            # Parse the text back into our shots
-            for shot in batch:
-                shot_num = shot['shot_number']
-                # Look for matching line in AI output
-                match = re.search(rf"SHOT {shot_num}\s*\|\s*Visual:\s*(.*?)\s*\|\s*Query:\s*(.*)", ai_text, re.IGNORECASE)
-                
-                if match:
-                    shot["visual_idea"] = match.group(1).strip()
-                    shot["search_query"] = match.group(2).strip()
-                else:
-                    # Fallback if AI messes up the format
-                    shot["visual_idea"] = "Relevant futuristic tech b-roll"
-                    shot["search_query"] = "AI technology"
-                    
-                enriched_shots.append(shot)
-                
-            time.sleep(2) # Give CPU a brief rest between batches
-            
-        except Exception as e:
-            print(f"[!] Error processing batch: {e}")
-            print("Applying fallback visuals for this batch...")
-            for shot in batch:
-                shot["visual_idea"] = "Relevant futuristic tech b-roll"
-                shot["search_query"] = "AI technology"
-                enriched_shots.append(shot)
+            ai_text = generate_batch(batch, previous_queries)
+        except Exception as exc:
+            print(f"[!] Visual director failed: {exc}")
+            ai_text = ""
 
-    # Save enriched manifest
-    manifest["shots"] = enriched_shots
-    
+        for shot in batch:
+            parsed = parse_line(ai_text, int(shot["shot_number"]))
+            if parsed:
+                asset_type, visual_idea, query = parsed
+            else:
+                asset_type, visual_idea, query = fallback_concept(shot)
+
+            if len(query.split()) < 4:
+                asset_type, visual_idea, query = fallback_concept(shot)
+
+            shot["asset_type"] = asset_type
+            shot["visual_idea"] = visual_idea
+            shot["search_query"] = query
+            shot["ai_video_candidate"] = bool(
+                any(
+                    token in f"{visual_idea} {query}".lower()
+                    for token in (
+                        "robot", "server room", "laboratory", "newsroom",
+                        "human machine", "developer", "warehouse", "factory"
+                    )
+                )
+            )
+            enriched.append(shot)
+            previous_queries.append(query)
+
+        time.sleep(1.0)
+
+    manifest["shots"] = enriched
+    manifest["visual_director_version"] = "3.0"
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        json.dump(manifest, f, indent=4)
+        json.dump(manifest, f, indent=2, ensure_ascii=False)
 
-    print("\n" + "=" * 65)
-    print(f"SUCCESS! Visual concepts generated for all {len(enriched_shots)} shots.")
-    print(f"Saved to: {OUTPUT_FILE}")
-    print("=" * 65)
+    print(f"SUCCESS: visual concepts generated for {len(enriched)} shots")
+    return 0
+
 
 if __name__ == "__main__":
-    generate_visual_concepts()
+    raise SystemExit(generate_visual_concepts())
