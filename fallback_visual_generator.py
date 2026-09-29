@@ -6,7 +6,7 @@ import math
 import subprocess
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parent
 PLAN = ROOT / "visuals" / "enriched_shot_plan.json"
@@ -20,7 +20,7 @@ FONT_REG = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 
 def font(size: int, bold: bool = False):
     path = FONT_BOLD if bold else FONT_REG
-    return Image.truetype(path, size)
+    return ImageFont.truetype(path, size)
 
 
 def seed_for(shot: dict) -> int:
