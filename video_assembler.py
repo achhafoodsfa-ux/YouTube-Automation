@@ -302,6 +302,41 @@ def build_final_render(
     run(cmd)
 
 
+
+def apply_avatar_overlay(timeline: float) -> bool:
+    avatar_dir = OUTPUT_DIR / "avatar"
+    intro = avatar_dir / "avatar_intro.mov"
+    outro = avatar_dir / "avatar_outro.mov"
+    if not intro.exists() or not outro.exists():
+        print("[!] Presenter avatar clips not available; keeping main edit.")
+        return False
+
+    avatar_out = OUTPUT_DIR / "final_youtube_video_avatar.mp4"
+    outro_start = max(0.0, timeline - 8.0)
+
+    filter_complex = (
+        "[1:v]scale=420:420[av1];"
+        "[2:v]scale=420:420[av2];"
+        "[0:v][av1]overlay=x=1440:y=285:enable='between(t,0,8)'[v1];"
+        f"[v1][av2]overlay=x=1440:y=285:enable='gte(t,{outro_start:.3f})'[v]"
+    )
+
+    run([
+        "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
+        "-i", str(FINAL_VIDEO),
+        "-i", str(intro),
+        "-i", str(outro),
+        "-filter_complex", filter_complex,
+        "-map", "[v]", "-map", "0:a?",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+        "-pix_fmt", "yuv420p", "-c:a", "copy",
+        "-movflags", "+faststart", str(avatar_out),
+    ])
+    avatar_out.replace(FINAL_VIDEO)
+    print(f"Presenter avatar integrated: {FINAL_VIDEO}")
+    return True
+
+
 def assemble_video() -> int:
     print("=" * 72)
     print("PRO VIDEO ASSEMBLER V7")
@@ -406,6 +441,10 @@ def assemble_video() -> int:
     try:
         print("[*] Rendering final timeline with music, SFX and highlighted captions...")
         build_final_render(concat_list, True, True, True)
+        try:
+            apply_avatar_overlay(timeline)
+        except (subprocess.CalledProcessError, OSError) as avatar_exc:
+            print(f"[!] Presenter avatar overlay failed; retaining main edit: {avatar_exc}")
     except (subprocess.CalledProcessError, OSError) as exc:
         print(f"ERROR: Final render failed: {exc}")
         return 1
