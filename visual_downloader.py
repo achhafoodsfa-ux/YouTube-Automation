@@ -2,21 +2,33 @@ from __future__ import annotations
 
 import hashlib
 import json
+import math
 import os
 import shutil
+import subprocess
+import tempfile
 import time
 from pathlib import Path
 
 import requests
 from dotenv import load_dotenv
+from PIL import Image
 
 PROJECT_ROOT = Path(__file__).resolve().parent
 load_dotenv(PROJECT_ROOT / ".env")
 
 INPUT_FILE = PROJECT_ROOT / "visuals" / "enriched_shot_plan.json"
 OUTPUT_DIR = PROJECT_ROOT / "visuals" / "production"
-API_KEY = os.environ.get("PEXELS_API_KEY")
-SEARCH_URL = "https://api.pexels.com/videos/search"
+MANIFEST_FILE = OUTPUT_DIR / "source_manifest.json"
+API_KEY = os.environ.get("PEXELS_API_KEY", "").strip()
+SEARCH_URL = "https://api.pexels.com/v1/videos/search"
+RETRY_PASS = int(os.environ.get("VISUAL_RETRY", "0"))
+
+TIMEOUT_SEARCH = 20
+TIMEOUT_DOWNLOAD = 45
+PER_PAGE = 40
+MAX_PAGES_PER_QUERY = 3
+NEAR_DUP_DHASH = 20
 
 
 def sha256_file(path: Path) -> str:
@@ -27,29 +39,222 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
+def dhash_bytes(blob: bytes, size: int = 16) -> bytes:
+    try:
+        from io import BytesIO
+
+        img = Image.open(BytesIO(blob)).convert("L")
+        img = img.resize((size + 1, size), Image.Resampling.BILINEAR)
+        out = bytearray()
+        pixels = list(img.getdata())
+        width = size + 1
+        for y in range(size):
+            row = pixels[y * width:(y + 1) * width]
+            for x in range(size):
+                out.append(1 if row[x + 1] > row[x] else 0)
+        return bytes(out)
+    except Exception:
+        return b""
+
+
+def hamming(a: bytes, b: bytes) -> int:
+    if not a or not b or len(a) != len(b):
+        return 10**9
+    return sum(x != y for x, y in zip(a, b))
+
+
 def download_candidate(url: str, target: Path) -> bool:
     try:
-        r = requests.get(url, stream=True, timeout=30)
-        r.raise_for_status()
-        with target.open("wb") as f:
-            for chunk in r.iter_content(chunk_size=1024 * 128):
-                if chunk:
-                    f.write(chunk)
-        return target.stat().st_size > 4096
+        with requests.get(url, stream=True, timeout=TIMEOUT_DOWNLOAD) as r:
+            r.raise_for_status()
+            with target.open("wb") as f:
+                for chunk in r.iter_content(chunk_size=1024 * 256):
+                    if chunk:
+                        f.write(chunk)
+        return target.stat().st_size > 16_384
     except Exception as exc:
         print(f"    [!] Download failed: {exc}")
         target.unlink(missing_ok=True)
         return False
 
 
-def download_visuals() -> int:
-    print("=" * 80)
-    print("VISUAL DOWNLOADER V5 (STRICT CLIP-ID + BINARY HASH UNIQUENESS)")
-    print("=" * 80)
+def ffprobe_duration(path: Path) -> float:
+    try:
+        out = subprocess.check_output(
+            [
+                "ffprobe", "-v", "error",
+                "-show_entries", "format=duration",
+                "-of", "default=noprint_wrappers=1:nokey=1",
+                str(path),
+            ],
+            text=True,
+        ).strip()
+        return float(out)
+    except Exception:
+        return 0.0
 
-    if not API_KEY or API_KEY == "YOUR_KEY_HERE":
-        print("ERROR: Invalid PEXELS_API_KEY.")
-        return 1
+
+def video_frame_fingerprint(path: Path) -> bytes:
+    with tempfile.TemporaryDirectory() as td:
+        frame = Path(td) / "frame.jpg"
+        try:
+            subprocess.run(
+                [
+                    "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
+                    "-ss", "0.8", "-i", str(path),
+                    "-frames:v", "1",
+                    "-vf", "scale=257:256",
+                    str(frame),
+                ],
+                check=True,
+            )
+            return dhash_bytes(frame.read_bytes())
+        except Exception:
+            return b""
+
+
+def normalized_query_parts(shot: dict) -> list[str]:
+    query = str(shot.get("search_query", "")).strip()
+    idea = str(shot.get("visual_idea", "")).strip()
+
+    candidates = [
+        query,
+        " ".join(query.split() + ["close up"]),
+        " ".join(query.split() + ["wide shot"]),
+        idea[:80],
+    ]
+
+    seen: set[str] = set()
+    result: list[str] = []
+    for item in candidates:
+        item = " ".join(item.replace('"', " ").split())
+        if len(item.split()) < 3:
+            continue
+        key = item.lower()
+        if key not in seen:
+            seen.add(key)
+            result.append(item)
+    return result
+
+
+def candidate_score(video: dict, requested_duration: float, preview_hash: bytes, used_hashes: list[bytes]) -> float:
+    duration = float(video.get("duration") or 0)
+    width = max(int(video.get("width") or 0), 1)
+    score = 0.0
+
+    if duration >= requested_duration + 0.75:
+        score += 4.0
+    elif duration >= requested_duration:
+        score += 2.0
+    else:
+        score -= 2.5
+
+    if width >= 1920:
+        score += 2.0
+    elif width >= 1280:
+        score += 1.0
+
+    # Prefer candidates visually far from already selected shots.
+    if preview_hash and used_hashes:
+        nearest = min(hamming(preview_hash, old) for old in used_hashes if old)
+        score += min(5.0, nearest / 32.0)
+        if nearest < NEAR_DUP_DHASH:
+            score -= 12.0
+
+    # A small retry-pass rotation prevents a second QC pass from always selecting
+    # the same top-ranked Pexels result.
+    seed = hashlib.sha256(
+        f"{video.get('id')}|{RETRY_PASS}|{video.get('url')}".encode("utf-8")
+    ).hexdigest()
+    score += int(seed[:4], 16) / 65535.0 * (0.6 + RETRY_PASS * 0.7)
+
+    return score
+
+
+def search_videos(query: str, headers: dict[str, str]) -> list[dict]:
+    results: list[dict] = []
+    for page in range(1 + RETRY_PASS, 1 + RETRY_PASS + MAX_PAGES_PER_QUERY):
+        try:
+            resp = requests.get(
+                SEARCH_URL,
+                headers=headers,
+                params={
+                    "query": query,
+                    "per_page": PER_PAGE,
+                    "page": page,
+                    "orientation": "landscape",
+                    "size": "medium",
+                    "locale": "en-US",
+                },
+                timeout=TIMEOUT_SEARCH,
+            )
+            if resp.status_code != 200:
+                print(f"    [!] Pexels search {resp.status_code} for '{query}'")
+                continue
+            data = resp.json()
+            results.extend(data.get("videos", []))
+        except Exception as exc:
+            print(f"    [!] Search error: {exc}")
+    return results
+
+
+def pick_video(videos: list[dict], requested_duration: float, used_ids: set[str], used_hashes: set[str], used_preview_hashes: list[bytes]):
+    ranked = []
+    for video in videos:
+        video_id = str(video.get("id") or "")
+        if not video_id or video_id in used_ids:
+            continue
+
+        duration = float(video.get("duration") or 0)
+        if duration < max(2.5, requested_duration - 0.25):
+            continue
+
+        files = video.get("video_files") or []
+        target_files = [
+            vf for vf in files
+            if int(vf.get("width") or 0) >= 1280
+            and vf.get("link")
+        ]
+        target_file = next(
+            (vf for vf in target_files if vf.get("quality") == "hd"),
+            target_files[0] if target_files else (files[0] if files else None),
+        )
+        link = target_file.get("link") if target_file else None
+        if not link:
+            continue
+
+        preview_hash = b""
+        pictures = video.get("video_pictures") or []
+        if pictures:
+            picture_url = pictures[0].get("picture")
+            if picture_url:
+                try:
+                    pr = requests.get(picture_url, timeout=10)
+                    if pr.ok:
+                        preview_hash = dhash_bytes(pr.content)
+                except Exception:
+                    pass
+
+        score = candidate_score(video, requested_duration, preview_hash, used_preview_hashes)
+        ranked.append((score, video, link, preview_hash))
+
+    if not ranked:
+        return None
+
+    ranked.sort(key=lambda x: x[0], reverse=True)
+    return ranked[0]
+
+
+def main() -> int:
+    print("=" * 82)
+    print("VISUAL DOWNLOADER V6 (REAL PEXELS STOCK + SEMANTIC DIVERSITY GATE)")
+    print("=" * 82)
+
+    if not API_KEY:
+        print("ERROR: PEXELS_API_KEY is missing.")
+        print("Production is intentionally blocked instead of generating generic placeholder scenes.")
+        return 2
+
     if not INPUT_FILE.exists():
         print(f"ERROR: Missing {INPUT_FILE}")
         return 1
@@ -60,84 +265,116 @@ def download_visuals() -> int:
 
     manifest = json.loads(INPUT_FILE.read_text(encoding="utf-8"))
     shots = manifest.get("shots", [])
-    headers = {"Authorization": API_KEY}
+    if not shots:
+        print("ERROR: No shots found.")
+        return 1
 
+    headers = {"Authorization": API_KEY}
     used_ids: set[str] = set()
     used_hashes: set[str] = set()
-    fallback_queries = [
-        "abstract technology", "data stream", "futuristic tech",
-        "digital network", "AI matrix", "business technology"
-    ]
-    success_count = 0
+    used_preview_hashes: list[bytes] = []
+    source_rows: list[dict] = []
 
     for shot in shots:
         shot_num = int(shot["shot_number"])
-        original_query = str(shot.get("search_query", "technology")).replace('"', "")
-        file_path = OUTPUT_DIR / f"shot_{shot_num:03d}.mp4"
-        part_path = file_path.with_suffix(".part")
-        found = False
+        requested_duration = max(2.5, min(6.0, float(shot.get("estimated_duration", 4.0))))
+        queries = normalized_query_parts(shot)
+        selected = None
 
-        for query in [original_query] + fallback_queries:
-            if found:
+        for query in queries:
+            print(f"[Shot {shot_num:03d}] Searching real footage: '{query}'")
+            videos = search_videos(query, headers)
+            picked = pick_video(
+                videos,
+                requested_duration,
+                used_ids,
+                used_hashes,
+                used_preview_hashes,
+            )
+            if picked:
+                selected = (query, *picked)
                 break
-            print(f"[Shot {shot_num:03d}] Searching: '{query}'...")
-            try:
-                resp = requests.get(
-                    SEARCH_URL,
-                    headers=headers,
-                    params={"query": query, "per_page": 20, "orientation": "landscape"},
-                    timeout=15,
-                )
-                if resp.status_code != 200:
-                    continue
+            time.sleep(0.2)
 
-                for video in resp.json().get("videos", []):
-                    video_id = str(video.get("id", ""))
-                    if not video_id or video_id in used_ids:
-                        continue
-
-                    files = video.get("video_files", [])
-                    target_file = next(
-                        (vf for vf in files if vf.get("quality") == "hd" and vf.get("width", 0) >= 1280),
-                        None,
-                    )
-                    target_file = target_file or (files[0] if files else None)
-                    link = target_file.get("link") if target_file else None
-                    if not link:
-                        continue
-
-                    part_path.unlink(missing_ok=True)
-                    if not download_candidate(link, part_path):
-                        continue
-
-                    digest = sha256_file(part_path)
-                    if digest in used_hashes:
-                        print(f"    [!] Same binary clip already used; rejecting Pexels ID {video_id}.")
-                        part_path.unlink(missing_ok=True)
-                        continue
-
-                    part_path.replace(file_path)
-                    used_ids.add(video_id)
-                    used_hashes.add(digest)
-                    success_count += 1
-                    found = True
-                    print(f"    -> Accepted unique visual: ID={video_id}, hash={digest[:12]}")
-                    break
-
-                time.sleep(0.5)
-            except Exception as exc:
-                print(f"    [!] Search error: {exc}")
-
-        if not found:
-            print(f"ERROR: No unique visual found for shot {shot_num}.")
-            print("Production will stop rather than reuse a shot.")
+        if not selected:
+            print(f"ERROR: No sufficiently different Pexels video found for shot {shot_num}.")
+            print("The quality gate will not permit a repeated/placeholder visual.")
             return 1
 
-    print("=" * 80)
-    print(f"DOWNLOAD COMPLETE. {success_count}/{len(shots)} UNIQUE SHOTS ACQUIRED.")
-    print("=" * 80)
+        query, score, video, link, preview_hash = selected
+        target = OUTPUT_DIR / f"shot_{shot_num:03d}.mp4"
+        part = target.with_suffix(".part")
+
+        if not download_candidate(link, part):
+            print(f"ERROR: Could not download selected visual for shot {shot_num}.")
+            return 1
+
+        digest = sha256_file(part)
+        actual_duration = ffprobe_duration(part)
+        if digest in used_hashes:
+            print(f"ERROR: Binary duplicate detected for Pexels ID {video.get('id')}.")
+            part.unlink(missing_ok=True)
+            return 1
+
+        source_hash = video_frame_fingerprint(part)
+        if source_hash and used_preview_hashes:
+            nearest = min(hamming(source_hash, old) for old in used_preview_hashes if old)
+            if nearest < NEAR_DUP_DHASH:
+                print(
+                    f"ERROR: Near-duplicate visual detected for shot {shot_num} "
+                    f"(dHash distance {nearest})."
+                )
+                part.unlink(missing_ok=True)
+                return 1
+
+        part.replace(target)
+        video_id = str(video.get("id"))
+        used_ids.add(video_id)
+        used_hashes.add(digest)
+        if source_hash:
+            used_preview_hashes.append(source_hash)
+
+        source_rows.append(
+            {
+                "shot_number": shot_num,
+                "source": "Pexels",
+                "pexels_id": video_id,
+                "pexels_url": video.get("url"),
+                "photographer": video.get("user", {}).get("name"),
+                "query": query,
+                "requested_duration": requested_duration,
+                "source_duration": actual_duration,
+                "width": video.get("width"),
+                "height": video.get("height"),
+                "license": "Pexels license; attribution included in publish package",
+                "sha256": digest,
+            }
+        )
+        print(
+            f"    -> ACCEPTED Pexels ID={video_id}; score={score:.2f}; "
+            f"duration={actual_duration:.2f}s"
+        )
+        time.sleep(0.35)
+
+    MANIFEST_FILE.write_text(
+        json.dumps(
+            {
+                "version": "6.0",
+                "retry_pass": RETRY_PASS,
+                "shots": source_rows,
+            },
+            indent=2,
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
+
+    print("=" * 82)
+    print(f"DOWNLOAD COMPLETE: {len(source_rows)}/{len(shots)} real unique Pexels shots")
+    print(f"Source manifest: {MANIFEST_FILE}")
+    print("=" * 82)
     return 0
 
 
 if __name__ == "__main__":
-    raise SystemExit(download_visuals())
+    raise SystemExit(main())
