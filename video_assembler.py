@@ -95,58 +95,79 @@ def is_important(word: str, terms: set[str]) -> bool:
     )
 
 
-def caption_chunks(text: str, max_words: int = 3, max_chars: int = 31) -> list[list[str]]:
-    words = text.split()
-    chunks: list[list[str]] = []
-    current: list[str] = []
-    chars = 0
+def caption_words(text: str) -> list[str]:
+    cleaned = clean_caption(text)
+    return cleaned.split() if cleaned else []
 
-    for word in words:
-        extra = len(word) if not current else len(word) + 1
-        if current and (len(current) >= max_words or chars + extra > max_chars):
-            chunks.append(current)
-            current = []
-            chars = 0
-        current.append(word)
-        chars += extra
 
-    if current:
-        chunks.append(current)
-    return chunks
+def caption_word_groups(words: list[str], window: int = 4) -> list[list[str]]:
+    if not words:
+        return []
+    if len(words) <= window:
+        return [words]
+    groups = []
+    for i in range(len(words)):
+        left = max(0, i - (window - 1) // 2)
+        right = min(len(words), left + window)
+        left = max(0, right - window)
+        groups.append(words[left:right])
+    return groups
+
+
+def is_number_like(word: str) -> bool:
+    return bool(re.search(r"\d", word)) or bool(re.search(r"[$€£]\s*\d", word))
+
+
+def colorize_word(word: str, active: bool, terms: set[str]) -> str:
+    safe = ass_escape(word)
+    if is_important(word, terms):
+        # Gold/yellow for important facts, companies, metrics and named entities.
+        return r"{\c&H00FFFF&\b1}" + safe + r"{\c&H00FFFFFF&\b0}"
+    if active:
+        # Cyan/blue for the currently spoken word.
+        return r"{\c&HFFFF00&\b1}" + safe + r"{\c&H00FFFFFF&\b0}"
+    if is_number_like(word):
+        # Third accent color for numbers/currency.
+        return r"{\c&H66CCFF&\b1}" + safe + r"{\c&H00FFFFFF&\b0}"
+    return safe
 
 
 def timed_caption_events(
     text: str, start: float, end: float, terms: set[str]
 ) -> list[tuple[float, float, str]]:
-    chunks = caption_chunks(text)
-    if not chunks:
+    words = caption_words(text)
+    if not words:
         return []
 
-    weights = [
-        sum(max(1, len(re.sub(r"[^A-Za-z0-9]", "", w))) for w in chunk)
-        for chunk in chunks
-    ]
+    clean_words = [re.sub(r"\s+", " ", w).strip() for w in words]
+    weights = [max(1, len(re.sub(r"[^A-Za-z0-9]", "", w))) for w in clean_words]
     total_weight = max(1, sum(weights))
     duration = max(0.1, end - start)
+    word_times: list[tuple[float, float]] = []
     cursor = start
+
+    for i, weight in enumerate(weights):
+        portion = duration * weight / total_weight
+        next_cursor = end if i == len(weights) - 1 else min(end, cursor + portion)
+        # Keep each word on screen long enough to read while retaining a fast,
+        # documentary "karaoke" feel.
+        next_cursor = max(cursor + 0.16, next_cursor)
+        if i == len(weights) - 1:
+            next_cursor = end
+        word_times.append((cursor, min(end, next_cursor)))
+        cursor = min(end, next_cursor)
+
     events: list[tuple[float, float, str]] = []
+    groups = caption_word_groups(clean_words, window=4)
 
-    for i, (chunk, weight) in enumerate(zip(chunks, weights)):
-        seg = duration * weight / total_weight
-        seg_end = end if i == len(chunks) - 1 else min(end, cursor + seg)
-
-        rendered: list[str] = []
-        for word in chunk:
-            safe = ass_escape(word)
-            if is_important(word, terms):
-                rendered.append(r"{\c&H00FFFF&\b1}" + safe + r"{\c&H00FFFFFF&\b0}")
-            else:
-                rendered.append(safe)
-
-        events.append(
-            (cursor, max(cursor + 0.06, seg_end), " ".join(rendered))
-        )
-        cursor = seg_end
+    for i, (ws, we) in enumerate(word_times):
+        group = groups[i]
+        # Keep the current spoken word visually centered in the displayed window.
+        rendered = []
+        for word in group:
+            active = word == clean_words[i]
+            rendered.append(colorize_word(word, active, terms))
+        events.append((ws, max(ws + 0.12, we), " ".join(rendered)))
 
     return events
 
@@ -179,8 +200,8 @@ def write_caption_files(rows: list[tuple[float, float, str]]) -> int:
             "Alignment, MarginL, MarginR, MarginV, Encoding\n"
         )
         f.write(
-            "Style: Default,DejaVu Sans,32,&H00FFFFFF,&H00FFFFFF,&H000B0B0B,"
-            "&H00000000,1,0,0,0,100,100,0,0,1,4,1,2,80,80,90,1\n\n"
+            "Style: Default,DejaVu Sans,42,&H00FFFFFF,&H00FFFFFF,&H00101010,"
+            "&H96000000,1,0,0,0,100,100,0,0,1,3,2,2,90,90,75,1\n\n"
         )
         f.write("[Events]\n")
         f.write(
@@ -189,11 +210,11 @@ def write_caption_files(rows: list[tuple[float, float, str]]) -> int:
         )
         for start, end, text in events:
             f.write(
-                f"Dialogue: 0,{ass_time(start)},{ass_time(end)},Default,,0,0,0,,{text}\n"
+                f"Dialogue: 0,{ass_time(start)},{ass_time(end)},Default,,0,0,0,,"
+                f"{{\\an2\\bord3\\shad2}}{text}\n"
             )
 
     return len(events)
-
 
 def hash_file(path: Path) -> str:
     h = hashlib.sha256()
