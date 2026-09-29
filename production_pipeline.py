@@ -16,6 +16,7 @@ STEPS = [
     "visual_concept_generator.py",
 ]
 
+
 def run(script: str) -> bool:
     print("\n" + "=" * 72)
     print("PRODUCTION:", script)
@@ -25,6 +26,7 @@ def run(script: str) -> bool:
         print(f"FAILED: {script} (exit {result.returncode})")
         return False
     return True
+
 
 def main() -> int:
     selection = ROOT / "research" / "final_story_selection" / "final_story_selection.json"
@@ -44,8 +46,12 @@ def main() -> int:
         if not run("fallback_visual_generator.py"):
             return 1
 
-    if not run("video_assembler.py"):
-        return 1
+    # Original locally generated documentary music + timed SFX are now part
+    # of every production, not optional extras.
+    for script in ("music_generator.py", "sfx_generator.py", "video_assembler.py"):
+        if not run(script):
+            return 1
+
     if not run("youtube_metadata_generator.py"):
         return 1
 
@@ -54,7 +60,10 @@ def main() -> int:
     print("=" * 72)
     print("Final video:", ROOT / "output" / "final_youtube_video.mp4")
     print("Publish package:", ROOT / "output" / "youtube_publish_package.txt")
+    print("Music:", ROOT / "music" / "background.mp3")
+    print("SFX:", ROOT / "sfx" / "sfx_track.mp3")
     return 0
+
 
 if __name__ == "__main__":
     raise SystemExit(main())
