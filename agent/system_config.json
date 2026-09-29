@@ -127,6 +127,17 @@
       "outro_seconds": 8,
       "lip_sync": "audio_amplitude_driven",
       "future_backend": "replaceable"
+    },
+    "captions": {
+      "style": "professional_word_level_karaoke",
+      "words_on_screen": 4,
+      "primary_color": "white",
+      "active_word_color": "cyan",
+      "important_word_color": "yellow",
+      "number_color": "light_blue",
+      "font_size": 42,
+      "background": "subtle_dark_translucent",
+      "minimum_event_seconds": 0.16
     }
   },
   "visual_policy": {
@@ -142,7 +153,12 @@
     "unverified_copyrighted_reuploads": "PROHIBITED",
     "every_asset_requires_source_record": true,
     "every_asset_requires_license_status": true,
-    "repeated_clip_within_video": false
+    "repeated_clip_within_video": false,
+    "primary_source_required": true,
+    "generic_procedural_fallback": "DISABLED_FOR_PRODUCTION",
+    "near_duplicate_dhash_threshold": 20,
+    "max_visual_retry_passes": 2,
+    "pexels_attribution_required": true
   },
   "ai": {
     "cloud_provider": "Google Gemini",
@@ -156,7 +172,24 @@
     "allow_generate_content_fallback": true,
     "local_model": "llama3.2",
     "local_model_role": "optional_cpu_fallback_for_small_noncritical_tasks",
-    "never_make_local_llm_a_single_point_of_failure": true
+    "never_make_local_llm_a_single_point_of_failure": true,
+    "video_generation": {
+      "provider": "Google Veo 3.1 Fast via Gemini API",
+      "enabled_by_environment": "ENABLE_VEO=true",
+      "max_shots_per_video": 8,
+      "resolution": "720p",
+      "target_duration_seconds": [
+        4,
+        6
+      ],
+      "fallback": "retain_Pexels_clip_on_failure",
+      "note": "Google Flow is the creator UI; programmatic automation uses the Gemini/Veo API."
+    },
+    "final_video_qc": {
+      "provider": "Gemini 3.8 Flash",
+      "enabled_by_environment": "ENABLE_AI_QC=true",
+      "action_on_fail": "rebuild_visual_layer"
+    }
   },
   "runtime": {
     "fail_fast_on_missing_secrets": true,
