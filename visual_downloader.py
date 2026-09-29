@@ -235,6 +235,11 @@ def pick_video(videos: list[dict], requested_duration: float, used_ids: set[str]
                 except Exception:
                     pass
 
+        if preview_hash and used_preview_hashes:
+            nearest = min(hamming(preview_hash, old) for old in used_preview_hashes if old)
+            if nearest < NEAR_DUP_DHASH:
+                continue
+
         score = candidate_score(video, requested_duration, preview_hash, used_preview_hashes)
         ranked.append((score, video, link, preview_hash))
 
