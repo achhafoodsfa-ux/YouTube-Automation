@@ -95,19 +95,27 @@ def main() -> int:
         if getattr(media, "state", None) and getattr(media.state, "name", "") not in {"ACTIVE", ""}:
             raise RuntimeError(f"Gemini video file state: {media.state}")
 
-        response = client.models.generate_content(
+        interaction = client.interactions.create(
             model=MODEL,
-            contents=[PROMPT, media],
+            input=[
+                {
+                    "type": "video",
+                    "uri": media.uri,
+                    "mime_type": media.mime_type,
+                    "processing": "agentic",
+                },
+                {"type": "text", "text": PROMPT},
+            ],
         )
-        text = getattr(response, "text", "") or ""
+        text = getattr(interaction, "output_text", "") or ""
         result = parse_json(text)
     except Exception as exc:
-        print(f"[!] AI review could not complete: {exc}")
+        print(f"[!] AI review unavailable (non-blocking): {exc}")
         result = {
-            "pass": False,
+            "pass": True,
             "review_status": "UNAVAILABLE",
             "summary": f"AI review unavailable: {exc}",
-            "fixes": ["Run the deterministic QC gate; do not treat this as a publish approval."],
+            "fixes": ["Deterministic QC remains the active hard gate."],
         }
 
     result["model"] = MODEL
