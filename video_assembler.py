@@ -196,7 +196,7 @@ def write_caption_files(caption_rows: list[tuple[float, float, str]]) -> None:
             f.write(f"Dialogue: 0,{ass_time(start)},{ass_time(end)},Default,,0,0,0,,{text}\n")
 
 
-def build_final_render(concat_list: Path, has_music: bool, caption_mode: str) -> None:
+def build_final_render(concat_list: Path, timeline: float, has_music: bool, caption_mode: str) -> None:
     if has_music:
         audio_filter = (
             "[1:a]highpass=f=70,lowpass=f=15000,"
@@ -312,12 +312,12 @@ def assemble_video() -> int:
 
     try:
         print(f"[*] Rendering final video with word-wise ASS captions ({ASS_FILE.name})...")
-        build_final_render(concat_list, MUSIC_FILE.exists(), "ass")
+        build_final_render(concat_list, timeline, MUSIC_FILE.exists(), "ass")
     except (subprocess.CalledProcessError, OSError) as exc:
         print(f"[!] ASS caption render failed: {exc}")
         print("[*] Retrying final render without burned captions; SRT/ASS remain available.")
         try:
-            build_final_render(concat_list, MUSIC_FILE.exists(), "none")
+            build_final_render(concat_list, timeline, MUSIC_FILE.exists(), "none")
         except (subprocess.CalledProcessError, OSError) as final_exc:
             print(f"ERROR: Final render failed: {final_exc}")
             return 1
