@@ -27,8 +27,8 @@ RETRY_PASS = int(os.environ.get("VISUAL_RETRY", "0"))
 TIMEOUT_SEARCH = 20
 TIMEOUT_DOWNLOAD = 45
 PER_PAGE = 40
-MAX_PAGES_PER_QUERY = 3
-NEAR_DUP_DHASH = 20
+MAX_PAGES_PER_QUERY = 6
+NEAR_DUP_DHASH = 16
 
 
 def sha256_file(path: Path) -> str:
@@ -121,6 +121,8 @@ def normalized_query_parts(shot: dict) -> list[str]:
         query,
         " ".join(query.split() + ["close up"]),
         " ".join(query.split() + ["wide shot"]),
+        " ".join(query.split() + ["cinematic"]),
+        " ".join(query.split() + ["documentary"]),
         idea[:80],
     ]
 
@@ -235,11 +237,6 @@ def pick_video(videos: list[dict], requested_duration: float, used_ids: set[str]
                 except Exception:
                     pass
 
-        if preview_hash and used_preview_hashes:
-            nearest = min(hamming(preview_hash, old) for old in used_preview_hashes if old)
-            if nearest < NEAR_DUP_DHASH:
-                continue
-
         score = candidate_score(video, requested_duration, preview_hash, used_preview_hashes)
         ranked.append((score, video, link, preview_hash))
 
@@ -247,7 +244,7 @@ def pick_video(videos: list[dict], requested_duration: float, used_ids: set[str]
         return None
 
     ranked.sort(key=lambda x: x[0], reverse=True)
-    return ranked[0]
+    return ranked[:12]
 
 
 def main() -> int:
@@ -297,8 +294,18 @@ def main() -> int:
                 used_preview_hashes,
             )
             if picked:
-                selected = (query, *picked)
-                break
+                for candidate in picked:
+                    score, video, link, preview_hash = candidate
+                    if preview_hash and used_preview_hashes:
+                        nearest = min(hamming(preview_hash, old) for old in used_preview_hashes if old)
+                        if nearest >= NEAR_DUP_DHASH:
+                            selected = (query, score, video, link, preview_hash)
+                            break
+                if not selected:
+                    score, video, link, preview_hash = picked[0]
+                    selected = (query, score, video, link, preview_hash)
+                if selected:
+                    break
             time.sleep(0.2)
 
         if not selected:
