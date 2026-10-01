@@ -281,6 +281,7 @@ def main() -> int:
     used_preview_hashes: list[bytes] = []
     source_rows: list[dict] = []
 
+    missing_shots: list[dict] = []
     for shot in shots:
         shot_num = int(shot["shot_number"])
         requested_duration = max(2.5, min(6.0, float(shot.get("estimated_duration", 4.0))))
@@ -323,9 +324,13 @@ def main() -> int:
             time.sleep(0.35)
 
         if not candidate_pool:
-            print(f"ERROR: No sufficiently different Pexels candidate found for shot {shot_num}.")
-            print("The quality gate will not permit a repeated/placeholder visual.")
-            return 1
+            print(f"[Pexels] No sufficiently different candidate for shot {shot_num}; deferring to AI visual fallback.")
+            missing_shots.append({
+                "shot_number": shot_num,
+                "reason": "no_unique_pexels_candidate",
+                "search_queries": queries,
+            })
+            continue
 
         candidate_pool.sort(key=lambda x: x[0], reverse=True)
         accepted = False
@@ -399,11 +404,29 @@ def main() -> int:
             break
 
         if not accepted:
-            print(f"ERROR: All Pexels candidates failed uniqueness/download checks for shot {shot_num}.")
-            print("The quality gate will not permit a repeated/placeholder visual.")
-            return 1
+            print(f"[Pexels] All candidates failed uniqueness/download checks for shot {shot_num}; deferring to AI visual fallback.")
+            missing_shots.append({
+                "shot_number": shot_num,
+                "reason": "all_candidates_failed_uniqueness_or_download",
+                "search_queries": queries,
+            })
+            continue
 
         time.sleep(0.35)
+
+    (OUTPUT_DIR / "missing_visuals.json").write_text(
+        json.dumps(
+            {
+                "version": "1.0",
+                "count": len(missing_shots),
+                "shots": missing_shots,
+                "requires_ai_fallback": bool(missing_shots),
+            },
+            indent=2,
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
 
     MANIFEST_FILE.write_text(
         json.dumps(
@@ -419,7 +442,8 @@ def main() -> int:
     )
 
     print("=" * 82)
-    print(f"DOWNLOAD COMPLETE: {len(source_rows)}/{len(shots)} real unique Pexels shots")
+    print(f"DOWNLOAD COMPLETE: {len(source_rows)}/{len(shots)} Pexels shots")
+    print(f"AI FALLBACK REQUIRED: {len(missing_shots)} shots")
     print(f"Source manifest: {MANIFEST_FILE}")
     print("=" * 82)
     return 0
