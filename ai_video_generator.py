@@ -27,16 +27,32 @@ def run(cmd: list[str]) -> None:
 
 
 def choose_shots(shots: list[dict]) -> list[dict]:
+    missing_file = VISUALS_DIR / "missing_visuals.json"
+    missing_numbers: set[int] = set()
+    if missing_file.exists():
+        try:
+            data = json.loads(missing_file.read_text(encoding="utf-8"))
+            missing_numbers = {int(x["shot_number"]) for x in data.get("shots", [])}
+        except Exception:
+            missing_numbers = set()
+
     trigger_terms = (
         "robot", "server", "laboratory", "newsroom", "developer",
         "warehouse", "factory", "human machine", "computer", "meeting"
     )
-    candidates = []
+
+    # Missing Pexels assets are always highest priority. This makes Veo a true
+    # fallback rather than merely an optional replacement for selected shots.
+    missing = [s for s in shots if int(s.get("shot_number", 0)) in missing_numbers]
+    remaining = []
     for shot in shots:
+        if int(shot.get("shot_number", 0)) in missing_numbers:
+            continue
         blob = f"{shot.get('visual_idea','')} {shot.get('search_query','')}".lower()
         if shot.get("ai_video_candidate") or any(term in blob for term in trigger_terms):
-            candidates.append(shot)
-    return candidates[:MAX_SHOTS]
+            remaining.append(shot)
+
+    return (missing + remaining)[:MAX_SHOTS]
 
 
 def generate_video(prompt: str, duration_seconds: int, outfile: Path) -> None:
@@ -143,6 +159,7 @@ def main() -> int:
         return 0
 
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    print(f"Veo priority shots: {len(selected)}")
 
     for shot in selected:
         n = int(shot["shot_number"])
