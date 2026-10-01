@@ -302,14 +302,10 @@ def main() -> int:
                 video_id = str(video.get("id") or "")
                 if not video_id or video_id in seen_candidate_ids:
                     continue
-                if preview_hash and used_preview_hashes:
-                    nearest = min(
-                        hamming(preview_hash, old)
-                        for old in used_preview_hashes
-                        if old
-                    )
-                    if nearest < NEAR_DUP_DHASH:
-                        continue
+                # Keep candidates even when the search-preview fingerprint looks
+                # similar. Preview frames are frequently the same opening composition
+                # even when the actual clips diverge. The definitive uniqueness check
+                # happens after download on a real video frame.
                 seen_candidate_ids.add(video_id)
                 candidate_pool.append((score, video, link, preview_hash, query))
             time.sleep(0.2)
