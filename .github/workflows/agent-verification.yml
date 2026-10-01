@@ -179,7 +179,7 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PEXELS_SECRET_CONFIGURED: ${{ secrets.PEXELS_API_KEY != '' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          ENABLE_VEO: ${{ secrets.ENABLE_VEO || 'false' }}
+          ENABLE_VEO: "true"
           VEO_MAX_SHOTS: "4"
           ENABLE_AI_QC: "true"
           MAX_VISUAL_RETRIES: "2"
