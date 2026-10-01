@@ -27,7 +27,8 @@ RETRY_PASS = int(os.environ.get("VISUAL_RETRY", "0"))
 TIMEOUT_SEARCH = 20
 TIMEOUT_DOWNLOAD = 45
 PER_PAGE = 40
-MAX_PAGES_PER_QUERY = 6
+MAX_PAGES_PER_QUERY = 1
+MAX_SEARCHES_PER_SHOT = 2
 NEAR_DUP_DHASH = 20
 
 
@@ -190,6 +191,9 @@ def search_videos(query: str, headers: dict[str, str]) -> list[dict]:
                 },
                 timeout=TIMEOUT_SEARCH,
             )
+            if resp.status_code == 429:
+                print(f"    [!] Pexels rate limit (429) for '{query}'; moving to next query.")
+                return results
             if resp.status_code != 200:
                 print(f"    [!] Pexels search {resp.status_code} for '{query}'")
                 continue
@@ -288,9 +292,13 @@ def main() -> int:
         candidate_pool: list[tuple[float, dict, str, bytes, str]] = []
         seen_candidate_ids: set[str] = set()
 
+        searches_done = 0
         for query in queries:
+            if searches_done >= MAX_SEARCHES_PER_SHOT:
+                break
             print(f"[Shot {shot_num:03d}] Searching real footage: '{query}'")
             videos = search_videos(query, headers)
+            searches_done += 1
             picked = pick_video(
                 videos,
                 requested_duration,
@@ -308,7 +316,11 @@ def main() -> int:
                 # happens after download on a real video frame.
                 seen_candidate_ids.add(video_id)
                 candidate_pool.append((score, video, link, preview_hash, query))
-            time.sleep(0.2)
+            # One good search normally provides enough candidates. Stop early to
+            # avoid hammering the free Pexels search endpoint and triggering 429s.
+            if len(candidate_pool) >= 12:
+                break
+            time.sleep(0.35)
 
         if not candidate_pool:
             print(f"ERROR: No sufficiently different Pexels candidate found for shot {shot_num}.")
