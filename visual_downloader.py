@@ -28,7 +28,7 @@ TIMEOUT_SEARCH = 20
 TIMEOUT_DOWNLOAD = 45
 PER_PAGE = 40
 MAX_PAGES_PER_QUERY = 6
-NEAR_DUP_DHASH = 16
+NEAR_DUP_DHASH = 20
 
 
 def sha256_file(path: Path) -> str:
@@ -281,7 +281,12 @@ def main() -> int:
         shot_num = int(shot["shot_number"])
         requested_duration = max(2.5, min(6.0, float(shot.get("estimated_duration", 4.0))))
         queries = normalized_query_parts(shot)
-        selected = None
+
+        # Build a pool of ranked candidates across all query variants. Do not commit
+        # to the first result: the first downloaded clip may fail the final frame
+        # fingerprint test even when another Pexels candidate would be unique.
+        candidate_pool: list[tuple[float, dict, str, bytes, str]] = []
+        seen_candidate_ids: set[str] = set()
 
         for query in queries:
             print(f"[Shot {shot_num:03d}] Searching real footage: '{query}'")
@@ -293,79 +298,103 @@ def main() -> int:
                 used_hashes,
                 used_preview_hashes,
             )
-            if picked:
-                for candidate in picked:
-                    score, video, link, preview_hash = candidate
-                    if preview_hash and used_preview_hashes:
-                        nearest = min(hamming(preview_hash, old) for old in used_preview_hashes if old)
-                        if nearest >= NEAR_DUP_DHASH:
-                            selected = (query, score, video, link, preview_hash)
-                            break
-                if not selected:
-                    score, video, link, preview_hash = picked[0]
-                    selected = (query, score, video, link, preview_hash)
-                if selected:
-                    break
+            for score, video, link, preview_hash in (picked or []):
+                video_id = str(video.get("id") or "")
+                if not video_id or video_id in seen_candidate_ids:
+                    continue
+                if preview_hash and used_preview_hashes:
+                    nearest = min(
+                        hamming(preview_hash, old)
+                        for old in used_preview_hashes
+                        if old
+                    )
+                    if nearest < NEAR_DUP_DHASH:
+                        continue
+                seen_candidate_ids.add(video_id)
+                candidate_pool.append((score, video, link, preview_hash, query))
             time.sleep(0.2)
 
-        if not selected:
-            print(f"ERROR: No sufficiently different Pexels video found for shot {shot_num}.")
+        if not candidate_pool:
+            print(f"ERROR: No sufficiently different Pexels candidate found for shot {shot_num}.")
             print("The quality gate will not permit a repeated/placeholder visual.")
             return 1
 
-        query, score, video, link, preview_hash = selected
-        target = OUTPUT_DIR / f"shot_{shot_num:03d}.mp4"
-        part = target.with_suffix(".part")
+        candidate_pool.sort(key=lambda x: x[0], reverse=True)
+        accepted = False
 
-        if not download_candidate(link, part):
-            print(f"ERROR: Could not download selected visual for shot {shot_num}.")
-            return 1
+        # Try multiple real Pexels candidates until one passes the actual downloaded
+        # frame fingerprint test. This fixes false failures where the top-ranked
+        # candidate is too similar but a lower-ranked candidate is usable.
+        for score, video, link, preview_hash, query in candidate_pool:
+            target = OUTPUT_DIR / f"shot_{shot_num:03d}.mp4"
+            part = target.with_suffix(".part")
 
-        digest = sha256_file(part)
-        actual_duration = ffprobe_duration(part)
-        if digest in used_hashes:
-            print(f"ERROR: Binary duplicate detected for Pexels ID {video.get('id')}.")
-            part.unlink(missing_ok=True)
-            return 1
+            print(
+                f"    -> Trying Pexels ID={video.get('id')} "
+                f"score={score:.2f} from query '{query}'"
+            )
 
-        source_hash = video_frame_fingerprint(part)
-        if source_hash and used_preview_hashes:
-            nearest = min(hamming(source_hash, old) for old in used_preview_hashes if old)
-            if nearest < NEAR_DUP_DHASH:
-                print(
-                    f"ERROR: Near-duplicate visual detected for shot {shot_num} "
-                    f"(dHash distance {nearest})."
-                )
+            if not download_candidate(link, part):
+                continue
+
+            digest = sha256_file(part)
+            actual_duration = ffprobe_duration(part)
+
+            if digest in used_hashes:
+                print(f"    [!] Binary duplicate detected for Pexels ID {video.get('id')}; trying next candidate.")
                 part.unlink(missing_ok=True)
-                return 1
+                continue
 
-        part.replace(target)
-        video_id = str(video.get("id"))
-        used_ids.add(video_id)
-        used_hashes.add(digest)
-        if source_hash:
-            used_preview_hashes.append(source_hash)
+            source_hash = video_frame_fingerprint(part)
+            if source_hash and used_preview_hashes:
+                nearest = min(
+                    hamming(source_hash, old)
+                    for old in used_preview_hashes
+                    if old
+                )
+                if nearest < NEAR_DUP_DHASH:
+                    print(
+                        f"    [!] Near-duplicate visual for shot {shot_num} "
+                        f"(dHash distance {nearest}); trying next candidate."
+                    )
+                    part.unlink(missing_ok=True)
+                    continue
 
-        source_rows.append(
-            {
-                "shot_number": shot_num,
-                "source": "Pexels",
-                "pexels_id": video_id,
-                "pexels_url": video.get("url"),
-                "photographer": video.get("user", {}).get("name"),
-                "query": query,
-                "requested_duration": requested_duration,
-                "source_duration": actual_duration,
-                "width": video.get("width"),
-                "height": video.get("height"),
-                "license": "Pexels license; attribution included in publish package",
-                "sha256": digest,
-            }
-        )
-        print(
-            f"    -> ACCEPTED Pexels ID={video_id}; score={score:.2f}; "
-            f"duration={actual_duration:.2f}s"
-        )
+            part.replace(target)
+            video_id = str(video.get("id"))
+            used_ids.add(video_id)
+            used_hashes.add(digest)
+            if source_hash:
+                used_preview_hashes.append(source_hash)
+
+            source_rows.append(
+                {
+                    "shot_number": shot_num,
+                    "source": "Pexels",
+                    "pexels_id": video_id,
+                    "pexels_url": video.get("url"),
+                    "photographer": video.get("user", {}).get("name"),
+                    "query": query,
+                    "requested_duration": requested_duration,
+                    "source_duration": actual_duration,
+                    "width": video.get("width"),
+                    "height": video.get("height"),
+                    "license": "Pexels license; attribution included in publish package",
+                    "sha256": digest,
+                }
+            )
+            print(
+                f"    -> ACCEPTED Pexels ID={video_id}; score={score:.2f}; "
+                f"duration={actual_duration:.2f}s"
+            )
+            accepted = True
+            break
+
+        if not accepted:
+            print(f"ERROR: All Pexels candidates failed uniqueness/download checks for shot {shot_num}.")
+            print("The quality gate will not permit a repeated/placeholder visual.")
+            return 1
+
         time.sleep(0.35)
 
     MANIFEST_FILE.write_text(
