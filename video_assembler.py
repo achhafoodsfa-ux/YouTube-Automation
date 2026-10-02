@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import math
 import re
 import shutil
 import subprocess
@@ -51,6 +52,26 @@ def ass_time(seconds: float) -> str:
 
 def run(cmd: list[str]) -> None:
     subprocess.run(cmd, check=True)
+
+
+def ffprobe_duration(path: Path) -> float:
+    """Return a media file's duration, rejecting invalid ffprobe output."""
+    output = subprocess.check_output(
+        [
+            "ffprobe", "-v", "error",
+            "-show_entries", "format=duration",
+            "-of", "default=noprint_wrappers=1:nokey=1",
+            str(path),
+        ],
+        text=True,
+    ).strip()
+    try:
+        duration = float(output)
+    except ValueError as exc:
+        raise ValueError(f"ffprobe returned an invalid duration for {path}: {output!r}") from exc
+    if not math.isfinite(duration) or duration <= 0:
+        raise ValueError(f"ffprobe returned a non-positive or non-finite duration for {path}: {output!r}")
+    return duration
 
 
 def normalized_key(word: str) -> str:
@@ -319,6 +340,7 @@ def build_final_render(
     ]
 
     filters = []
+    voice_duration = None
     if timeline_duration is not None:
         voice_duration = ffprobe_duration(VOICE_FILE)
         # The shot planner rounds individual shot lengths, which can leave the
@@ -337,7 +359,7 @@ def build_final_render(
         cmd += ["-vf", ",".join(filters)]
 
     if timeline_duration is not None:
-        cmd += ["-t", f"{max(timeline_duration, ffprobe_duration(VOICE_FILE)):.3f}"]
+        cmd += ["-t", f"{max(timeline_duration, voice_duration):.3f}"]
 
     cmd.append(str(FINAL_VIDEO))
     run(cmd)
