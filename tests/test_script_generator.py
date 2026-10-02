@@ -1,3 +1,5 @@
+import os
+import tempfile
 import unittest
 from unittest.mock import patch
 
@@ -5,6 +7,15 @@ import script_generator
 
 
 class ScriptLengthTests(unittest.TestCase):
+    def test_stale_script_is_removed_before_regeneration(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            path = os.path.join(temp_dir, "generated_script.txt")
+            with open(path, "w", encoding="utf-8") as file:
+                file.write("stale script from a previous run")
+            with patch.object(script_generator, "OUTPUT_FILE", path):
+                script_generator.remove_stale_output()
+            self.assertFalse(os.path.exists(path))
+
     def test_short_draft_is_expanded_and_validated(self):
         draft = "one two three"
         full_script = "one two three four five"

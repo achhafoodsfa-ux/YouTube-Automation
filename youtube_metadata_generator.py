@@ -16,9 +16,35 @@ OLLAMA_URL = "http://localhost:11434/api/generate"
 MODEL_NAME = "llama3.2"
 TIMEOUT_SECONDS = 180
 
-def build_prompt(title, script_text):
+def selection_is_publishable(selection):
+    selected = selection.get("selected_story") or {}
+    return (
+        selection.get("publish_allowed") is True
+        and selection.get("selection_mode") != "DEMO_PREVIEW"
+        and selected.get("publish_allowed") is not False
+        and selected.get("selection_mode") != "DEMO_PREVIEW"
+    )
+
+
+def package_status(selection):
+    if selection_is_publishable(selection):
+        return "PACKAGE STATUS: PUBLISH-READY — passed the configured publication gate."
+    return (
+        "PACKAGE STATUS: DEMO PREVIEW ONLY — NOT APPROVED FOR PUBLICATION OR UPLOAD.\n"
+        "The selected story has not passed the configured publication verification gate."
+    )
+
+
+def build_prompt(title, script_text, publishable=True):
+    mode_instruction = (
+        "The story passed the publication gate. Use only factual claims supported by the script."
+        if publishable
+        else "This is a non-publishable demo preview. Make no factual claims beyond the narration, "
+             "and do not imply the video is verified or approved for publication."
+    )
     return f"""You are an elite YouTube growth strategist for an "AI & Future Technology" channel.
-Based on the following verified story and script, generate the exact metadata needed to publish the video.
+Based on the following story and script, generate accurate video metadata.
+{mode_instruction}
 
 Original Story: {title}
 Script Snippet: {script_text[:1000]}...
@@ -52,13 +78,15 @@ def generate_metadata() -> int:
 
     with open(SELECTION_FILE, "r", encoding="utf-8") as f:
         selection = json.load(f)
-        story_title = selection.get("selected_story", {}).get("title", "AI Technology")
+        selected = selection.get("selected_story") or {}
+        story_title = selected.get("title", "AI Technology")
+    publishable = selection_is_publishable(selection)
 
     print("Analyzing script and generating SEO metadata...")
     
     payload = {
         "model": MODEL_NAME,
-        "prompt": build_prompt(story_title, script_text),
+        "prompt": build_prompt(story_title, script_text, publishable),
         "stream": False,
         "options": {"temperature": 0.6}
     }
@@ -68,8 +96,13 @@ def generate_metadata() -> int:
         response.raise_for_status()
         
         metadata = response.json().get("response", "").strip()
+        if not metadata:
+            print("ERROR: Ollama returned empty metadata.")
+            return 1
         
         with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+            f.write(package_status(selection))
+            f.write("\n\n")
             f.write(metadata)
             f.write("\n\nVISUAL SOURCE CREDITS:\n")
             if os.path.exists(VISUAL_MANIFEST):
@@ -90,12 +123,14 @@ def generate_metadata() -> int:
             else:
                 f.write("No Pexels manifest found. Do not publish until visual credits are verified.\n")
 
-        print("\nSUCCESS! Publishing package generated.")
+        print("\nSUCCESS! " + ("Publishing package generated." if publishable else "Demo preview package generated; publication remains blocked."))
         print(f"Saved to: {OUTPUT_FILE}")
         print("=" * 65)
+        return 0
 
     except Exception as e:
         print(f"\n[!] ERROR generating metadata: {e}")
+        return 1
 
 if __name__ == "__main__":
     generate_metadata()

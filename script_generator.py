@@ -60,6 +60,11 @@ def count_words(text):
     return len(str(text or "").split())
 
 
+def remove_stale_output():
+    if os.path.exists(OUTPUT_FILE):
+        os.remove(OUTPUT_FILE)
+
+
 def build_expansion_prompt(story_title, story_context, draft):
     return f"""You are revising an evidence-grounded YouTube documentary narration.
 
@@ -208,6 +213,9 @@ def generate_script() -> int:
     print(f"Connecting to Ollama model: {MODEL_NAME}...\n(This may take several minutes on a CPU. Please wait...)")
 
     os.makedirs(OUTPUT_DIR, exist_ok=True)
+    # The Actions cache may restore a script from an older story/run. Remove it
+    # before generating so a rejected draft cannot leave stale narration behind.
+    remove_stale_output()
     # 2. Generate and validate narration length before any downstream production.
     try:
         script_text = generate_valid_script(story_title, story_context)
