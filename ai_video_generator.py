@@ -69,7 +69,7 @@ def generate_video(prompt: str, duration_seconds: int, outfile: Path) -> None:
         "parameters": {
             "aspectRatio": "16:9",
             "resolution": "720p",
-            "durationSeconds": str(duration_seconds),
+            "durationSeconds": duration_seconds,
         },
     }
     headers = {
