@@ -9,6 +9,7 @@ VIDEO = ROOT / "output" / "final_youtube_video.mp4"
 VOICE = ROOT / "voice" / "voiceover.mp3"
 CAPTIONS = ROOT / "output" / "captions.ass"
 REPORT = ROOT / "output" / "render_quality_report.json"
+CONFIG = ROOT / "agent" / "system_config.json"
 
 
 def duration(path: Path) -> float:
@@ -37,6 +38,25 @@ def streams(path: Path) -> list[str]:
     return [x.strip() for x in out.splitlines() if x.strip()]
 
 
+def configured_duration_range() -> tuple[float, float]:
+    config = json.loads(CONFIG.read_text(encoding="utf-8"))
+    bounds = config["content_production"]["video_length_minutes"]
+    minimum = float(bounds["minimum"]) * 60
+    maximum = float(bounds["maximum"]) * 60
+    if minimum <= 0 or maximum < minimum:
+        raise ValueError("Invalid video_length_minutes configuration.")
+    return minimum, maximum
+
+
+def duration_range_issues(video_duration: float, minimum: float, maximum: float) -> list[str]:
+    issues = []
+    if video_duration < minimum:
+        issues.append(f"video_too_short={video_duration:.2f}s_minimum={minimum:.2f}s")
+    if video_duration > maximum:
+        issues.append(f"video_too_long={video_duration:.2f}s_maximum={maximum:.2f}s")
+    return issues
+
+
 def main() -> int:
     if not VIDEO.exists():
         print("ERROR: Final video missing.")
@@ -46,11 +66,13 @@ def main() -> int:
     video_duration = duration(VIDEO)
     voice_duration = duration(VOICE) if VOICE.exists() else 0.0
     stream_types = streams(VIDEO)
+    minimum_duration, maximum_duration = configured_duration_range()
 
     if "video" not in stream_types:
         issues.append("missing_video_stream")
     if "audio" not in stream_types:
         issues.append("missing_audio_stream")
+    issues.extend(duration_range_issues(video_duration, minimum_duration, maximum_duration))
     if voice_duration and abs(video_duration - voice_duration) > 1.5:
         issues.append(
             f"duration_mismatch_video={video_duration:.2f}s_voice={voice_duration:.2f}s"

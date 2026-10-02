@@ -20,10 +20,20 @@ MODEL = os.environ.get("VEO_MODEL", "veo-3.1-fast-generate-preview")
 ENABLED = os.environ.get("ENABLE_VEO", "false").lower() in {"1", "true", "yes"}
 MAX_SHOTS = int(os.environ.get("VEO_MAX_SHOTS", "8"))
 API_BASE = "https://generativelanguage.googleapis.com/v1beta"
+SUPPORTED_DURATIONS = (4, 6, 8)
 
 
 def run(cmd: list[str]) -> None:
     subprocess.run(cmd, check=True)
+
+
+def veo_duration_for(estimated_duration: float) -> int:
+    """Choose a supported Veo duration; downstream assembly trims to shot timing."""
+    try:
+        requested = float(estimated_duration)
+    except (TypeError, ValueError):
+        requested = 4.0
+    return min(SUPPORTED_DURATIONS, key=lambda duration: (abs(duration - requested), duration))
 
 
 def choose_shots(shots: list[dict]) -> list[dict]:
@@ -178,7 +188,7 @@ def main() -> int:
         raw_path = OUTPUT_DIR / f"shot_{n:03d}_veo_raw.mp4"
         temp_path = OUTPUT_DIR / f"shot_{n:03d}_veo_normalized.mp4"
 
-        target_duration = max(4, min(6, round(float(shot.get("estimated_duration", 4.0)))))
+        target_duration = veo_duration_for(shot.get("estimated_duration", 4.0))
         prompt = (
             "Create a photorealistic cinematic documentary b-roll shot. "
             "No text overlays, no fake news headlines, no watermarks, no logos, "

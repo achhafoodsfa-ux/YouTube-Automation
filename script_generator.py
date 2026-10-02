@@ -23,6 +23,11 @@ OLLAMA_URL = "http://localhost:11434/api/generate"
 MODEL_NAME = "llama3.2"
 # Increased timeout for CPU-based local generation
 TIMEOUT_SECONDS = 300 
+MIN_WORDS = int(os.environ.get("SCRIPT_MIN_WORDS", "1200"))
+MAX_WORDS = int(os.environ.get("SCRIPT_MAX_WORDS", "1600"))
+GENERATION_ATTEMPTS = max(1, int(os.environ.get("SCRIPT_GENERATION_ATTEMPTS", "3")))
+NUM_PREDICT = int(os.environ.get("SCRIPT_NUM_PREDICT", "3072"))
+NUM_CTX = int(os.environ.get("SCRIPT_NUM_CTX", "8192"))
 
 # ============================================================
 # PROMPT ENGINEERING
@@ -44,10 +49,94 @@ Rules:
 4. Use only claims supported by the verified evidence context. Do not invent numbers, quotes, capabilities, dates, or motives.
 5. Distinguish confirmed facts from analysis using careful language such as "the evidence shows" or "this could mean".
 6. Do not write visual instructions, camera directions, or music cues. Narration only.
-7. Produce approximately 1,200-1,600 words.
+7. Produce {MIN_WORDS}-{MAX_WORDS} words. Aim for about 1,400 words; do not stop after a short summary.
 8. Plain text only; no markdown.
+9. If the verified evidence cannot support a full-length narration without padding or speculation, return exactly: INSUFFICIENT_EVIDENCE
 
 Write the narration now:"""
+
+
+def count_words(text):
+    return len(str(text or "").split())
+
+
+def build_expansion_prompt(story_title, story_context, draft):
+    return f"""You are revising an evidence-grounded YouTube documentary narration.
+
+The previous draft is too short. Expand it into a complete narration of {MIN_WORDS}-{MAX_WORDS} words (aim for 1,400 words) about:
+{story_title}
+
+Use only the VERIFIED EVIDENCE CONTEXT below for factual claims. Preserve uncertainty. Do not invent facts, dates, quotes, numbers, company capabilities, or motives. Add useful explanation and context only when supported by the evidence. Do not repeat paragraphs or pad with generic statements. If the evidence cannot responsibly support this length, return exactly: INSUFFICIENT_EVIDENCE
+
+VERIFIED EVIDENCE CONTEXT:
+{story_context[:7000]}
+
+CURRENT DRAFT TO EXPAND:
+{draft}
+
+Return only the complete revised narration as plain text."""
+
+
+def build_concise_prompt(story_title, story_context, draft):
+    return f"""Revise the narration below to {MIN_WORDS}-{MAX_WORDS} words while preserving a complete 8-12 minute documentary structure. Keep every factual statement grounded in the verified evidence; do not add facts or remove essential qualifications. If the evidence cannot support this length, return exactly: INSUFFICIENT_EVIDENCE.
+
+VERIFIED STORY: {story_title}
+VERIFIED EVIDENCE CONTEXT:
+{story_context[:7000]}
+
+CURRENT DRAFT:
+{draft}
+
+Return only the complete revised narration as plain text."""
+
+
+def call_ollama(prompt):
+    payload = {
+        "model": MODEL_NAME,
+        "prompt": prompt,
+        "stream": False,
+        "options": {
+            "temperature": 0.5,
+            "top_p": 0.9,
+            "num_predict": NUM_PREDICT,
+            "num_ctx": NUM_CTX,
+        },
+    }
+    response = requests.post(OLLAMA_URL, json=payload, timeout=TIMEOUT_SECONDS)
+    response.raise_for_status()
+    script_text = response.json().get("response", "").strip()
+    if not script_text:
+        raise ValueError("Ollama returned an empty response.")
+    return script_text
+
+
+def generate_valid_script(story_title, story_context):
+    prompt = build_prompt(story_title, story_context)
+    script_text = ""
+
+    for attempt in range(1, GENERATION_ATTEMPTS + 1):
+        script_text = call_ollama(prompt).strip()
+        if script_text.upper() == "INSUFFICIENT_EVIDENCE":
+            print("ERROR: The verified evidence is insufficient for a full-length narration.")
+            return None
+
+        words = count_words(script_text)
+        print(f"Script generation attempt {attempt}/{GENERATION_ATTEMPTS}: {words} words")
+        if MIN_WORDS <= words <= MAX_WORDS:
+            return script_text
+
+        if attempt < GENERATION_ATTEMPTS:
+            prompt = (
+                build_expansion_prompt(story_title, story_context, script_text)
+                if words < MIN_WORDS
+                else build_concise_prompt(story_title, story_context, script_text)
+            )
+
+    print(
+        f"ERROR: Could not produce a {MIN_WORDS}-{MAX_WORDS}-word script after "
+        f"{GENERATION_ATTEMPTS} attempts; last draft had {count_words(script_text)} words."
+    )
+    return None
 
 
 # ============================================================
@@ -116,65 +205,34 @@ def generate_script() -> int:
     story_title = winner.get("title", "AI Technology Story")
     story_context = json.dumps({"evidence": winner.get("evidence", {}), "verification": winner.get("verification", {})}, indent=2, ensure_ascii=False)
     print(f"Target Story: {story_title}")
-    print(f"Connecting to Ollama model: {MODEL_NAME}...\n(This may take 1-3 minutes on a CPU. Please wait...)")
+    print(f"Connecting to Ollama model: {MODEL_NAME}...\n(This may take several minutes on a CPU. Please wait...)")
 
     os.makedirs(OUTPUT_DIR, exist_ok=True)
-    prompt = build_prompt(story_title, story_context)
-
-    # 2. Call Ollama API
-    payload = {
-        "model": MODEL_NAME,
-        "prompt": prompt,
-        "stream": False,
-        "options": {
-            "temperature": 0.7,
-            "top_p": 0.9
-        }
-    }
-
+    # 2. Generate and validate narration length before any downstream production.
     try:
-        response = requests.post(OLLAMA_URL, json=payload, timeout=TIMEOUT_SECONDS)
-        response.raise_for_status()
-        
-        result_json = response.json()
-        script_text = result_json.get("response", "").strip()
-        
+        script_text = generate_valid_script(story_title, story_context)
         if not script_text:
-            print("ERROR: Ollama returned an empty response.")
+            print("Production stopped before voiceover and visual generation.")
             return 2
 
-        # 3. Save the output
+        # 3. Save only a validated full-length script.
         with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
             f.write(script_text)
 
-        print(f"\nSUCCESS! Script generated successfully.")
-        print(f"Word count: ~{len(script_text.split())} words")
+        print("\nSUCCESS! Full-length script generated successfully.")
+        print(f"Word count: {count_words(script_text)} words")
         print(f"Saved to: {OUTPUT_FILE}")
         print("=" * 65)
 
     except requests.exceptions.Timeout:
-        print("\n[!] TIMEOUT ERROR: Ollama took too long to respond.")
-        print("    Creating a grounded DEMO PREVIEW script from the stored evidence so the video pipeline can still be tested.")
-        fallback = build_demo_fallback_script(story_title, data.get("selected_story", {}))
-        with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-            f.write(fallback)
-        print(f"DEMO FALLBACK SCRIPT saved to: {OUTPUT_FILE}")
-        return 0
+        print("\nERROR: Ollama timed out; refusing to continue with a short demo fallback script.")
+        return 2
     except requests.exceptions.ConnectionError:
-        print("\n[!] CONNECTION ERROR: Ollama is not reachable.")
-        print("    Creating a grounded DEMO PREVIEW script from the stored evidence.")
-        fallback = build_demo_fallback_script(story_title, data.get("selected_story", {}))
-        with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-            f.write(fallback)
-        print(f"DEMO FALLBACK SCRIPT saved to: {OUTPUT_FILE}")
-        return 0
+        print("\nERROR: Ollama is not reachable; refusing to continue with a short demo fallback script.")
+        return 2
     except Exception as e:
-        print(f"\n[!] UNEXPECTED ERROR: {e}")
-        fallback = build_demo_fallback_script(story_title, data.get("selected_story", {}))
-        with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-            f.write(fallback)
-        print(f"DEMO FALLBACK SCRIPT saved to: {OUTPUT_FILE}")
-        return 0
+        print(f"\nERROR: Script generation failed: {e}")
+        return 2
 
 if __name__ == "__main__":
     raise SystemExit(generate_script())
