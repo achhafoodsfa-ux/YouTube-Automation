@@ -70,7 +70,6 @@ def generate_video(prompt: str, duration_seconds: int, outfile: Path) -> None:
             "aspectRatio": "16:9",
             "resolution": "720p",
             "durationSeconds": str(duration_seconds),
-            "numberOfVideos": 1,
         },
     }
     headers = {
@@ -79,7 +78,11 @@ def generate_video(prompt: str, duration_seconds: int, outfile: Path) -> None:
     }
     start_url = f"{API_BASE}/models/{MODEL}:predictLongRunning"
     response = requests.post(start_url, headers=headers, json=payload, timeout=60)
-    response.raise_for_status()
+    if not response.ok:
+        detail = response.text[:2000].replace("\n", " ")
+        raise RuntimeError(
+            f"Veo API start failed ({response.status_code}): {detail}"
+        )
     operation = response.json()
     name = operation.get("name")
     if not name:
