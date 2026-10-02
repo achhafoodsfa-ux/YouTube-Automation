@@ -253,7 +253,11 @@ def render_shot(source: Path, target: Path, duration: float) -> None:
 
 
 def build_final_render(
-    concat_list: Path, has_music: bool, has_sfx: bool, caption_mode: bool
+    concat_list: Path,
+    has_music: bool,
+    has_sfx: bool,
+    caption_mode: bool,
+    timeline_duration: float | None = None,
 ) -> None:
     # Voice is split so it can drive sidechain ducking for both music and SFX
     # while remaining the main audible program.
@@ -312,12 +316,28 @@ def build_final_render(
         "-c:a", "aac",
         "-b:a", "192k",
         "-ar", "48000",
-        "-shortest",
     ]
+
+    filters = []
+    if timeline_duration is not None:
+        voice_duration = ffprobe_duration(VOICE_FILE)
+        # The shot planner rounds individual shot lengths, which can leave the
+        # assembled video a fraction shorter than the narration. Hold the final
+        # video frame long enough to cover the full voice track instead of allowing
+        # -shortest to trim the narration.
+        pad = max(0.0, voice_duration - timeline_duration)
+        if pad > 0.02:
+            filters.append(f"tpad=stop_mode=clone:stop_duration={pad:.3f}")
 
     if caption_mode:
         caption_path = ASS_FILE.as_posix().replace(":", r"\:")
-        cmd += ["-vf", f"subtitles='{caption_path}'"]
+        filters.append(f"subtitles='{caption_path}'")
+
+    if filters:
+        cmd += ["-vf", ",".join(filters)]
+
+    if timeline_duration is not None:
+        cmd += ["-t", f"{max(timeline_duration, ffprobe_duration(VOICE_FILE)):.3f}"]
 
     cmd.append(str(FINAL_VIDEO))
     run(cmd)
@@ -461,7 +481,7 @@ def assemble_video() -> int:
 
     try:
         print("[*] Rendering final timeline with music, SFX and highlighted captions...")
-        build_final_render(concat_list, True, True, True)
+        build_final_render(concat_list, True, True, True, timeline)
         try:
             apply_avatar_overlay(timeline)
         except (subprocess.CalledProcessError, OSError) as avatar_exc:
