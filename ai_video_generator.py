@@ -52,6 +52,14 @@ def choose_shots(shots: list[dict]) -> list[dict]:
         if shot.get("ai_video_candidate") or any(term in blob for term in trigger_terms):
             remaining.append(shot)
 
+    # Always select a small, deterministic Veo batch when the feature is enabled.
+    # This guarantees that ENABLE_VEO=true actually exercises the backend even when
+    # the LLM's shot metadata does not explicitly mark any candidates.
+    if len(missing) + len(remaining) < MAX_SHOTS:
+        already = {int(s.get("shot_number", 0)) for s in missing + remaining}
+        fallback = [s for s in shots if int(s.get("shot_number", 0)) not in already]
+        remaining.extend(fallback[: max(0, MAX_SHOTS - len(missing) - len(remaining))])
+
     return (missing + remaining)[:MAX_SHOTS]
 
 
