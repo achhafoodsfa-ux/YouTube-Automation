@@ -177,7 +177,7 @@ jobs:
       - name: Run production pipeline
         if: success()
         env:
-          OLLAMA_TIMEOUT: "300"
+          OLLAMA_TIMEOUT: "600"
           OLLAMA_URL: "http://127.0.0.1:11434/api/generate"
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PEXELS_SECRET_CONFIGURED: ${{ secrets.PEXELS_API_KEY != '' }}

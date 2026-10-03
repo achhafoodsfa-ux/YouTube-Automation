@@ -20,9 +20,16 @@ OUTPUT_DIR = os.path.join(PROJECT_ROOT, "scripts")
 OUTPUT_FILE = os.path.join(OUTPUT_DIR, "generated_script.txt")
 
 OLLAMA_URL = "http://localhost:11434/api/generate"
-MODEL_NAME = "llama3.2"
-# Increased timeout for CPU-based local generation
-TIMEOUT_SECONDS = 300 
+MODEL_NAME = os.environ.get("OLLAMA_MODEL", "llama3.2")
+TIMEOUT_SECONDS = int(os.environ.get("OLLAMA_TIMEOUT", "600"))
+with open(os.path.join(PROJECT_ROOT, "agent", "system_config.json"), "r", encoding="utf-8") as config_file:
+    PROJECT_CONFIG = json.load(config_file)
+MIN_VERIFIED_FACTS = int(
+    os.environ.get(
+        "SCRIPT_MIN_VERIFIED_FACTS",
+        str(PROJECT_CONFIG["content_production"].get("minimum_verified_facts_for_long_form", 5)),
+    )
+)
 MIN_WORDS = int(os.environ.get("SCRIPT_MIN_WORDS", "1200"))
 MAX_WORDS = int(os.environ.get("SCRIPT_MAX_WORDS", "1600"))
 GENERATION_ATTEMPTS = max(1, int(os.environ.get("SCRIPT_GENERATION_ATTEMPTS", "3")))
@@ -63,6 +70,12 @@ def count_words(text):
 def remove_stale_output():
     if os.path.exists(OUTPUT_FILE):
         os.remove(OUTPUT_FILE)
+
+
+def has_sufficient_verified_facts(selection):
+    evidence = (selection.get("evidence") or {})
+    facts = evidence.get("verified_facts") or []
+    return len(facts) >= MIN_VERIFIED_FACTS
 
 
 def build_expansion_prompt(story_title, story_context, draft):
@@ -210,12 +223,21 @@ def generate_script() -> int:
     story_title = winner.get("title", "AI Technology Story")
     story_context = json.dumps({"evidence": winner.get("evidence", {}), "verification": winner.get("verification", {})}, indent=2, ensure_ascii=False)
     print(f"Target Story: {story_title}")
-    print(f"Connecting to Ollama model: {MODEL_NAME}...\n(This may take several minutes on a CPU. Please wait...)")
 
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     # The Actions cache may restore a script from an older story/run. Remove it
     # before generating so a rejected draft cannot leave stale narration behind.
     remove_stale_output()
+    verified_fact_count = len((winner.get("evidence") or {}).get("verified_facts") or [])
+    if not has_sufficient_verified_facts(winner):
+        print(
+            f"ERROR: Long-form narration requires at least {MIN_VERIFIED_FACTS} verified facts; "
+            f"the selected story has {verified_fact_count}."
+        )
+        print("Production stopped before Ollama, voiceover, and visual generation.")
+        return 2
+
+    print(f"Connecting to Ollama model: {MODEL_NAME}...\n(This may take several minutes on a CPU. Please wait...)")
     # 2. Generate and validate narration length before any downstream production.
     try:
         script_text = generate_valid_script(story_title, story_context)

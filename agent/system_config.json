@@ -101,6 +101,7 @@
     "preserve_rejection_reasons": true
   },
   "content_production": {
+    "minimum_verified_facts_for_long_form": 5,
     "video_length_minutes": {
       "minimum": 8,
       "maximum": 20

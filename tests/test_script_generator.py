@@ -7,6 +7,19 @@ import script_generator
 
 
 class ScriptLengthTests(unittest.TestCase):
+    def test_long_form_preflight_rejects_too_few_verified_facts(self):
+        with patch.object(script_generator, "MIN_VERIFIED_FACTS", 5):
+            self.assertFalse(
+                script_generator.has_sufficient_verified_facts(
+                    {"evidence": {"verified_facts": ["one verified fact"]}}
+                )
+            )
+            self.assertTrue(
+                script_generator.has_sufficient_verified_facts(
+                    {"evidence": {"verified_facts": ["fact one", "fact two", "fact three", "fact four", "fact five"]}}
+                )
+            )
+
     def test_stale_script_is_removed_before_regeneration(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             path = os.path.join(temp_dir, "generated_script.txt")
