@@ -51,6 +51,27 @@ def main() -> int:
         print("ERROR: No production-approved story selection exists.")
         return 2
 
+    selection_data = {}
+    try:
+        selection_data = __import__("json").loads(selection.read_text(encoding="utf-8"))
+    except Exception as exc:
+        print(f"ERROR: Could not read story selection: {exc}")
+        return 2
+
+    selection_mode = str(selection_data.get("selection_mode", "")).upper()
+    production_ready = selection_data.get("production_ready") is True
+    allow_demo = os.environ.get("ALLOW_DEMO_PRODUCTION", "false").lower() == "true"
+    if not production_ready:
+        print("ERROR: Story selection is not production-ready.")
+        return 2
+    if selection_mode == "DEMO_PREVIEW" and not allow_demo:
+        print("ERROR: DEMO_PREVIEW selection cannot enter normal production.")
+        print("Set ALLOW_DEMO_PRODUCTION=true only for an explicit non-publishable test run.")
+        return 2
+    if selection_mode not in {"VERIFIED", "DEMO_PREVIEW"}:
+        print(f"ERROR: Unsupported selection mode: {selection_mode or 'MISSING'}")
+        return 2
+
     for script in PRE_VISUAL_STEPS:
         if not run(script):
             return 1
