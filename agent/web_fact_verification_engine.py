@@ -858,6 +858,7 @@ def main():
         sources = collect_sources(item)
         print(f"  Usable source pages: {len(sources)}")
 
+        entities = item.get("entities") or []
         roles, review, gate_ok, verifier_error = verify_story(item, sources)
 
         record = {
