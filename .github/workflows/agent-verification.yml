@@ -186,6 +186,7 @@ jobs:
           VEO_MAX_SHOTS: "8"
           ENABLE_AI_QC: "true"
           MAX_VISUAL_RETRIES: "2"
+          ALLOW_DEMO_PRODUCTION: "false"
         run: python production_pipeline.py
 
       - name: Show final selection
