@@ -40,14 +40,14 @@ CURSOR_FILE = OUTPUT_DIR / "verification_cursor.json"
 
 OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://localhost:11434/api/generate")
 OLLAMA_MODEL = os.environ.get("OLLAMA_MODEL", CONFIG["ai"].get("local_model", "llama3.2"))
-VERIFICATION_ENGINE_VERSION = "4.1.0"
+VERIFICATION_ENGINE_VERSION = "4.2.0"
 
 OLLAMA_TIMEOUT = int(os.environ.get("OLLAMA_TIMEOUT", "240"))
 
 BATCH_SIZE = 5
-MAX_SEARCH_QUERIES_PER_STORY = 9
+MAX_SEARCH_QUERIES_PER_STORY = 12
 MAX_RESULTS_PER_QUERY = 6
-MAX_SOURCES_PER_STORY = 8
+MAX_SOURCES_PER_STORY = 14
 TARGETED_INDEPENDENT_DOMAINS = [
     "reuters.com", "apnews.com", "cnbc.com", "techcrunch.com",
     "theverge.com", "wired.com", "forbes.com", "fortune.com"
@@ -104,6 +104,80 @@ def load_json(path, default):
 def save_json(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(value, indent=4, ensure_ascii=False), encoding="utf-8")
+
+
+def extract_published_at(soup):
+    candidates = []
+    selectors = [
+        ("meta", {"property": "article:published_time"}),
+        ("meta", {"property": "og:published_time"}),
+        ("meta", {"name": "date"}),
+        ("meta", {"name": "publish_date"}),
+        ("meta", {"name": "pubdate"}),
+        ("meta", {"itemprop": "datePublished"}),
+        ("time", {"itemprop": "datePublished"}),
+    ]
+    for tag_name, attrs in selectors:
+        for node in soup.find_all(tag_name, attrs=attrs):
+            value = clean(node.get("content") or node.get("datetime") or node.get_text(" ", strip=True))
+            if value:
+                candidates.append(value)
+
+    for script in soup.find_all("script", type="application/ld+json"):
+        raw = script.string or script.get_text()
+        if not raw:
+            continue
+        try:
+            data = json.loads(raw)
+        except Exception:
+            continue
+        stack = data if isinstance(data, list) else [data]
+        while stack:
+            item = stack.pop()
+            if isinstance(item, list):
+                stack.extend(item)
+            elif isinstance(item, dict):
+                for key in ("datePublished", "uploadDate"):
+                    value = clean(item.get(key))
+                    if value:
+                        candidates.append(value)
+                for key in ("@graph", "mainEntity", "itemListElement"):
+                    value = item.get(key)
+                    if value:
+                        stack.append(value)
+
+    for value in candidates:
+        # Keep only a plausible ISO/RFC-like date token.
+        if re.search(r"\\b20\\d{2}[-/]\\d{1,2}[-/]\\d{1,2}\\b", value) or re.search(r"\\b20\\d{2}-\\d{2}-\\d{2}T", value):
+            return value
+    return candidates[0] if candidates else ""
+
+
+def source_relevance_score(source, item):
+    title = clean((item.get("story") or {}).get("normalized_title"))
+    title_tokens = relevant_tokens(title)
+    source_tokens = relevant_tokens(source.get("title", "") + " " + source.get("text", "")[:7000])
+    overlap = len(title_tokens & source_tokens)
+    trusted = 1 if source.get("domain") in TRUSTED_INDEPENDENT else 0
+    page = 1 if source.get("access") == "page" else 0
+    dated = 1 if source.get("published_at") else 0
+    return (trusted * 30) + (page * 15) + (dated * 5) + min(overlap, 12) * 4
+
+
+def rank_sources(sources, item):
+    ranked = sorted(sources, key=lambda s: source_relevance_score(s, item), reverse=True)
+    selected = []
+    domain_counts = {}
+    # Prefer domain diversity; at most 2 pages per domain.
+    for source in ranked:
+        d = source.get("domain", "")
+        if domain_counts.get(d, 0) >= 2:
+            continue
+        selected.append(source)
+        domain_counts[d] = domain_counts.get(d, 0) + 1
+        if len(selected) >= MAX_SOURCES_PER_STORY:
+            break
+    return selected
 
 def relevant_tokens(text):
     stop = {
@@ -277,6 +351,7 @@ def fetch_page(url, fallback_title="", fallback_snippet=""):
         meta_desc = soup.find("meta", attrs={"name": "description"})
         if meta_desc:
             description = clean(meta_desc.get("content"))
+        published_at = extract_published_at(soup)
 
         article = soup.find("article")
         root = article if article else soup
@@ -300,6 +375,7 @@ def fetch_page(url, fallback_title="", fallback_snippet=""):
             "text": text[:14000],
             "access": "page" if len(text) >= 300 else "search_snippet",
             "status_code": status,
+            "published_at": published_at,
         }
     except Exception:
         if fallback_title or fallback_snippet:
@@ -310,6 +386,7 @@ def fetch_page(url, fallback_title="", fallback_snippet=""):
                 "text": fallback_snippet[:4000],
                 "access": "search_snippet",
                 "status_code": 0,
+                "published_at": "",
             }
         return None
 
@@ -484,16 +561,13 @@ def collect_sources(item):
             page["search_query"] = query
             candidates[key] = page
 
-            if len(candidates) >= MAX_SOURCES_PER_STORY:
-                return list(candidates.values())
-
         time.sleep(0.4)
 
-    return list(candidates.values())
+    return rank_sources(list(candidates.values()), item)
 
 def compact_sources(sources):
-    # Keep the local CPU verifier fast; use only the strongest few sources.
-    selected = sources[:3]
+    # Give the local verifier a larger, diverse evidence window.
+    selected = sources[:6]
     return [
         {
             "id": index,
@@ -501,7 +575,9 @@ def compact_sources(sources):
             "title": source["title"],
             "url": source["url"],
             "access": source.get("access", "page"),
-            "text": source["text"][:1400],
+            "published_at": source.get("published_at", ""),
+            "role": source.get("role", ""),
+            "text": source["text"][:1100],
         }
         for index, source in enumerate(selected, 1)
     ]
@@ -525,12 +601,13 @@ SOURCE EXCERPTS:
 Return JSON only:
 {{
   "central_claim_verified": true,
+  "entity_verified": true,
   "dates_verified": true,
   "headline_accuracy_checked": true,
   "source_independence_checked": true,
   "contradictions_checked": true,
   "financial_claims_verified": true,
-  "verified_facts": ["fact supported by at least two independent source excerpts"],
+  "verified_facts": ["short, specific fact supported directly by the provided evidence"],
   "financial_facts": [],
   "date_facts": [],
   "contradictions": [],
@@ -541,8 +618,11 @@ Return JSON only:
 Rules:
 - Be conservative.
 - A fact must be directly supported by the supplied excerpts.
-- Prefer facts confirmed by multiple independent domains.
+- Prefer facts confirmed by multiple independent domains; a fact may also be supported by a strong primary source when it is not independently repeated.
+- Return as many distinct supported facts as the evidence clearly permits (normally 5-10 for a substantial story).
 - Put conflicting figures, dates, or descriptions in contradictions.
+- For dates, distinguish event date from article publication date. Publication dates are context only unless the excerpt clearly states the event date.
+- For entity verification, confirm the named company/person/organization matches the evidence.
 - If evidence is insufficient, set the relevant boolean to false.
 - Search-result snippets are weaker than full article text.
 - Do not mark PASS/FAIL; the program applies the gate.
@@ -613,6 +693,7 @@ def verify_story(item, sources):
 
     minimum_primary = int(CONFIG["verification"]["minimum_primary_sources"])
     minimum_independent = int(CONFIG["verification"]["minimum_independent_sources"])
+    minimum_long_form_facts = int(CONFIG["content_production"].get("minimum_verified_facts_for_long_form", 5))
 
     # Trend/list stories may not have a single official announcement.
     entities = item.get("entities") or []
@@ -634,7 +715,7 @@ def verify_story(item, sources):
     )
 
     if source_gate_ready:
-        prioritized = primary[:1] + independent[:3]
+        prioritized = primary[:1] + independent[:5]
         try:
             review = ollama_verify(item, prioritized)
             verifier_error = ""
@@ -653,12 +734,14 @@ def verify_story(item, sources):
         (not primary_required or len(primary) >= int(CONFIG["verification"]["minimum_primary_sources"]))
         and len(independent) >= int(CONFIG["verification"]["minimum_independent_sources"])
         and len(usable_independent_domains) >= int(CONFIG["verification"]["minimum_unique_independent_domains"])
-        and len(facts) >= 2
+        and len(facts) >= minimum_long_form_facts
         and review.get("central_claim_verified") is True
+        and (not entities or review.get("entity_verified") is True)
         and review.get("dates_verified") is True
         and review.get("headline_accuracy_checked") is True
         and review.get("source_independence_checked") is True
         and review.get("contradictions_checked") is True
+        and (not (event_types & {"funding", "valuation", "investment", "earnings", "revenue", "business_strategy"}) or review.get("financial_claims_verified") is True)
         and not contradictions
     )
 
@@ -806,8 +889,8 @@ def main():
                 "contradictions_checked": bool(review.get("contradictions_checked")),
                 "headline_accuracy_checked": bool(review.get("headline_accuracy_checked")),
                 "source_independence_checked": bool(review.get("source_independence_checked")),
-                "entity_verified": bool(review.get("central_claim_verified")),
-                "entities_verified": bool(review.get("central_claim_verified")),
+                "entity_verified": bool(review.get("entity_verified")) if entities else bool(review.get("central_claim_verified")),
+                "entities_verified": bool(review.get("entity_verified")) if entities else bool(review.get("central_claim_verified")),
                 "final_confidence": review.get("confidence"),
                 "final_status": "VERIFIED" if gate_ok else "FAILED_WEB_VERIFICATION",
                 "verification_angle": review.get("recommended_angle", ""),
@@ -857,6 +940,7 @@ def main():
         "WEB FACT VERIFICATION REPORT",
         "=" * 72,
         f"Stories checked this run: {len(batch)}",
+        f"Minimum verified facts for long-form: {int(CONFIG['content_production'].get('minimum_verified_facts_for_long_form', 5))}",
         f"Total stored stories: {database['total_stories']}",
         f"Verified stored stories: {database['verified_stories']}",
         f"Next rank: {last_rank + 1}",
