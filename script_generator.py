@@ -2,6 +2,12 @@ import os
 import json
 import requests
 
+try:
+    from agent.gemini_client import generate as gemini_generate, GeminiError
+except Exception:
+    gemini_generate = None
+    GeminiError = RuntimeError
+
 # ============================================================
 # CONFIGURATION & PATHS
 # ============================================================
@@ -33,6 +39,8 @@ MIN_VERIFIED_FACTS = int(
 MIN_WORDS = int(os.environ.get("SCRIPT_MIN_WORDS", "1200"))
 MAX_WORDS = int(os.environ.get("SCRIPT_MAX_WORDS", "1600"))
 GENERATION_ATTEMPTS = max(1, int(os.environ.get("SCRIPT_GENERATION_ATTEMPTS", "3")))
+GEMINI_FALLBACK_ENABLED = os.environ.get("ENABLE_GEMINI_SCRIPT_FALLBACK", "true").strip().lower() == "true"
+GEMINI_SCRIPT_MODEL = os.environ.get("GEMINI_SCRIPT_MODEL", "").strip() or None
 NUM_PREDICT = int(os.environ.get("SCRIPT_NUM_PREDICT", "3072"))
 NUM_CTX = int(os.environ.get("SCRIPT_NUM_CTX", "8192"))
 
@@ -108,6 +116,43 @@ CURRENT DRAFT:
 Return only the complete revised narration as plain text."""
 
 
+def call_gemini_full_script(story_title, story_context):
+    if not GEMINI_FALLBACK_ENABLED or gemini_generate is None:
+        return ""
+
+    prompt = f"""Create the complete English narration for an 8-12 minute YouTube documentary.
+
+STORY:
+{story_title}
+
+VERIFIED EVIDENCE CONTEXT:
+{story_context[:12000]}
+
+Requirements:
+- Return ONLY the narration text.
+- Length: 1200-1600 words; aim for about 1400.
+- Strong curiosity-driven opening.
+- Structure: hook, what happened, evidence, context, why it matters, implications, conclusion.
+- Use ONLY facts supported by the supplied verified evidence.
+- Never invent dates, numbers, quotes, capabilities, people, motives, or events.
+- Clearly distinguish analysis/inference from confirmed facts.
+- Do not include visual directions, editing notes, sound cues, headings, markdown, or stage directions.
+- Avoid repetition and generic filler.
+
+Write the final narration now."""
+    try:
+        text = gemini_generate(prompt, model=GEMINI_SCRIPT_MODEL)
+        return str(text or "").strip()
+    except Exception as exc:
+        print(f"Gemini script fallback unavailable: {exc}")
+        return ""
+
+
+def validate_script_length(text):
+    words = count_words(text)
+    return MIN_WORDS <= words <= MAX_WORDS
+
+
 def call_ollama(prompt):
     payload = {
         "model": MODEL_NAME,
@@ -136,11 +181,11 @@ def generate_valid_script(story_title, story_context):
         script_text = call_ollama(prompt).strip()
         if script_text.upper() == "INSUFFICIENT_EVIDENCE":
             print("ERROR: The verified evidence is insufficient for a full-length narration.")
-            return None
+            break
 
         words = count_words(script_text)
-        print(f"Script generation attempt {attempt}/{GENERATION_ATTEMPTS}: {words} words")
-        if MIN_WORDS <= words <= MAX_WORDS:
+        print(f"Ollama script generation attempt {attempt}/{GENERATION_ATTEMPTS}: {words} words")
+        if validate_script_length(script_text):
             return script_text
 
         if attempt < GENERATION_ATTEMPTS:
@@ -150,9 +195,18 @@ def generate_valid_script(story_title, story_context):
                 else build_concise_prompt(story_title, story_context, script_text)
             )
 
+    # CPU/local models can produce a short answer even after several retries.
+    # Use the already-configured Gemini client as a production fallback rather
+    # than padding a narration with invented or generic material.
+    fallback = call_gemini_full_script(story_title, story_context)
+    fallback_words = count_words(fallback)
+    if validate_script_length(fallback):
+        print(f"Gemini script fallback succeeded: {fallback_words} words")
+        return fallback
+
     print(
         f"ERROR: Could not produce a {MIN_WORDS}-{MAX_WORDS}-word script after "
-        f"{GENERATION_ATTEMPTS} attempts; last draft had {count_words(script_text)} words."
+        f"Ollama retries and Gemini fallback; last Gemini draft had {fallback_words} words."
     )
     return None
 
