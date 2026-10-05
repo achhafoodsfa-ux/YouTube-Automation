@@ -31,13 +31,14 @@ jobs:
           path: |
             research
             logs
-            scripts
-            voice
-            visuals
-            output
           key: agent-state-${{ github.ref_name }}-${{ github.run_id }}
           restore-keys: |
             agent-state-${{ github.ref_name }}-
+
+      - name: Clear stale generated media
+        run: |
+          rm -rf output voice music sfx visuals/production visuals/ai_generated
+          mkdir -p output
 
       - name: Install dependencies
         run: |
@@ -212,10 +213,6 @@ jobs:
           path: |
             research
             logs
-            scripts
-            voice
-            visuals
-            output
           key: agent-state-${{ github.ref_name }}-${{ github.run_id }}
 
       - name: Upload diagnostic artifacts
@@ -224,13 +221,16 @@ jobs:
         with:
           name: agent-verification-run
           path: |
-            research/web_fact_verification/
-            research/final_story_selection/
-            scripts/
-            voice/
-            visuals/
-            output/
-            logs/
-            !output/temp_clips/**
-            !research/**/__pycache__/**
-          if-no-files-found: ignore
+            output/final_youtube_video.mp4
+            output/youtube_publish_package.txt
+            output/render_quality_report.json
+            output/ai_video_review.json
+            research/final_story_selection/final_story_selection.json
+            research/final_story_selection/final_story_selection_report.txt
+            research/web_fact_verification/web_fact_verification_report.txt
+            scripts/clean_script.txt
+            visuals/production/source_manifest.json
+            visuals/production/visual_quality_report.json
+            visuals/production/fallback_visual_report.json
+          if-no-files-found: warn
+          retention-days: 3

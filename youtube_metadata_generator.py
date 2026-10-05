@@ -35,6 +35,36 @@ def package_status(selection):
     )
 
 
+def visual_credit_text(manifest):
+    rows = manifest.get("shots", []) if isinstance(manifest, dict) else []
+    if not isinstance(rows, list):
+        rows = []
+    sources = {str(row.get("source", "")).strip() for row in rows if isinstance(row, dict)}
+    lines = []
+    if "Pexels" in sources:
+        lines.extend([
+            "Stock footage sourced through the Pexels API.",
+            "Pexels: https://www.pexels.com/",
+        ])
+        photographers = sorted({
+            str(row.get("photographer", "")).strip()
+            for row in rows
+            if isinstance(row, dict)
+            and str(row.get("source", "")).strip() == "Pexels"
+            and str(row.get("photographer", "")).strip()
+        })
+        if photographers:
+            lines.append("Pexels contributors used in this edit: " + ", ".join(photographers))
+    if "Google Veo 3.1 Fast" in sources:
+        lines.append("Some shots were generated with Google Veo 3.1 Fast; review applicable service terms before publication.")
+    if "Original local motion graphic" in sources:
+        lines.append("Some shots are original locally generated motion graphics.")
+    if not lines:
+        lines.append("No visual source records found. Do not publish until visual credits are verified.")
+    lines.append("Per-shot source details are preserved in visuals/production/source_manifest.json.")
+    return "\n".join(lines)
+
+
 def build_prompt(title, script_text, publishable=True):
     mode_instruction = (
         "The story passed the publication gate. Use only factual claims supported by the script."
@@ -108,20 +138,9 @@ def generate_metadata() -> int:
             if os.path.exists(VISUAL_MANIFEST):
                 with open(VISUAL_MANIFEST, "r", encoding="utf-8") as mf:
                     manifest = json.load(mf)
-                photographers = sorted(
-                    {
-                        str(row.get("photographer", "")).strip()
-                        for row in manifest.get("shots", [])
-                        if str(row.get("photographer", "")).strip()
-                    }
-                )
-                f.write("Visual footage sourced through the Pexels API.\n")
-                f.write("Pexels: https://www.pexels.com/\n")
-                if photographers:
-                    f.write("Contributors used in this edit: " + ", ".join(photographers) + "\n")
-                f.write("Source-level URLs are preserved in visuals/production/source_manifest.json.\n")
+                f.write(visual_credit_text(manifest) + "\n")
             else:
-                f.write("No Pexels manifest found. Do not publish until visual credits are verified.\n")
+                f.write("No visual source manifest found. Do not publish until visual credits are verified.\n")
 
         print("\nSUCCESS! " + ("Publishing package generated." if publishable else "Demo preview package generated; publication remains blocked."))
         print(f"Saved to: {OUTPUT_FILE}")

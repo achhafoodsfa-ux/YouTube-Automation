@@ -3,6 +3,7 @@ from __future__ import annotations
 import hashlib
 import json
 import math
+import shutil
 import subprocess
 from pathlib import Path
 
@@ -12,6 +13,9 @@ ROOT = Path(__file__).resolve().parent
 PLAN = ROOT / "visuals" / "enriched_shot_plan.json"
 OUT = ROOT / "visuals" / "production"
 TMP = OUT / "_generated_png"
+MANIFEST = OUT / "source_manifest.json"
+MISSING_FILE = OUT / "missing_visuals.json"
+FALLBACK_REPORT = OUT / "fallback_visual_report.json"
 
 W, H = 1920, 1080
 FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
@@ -26,6 +30,32 @@ def font(size: int, bold: bool = False):
 def seed_for(shot: dict) -> int:
     raw = f"{shot.get('shot_number')}|{shot.get('visual_idea')}|{shot.get('search_query')}"
     return int(hashlib.sha256(raw.encode("utf-8")).hexdigest()[:8], 16)
+
+
+def shots_needing_fallback(shots: list[dict], output_dir: Path | None = None) -> list[dict]:
+    """Return only planned shots without a usable-sized clip; preserve real footage."""
+    output_dir = output_dir or OUT
+    missing = []
+    seen_numbers = set()
+    for shot in shots:
+        number = int(shot.get("shot_number", 0))
+        if number < 1:
+            raise ValueError(f"Invalid shot number: {number}")
+        if number in seen_numbers:
+            continue
+        seen_numbers.add(number)
+        path = output_dir / f"shot_{number:03d}.mp4"
+        if not path.is_file() or path.stat().st_size < 16_384:
+            missing.append(shot)
+    return missing
+
+
+def sha256_file(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as stream:
+        for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
 
 
 def gradient_background(seed: int) -> Image.Image:
@@ -290,11 +320,21 @@ def main() -> int:
 
     OUT.mkdir(parents=True, exist_ok=True)
     if TMP.exists():
-        for p in TMP.glob("*"):
-            p.unlink()
+        shutil.rmtree(TMP)
+    TMP.mkdir(parents=True, exist_ok=True)
 
-    generated = 0
-    for shot in shots:
+    try:
+        targets = shots_needing_fallback(shots)
+    except (TypeError, ValueError) as exc:
+        print(f"ERROR: Invalid shot plan for fallback generation: {exc}")
+        return 1
+
+    if not targets:
+        print("Fallback visuals not needed; every planned shot already has a clip.")
+        return 0
+
+    generated_rows = []
+    for shot in targets:
         n = int(shot.get("shot_number", 0))
         duration = max(2.5, min(6.0, float(shot.get("estimated_duration", 4.0))))
         outfile = OUT / f"shot_{n:03d}.mp4"
@@ -302,12 +342,75 @@ def main() -> int:
 
         try:
             render_video(png, outfile, duration, n)
-            generated += 1
-        except (subprocess.CalledProcessError, OSError) as exc:
+            if not outfile.is_file() or outfile.stat().st_size < 16_384:
+                raise RuntimeError("fallback render produced a missing or undersized video")
+            generated_rows.append({
+                "shot_number": n,
+                "source": "Original local motion graphic",
+                "visual_provider": "fallback_visual_generator",
+                "duration_seconds": duration,
+                "sha256": sha256_file(outfile),
+                "license": "Original locally generated motion graphic; no third-party stock asset.",
+            })
+        except (subprocess.CalledProcessError, OSError, RuntimeError) as exc:
             print(f"ERROR: fallback render failed for shot {n}: {exc}")
             return 1
 
-    print(f"Fallback visuals generated: {generated}")
+    try:
+        manifest = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {}
+    except (OSError, json.JSONDecodeError):
+        manifest = {}
+    if not isinstance(manifest, dict):
+        manifest = {}
+    existing_rows = manifest.get("shots", [])
+    if not isinstance(existing_rows, list):
+        existing_rows = []
+    generated_numbers = {row["shot_number"] for row in generated_rows}
+
+    def row_shot_number(row):
+        try:
+            return int(row.get("shot_number", -1)) if isinstance(row, dict) else None
+        except (TypeError, ValueError):
+            return None
+
+    manifest["version"] = manifest.get("version", "6.0")
+    manifest["shots"] = [
+        row for row in existing_rows
+        if row_shot_number(row) not in generated_numbers
+    ] + generated_rows
+    MANIFEST.write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    FALLBACK_REPORT.write_text(
+        json.dumps({
+            "version": "1.0",
+            "generated_count": len(generated_rows),
+            "generated_shots": generated_rows,
+            "remaining_missing_shots": [],
+        }, indent=2, ensure_ascii=False),
+        encoding="utf-8",
+    )
+
+    if MISSING_FILE.exists():
+        try:
+            missing_report = json.loads(MISSING_FILE.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            missing_report = {}
+        if not isinstance(missing_report, dict):
+            missing_report = {}
+        missing_report.update({
+            "count": 0,
+            "shots": [],
+            "requires_ai_fallback": False,
+            "requires_local_fallback": False,
+            "fallback_generated_shots": sorted(generated_numbers),
+        })
+        MISSING_FILE.write_text(
+            json.dumps(missing_report, indent=2, ensure_ascii=False),
+            encoding="utf-8",
+        )
+
+    print(f"Original motion-graphic fallback generated: {len(generated_rows)} missing shots")
+    print(f"Fallback report: {FALLBACK_REPORT}")
     return 0
 
 

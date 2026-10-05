@@ -314,7 +314,7 @@ def main() -> int:
             time.sleep(0.35)
 
         if not candidate_pool:
-            print(f"[Pexels] No sufficiently different candidate for shot {shot_num}; deferring to AI visual fallback.")
+            print(f"[Pexels] No sufficiently different candidate for shot {shot_num}; deferring to AI/local visual fallback.")
             missing_shots.append({
                 "shot_number": shot_num,
                 "reason": "no_unique_pexels_candidate",
@@ -394,7 +394,7 @@ def main() -> int:
             break
 
         if not accepted:
-            print(f"[Pexels] All candidates failed uniqueness/download checks for shot {shot_num}; deferring to AI visual fallback.")
+            print(f"[Pexels] All candidates failed uniqueness/download checks for shot {shot_num}; deferring to AI/local visual fallback.")
             missing_shots.append({
                 "shot_number": shot_num,
                 "reason": "all_candidates_failed_uniqueness_or_download",
@@ -411,6 +411,7 @@ def main() -> int:
                 "count": len(missing_shots),
                 "shots": missing_shots,
                 "requires_ai_fallback": bool(missing_shots),
+                "requires_local_fallback": bool(missing_shots),
             },
             indent=2,
             ensure_ascii=False,

@@ -4,6 +4,7 @@ import json
 import os
 import subprocess
 import tempfile
+from collections import Counter
 from io import BytesIO
 from pathlib import Path
 
@@ -11,6 +12,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent
 VISUALS = ROOT / "visuals" / "production"
+PLAN = ROOT / "visuals" / "enriched_shot_plan.json"
 REPORT = VISUALS / "visual_quality_report.json"
 THRESHOLD = int(os.environ.get("VISUAL_NEAR_DUP_THRESHOLD", "20"))
 
@@ -54,16 +56,52 @@ def duration(path: Path) -> float:
     return float(out)
 
 
+def compare_shot_coverage(expected_shots: list[int], actual_shots: list[int]) -> dict:
+    expected_counts = Counter(expected_shots)
+    expected = set(expected_counts)
+    actual = set(actual_shots)
+    return {
+        "expected_shot_count": len(expected),
+        "actual_shot_count": len(actual),
+        "missing_shots": sorted(expected - actual),
+        "extra_shots": sorted(actual - expected),
+        "duplicate_plan_shots": sorted(number for number, count in expected_counts.items() if count > 1),
+    }
+
+
 def main() -> int:
+    if not PLAN.exists():
+        print(f"ERROR: Enriched shot plan not found: {PLAN}")
+        return 1
+    try:
+        plan = json.loads(PLAN.read_text(encoding="utf-8"))
+        planned_shots = plan.get("shots", [])
+        expected_numbers = [int(shot["shot_number"]) for shot in planned_shots]
+    except (OSError, json.JSONDecodeError, KeyError, TypeError, ValueError) as exc:
+        print(f"ERROR: Could not read planned shot numbers: {exc}")
+        return 1
+    if not expected_numbers:
+        print("ERROR: Shot plan contains no expected shots.")
+        return 1
+
     clips = sorted(VISUALS.glob("shot_*.mp4"))
     clips = [p for p in clips if p.parent == VISUALS and p.name.startswith("shot_")]
     if not clips:
         print("ERROR: No production visuals found.")
         return 1
 
+    actual_numbers = []
+    malformed_clips = []
+    for clip in clips:
+        try:
+            actual_numbers.append(int(clip.stem.removeprefix("shot_")))
+        except ValueError:
+            malformed_clips.append(clip.name)
+    coverage = compare_shot_coverage(expected_numbers, actual_numbers)
+
     fingerprints: list[tuple[Path, bytes]] = []
     duplicates = []
-    bad = []
+    bad = [{"shot": name, "reason": "invalid_shot_filename"} for name in malformed_clips]
 
     for clip in clips:
         try:
@@ -89,11 +127,24 @@ def main() -> int:
     result = {
         "version": "1.0",
         "clip_count": len(clips),
+        "expected_shot_count": coverage["expected_shot_count"],
+        "actual_shot_count": coverage["actual_shot_count"],
+        "missing_shots": coverage["missing_shots"],
+        "extra_shots": coverage["extra_shots"],
+        "duplicate_plan_shots": coverage["duplicate_plan_shots"],
+        "coverage_complete": not coverage["missing_shots"] and not coverage["extra_shots"] and not coverage["duplicate_plan_shots"],
         "near_duplicate_count": len(duplicates),
         "bad_clip_count": len(bad),
         "near_duplicates": duplicates,
         "bad_clips": bad,
-        "pass": not duplicates and not bad and len(clips) > 0,
+        "pass": (
+            not duplicates
+            and not bad
+            and len(clips) > 0
+            and not coverage["missing_shots"]
+            and not coverage["extra_shots"]
+            and not coverage["duplicate_plan_shots"]
+        ),
     }
     REPORT.write_text(json.dumps(result, indent=2), encoding="utf-8")
 
@@ -102,6 +153,15 @@ def main() -> int:
         return 0
 
     print("VISUAL QC FAIL")
+    if coverage["missing_shots"]:
+        preview = ", ".join(str(number) for number in coverage["missing_shots"][:20])
+        print(f"  Missing planned shots ({len(coverage['missing_shots'])}): {preview}")
+    if coverage["extra_shots"]:
+        preview = ", ".join(str(number) for number in coverage["extra_shots"][:20])
+        print(f"  Unplanned clips ({len(coverage['extra_shots'])}): {preview}")
+    if coverage["duplicate_plan_shots"]:
+        preview = ", ".join(str(number) for number in coverage["duplicate_plan_shots"][:20])
+        print(f"  Duplicate planned shot numbers: {preview}")
     if duplicates:
         print(f"  Near duplicates: {len(duplicates)}")
     if bad:

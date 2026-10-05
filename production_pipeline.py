@@ -101,6 +101,12 @@ def main() -> int:
         if not run("ai_video_generator.py", extra_env=env, optional=True):
             print("[!] AI-video stage failed; retaining Pexels footage.")
 
+        # Veo is quota-limited and optional. Complete any remaining gaps with
+        # original local motion graphics before the completeness/QC gate.
+        if not run("fallback_visual_generator.py"):
+            print("ERROR: Missing visual shots could not be filled by the local fallback.")
+            return 1
+
         if not run("visual_quality_gate.py"):
             print("[!] Visual diversity QC failed; requesting a fresh asset pass.")
             continue

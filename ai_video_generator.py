@@ -13,6 +13,7 @@ import requests
 ROOT = Path(__file__).resolve().parent
 PLAN_FILE = ROOT / "visuals" / "enriched_shot_plan.json"
 VISUALS_DIR = ROOT / "visuals" / "production"
+MANIFEST_FILE = VISUALS_DIR / "source_manifest.json"
 OUTPUT_DIR = ROOT / "visuals" / "ai_generated"
 
 API_KEY = os.environ.get("GEMINI_API_KEY", os.environ.get("GOOGLE_API_KEY", "")).strip()
@@ -34,6 +35,54 @@ def veo_duration_for(estimated_duration: float) -> int:
     except (TypeError, ValueError):
         requested = 4.0
     return min(SUPPORTED_DURATIONS, key=lambda duration: (abs(duration - requested), duration))
+
+
+def is_quota_exhausted_error(error: Exception) -> bool:
+    message = str(error).lower()
+    return "429" in message and any(
+        marker in message
+        for marker in ("quota", "resource_exhausted", "rate limit", "too many requests")
+    )
+
+
+def record_veo_source(
+    shot_number: int,
+    duration_seconds: float,
+    digest: str,
+    manifest_path: Path | None = None,
+) -> None:
+    path = manifest_path or MANIFEST_FILE
+    try:
+        manifest = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    except (OSError, json.JSONDecodeError):
+        manifest = {}
+    if not isinstance(manifest, dict):
+        manifest = {}
+    rows = manifest.get("shots", [])
+    if not isinstance(rows, list):
+        rows = []
+
+    def row_shot_number(row):
+        try:
+            return int(row.get("shot_number", -1)) if isinstance(row, dict) else None
+        except (TypeError, ValueError):
+            return None
+
+    rows = [row for row in rows if row_shot_number(row) != shot_number]
+    rows.append({
+        "shot_number": shot_number,
+        "source": "Google Veo 3.1 Fast",
+        "visual_provider": "Google Veo 3.1 Fast",
+        "duration_seconds": duration_seconds,
+        "sha256": digest,
+        "license": "AI-generated footage; review applicable Google service terms.",
+    })
+    manifest["version"] = manifest.get("version", "6.0")
+    manifest["shots"] = rows
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temp_path = path.with_suffix(path.suffix + ".tmp")
+    temp_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
+    temp_path.replace(path)
 
 
 def choose_shots(shots: list[dict]) -> list[dict]:
@@ -209,6 +258,10 @@ def main() -> int:
             if temp_path.stat().st_size < 50_000:
                 raise RuntimeError("Generated video is unexpectedly small.")
             temp_path.replace(final_path)
+            try:
+                record_veo_source(n, target_duration, digest)
+            except OSError as manifest_error:
+                print(f"[!] Could not update visual source manifest for shot {n:03d}: {manifest_error}")
             shot["visual_provider"] = "Google Veo 3.1 Fast"
             shot["visual_sha256"] = digest
             print(f"    -> Replaced shot {n:03d} with Veo visual {digest[:12]}")
@@ -216,6 +269,9 @@ def main() -> int:
             print(f"[!] Veo failed for shot {n:03d}: {exc}")
             raw_path.unlink(missing_ok=True)
             temp_path.unlink(missing_ok=True)
+            if is_quota_exhausted_error(exc):
+                print("[!] Veo quota exhausted; skipping remaining API calls. Local fallback will fill missing shots.")
+                break
             continue
 
     # Persist provider decisions for debugging.
