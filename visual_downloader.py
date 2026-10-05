@@ -24,9 +24,9 @@ API_KEY = os.environ.get("PEXELS_API_KEY", "").strip()
 SEARCH_URL = "https://api.pexels.com/v1/videos/search"
 RETRY_PASS = int(os.environ.get("VISUAL_RETRY", "0"))
 
-TIMEOUT_SEARCH = 20
-TIMEOUT_DOWNLOAD = 45
-PER_PAGE = 40
+TIMEOUT_SEARCH = 15
+TIMEOUT_DOWNLOAD = 35
+PER_PAGE = 32
 MAX_PAGES_PER_QUERY = 1
 MAX_SEARCHES_PER_SHOT = 2
 NEAR_DUP_DHASH = 20
@@ -229,18 +229,10 @@ def pick_video(videos: list[dict], requested_duration: float, used_ids: set[str]
         if not link:
             continue
 
+        # Do not fetch preview images for every candidate. That created a major
+        # network bottleneck (dozens of extra HTTP requests per shot). The definitive
+        # uniqueness test already runs on an actual downloaded video frame below.
         preview_hash = b""
-        pictures = video.get("video_pictures") or []
-        if pictures:
-            picture_url = pictures[0].get("picture")
-            if picture_url:
-                try:
-                    pr = requests.get(picture_url, timeout=10)
-                    if pr.ok:
-                        preview_hash = dhash_bytes(pr.content)
-                except Exception:
-                    pass
-
         score = candidate_score(video, requested_duration, preview_hash, used_preview_hashes)
         ranked.append((score, video, link, preview_hash))
 
@@ -311,10 +303,8 @@ def main() -> int:
                 video_id = str(video.get("id") or "")
                 if not video_id or video_id in seen_candidate_ids:
                     continue
-                # Keep candidates even when the search-preview fingerprint looks
-                # similar. Preview frames are frequently the same opening composition
-                # even when the actual clips diverge. The definitive uniqueness check
-                # happens after download on a real video frame.
+                # The definitive uniqueness check happens after download on a
+                # real video frame.
                 seen_candidate_ids.add(video_id)
                 candidate_pool.append((score, video, link, preview_hash, query))
             # One good search normally provides enough candidates. Stop early to
