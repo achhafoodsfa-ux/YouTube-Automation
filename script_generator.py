@@ -153,6 +153,43 @@ def validate_script_length(text):
     return MIN_WORDS <= words <= MAX_WORDS
 
 
+def build_continuation_prompt(story_title, story_context, draft):
+    return f"""Continue and complete the YouTube documentary narration below.
+
+STORY: {story_title}
+
+VERIFIED EVIDENCE CONTEXT:
+{story_context[:7000]}
+
+CURRENT NARRATION:
+{draft}
+
+Write ONLY the next 450-650 words. Do not repeat sentences or ideas already covered. Add evidence-grounded context, implications, and a strong conclusion. Do not invent facts, dates, numbers, quotes, capabilities, or motives. Keep all claims supported by the verified evidence. Do not add headings, markdown, visual directions, or stage directions. Continue naturally from the existing narration.
+"""
+
+
+def append_valid_continuation(call_fn, story_title, story_context, draft, max_rounds=2):
+    text = draft.strip()
+    for round_no in range(1, max_rounds + 1):
+        if validate_script_length(text):
+            return text
+        prompt = build_continuation_prompt(story_title, story_context, text)
+        try:
+            addition = str(call_fn(prompt) or "").strip()
+        except Exception as exc:
+            print(f"Continuation attempt {round_no} failed: {exc}")
+            break
+        if not addition or addition.upper() == "INSUFFICIENT_EVIDENCE":
+            break
+        candidate = f"{text}\n\n{addition}".strip()
+        words = count_words(candidate)
+        print(f"Continuation attempt {round_no}/{max_rounds}: combined {words} words")
+        text = candidate
+        if validate_script_length(text):
+            return text
+    return text
+
+
 def call_ollama(prompt):
     payload = {
         "model": MODEL_NAME,
@@ -198,15 +235,29 @@ def generate_valid_script(story_title, story_context):
     # CPU/local models can produce a short answer even after several retries.
     # Use the already-configured Gemini client as a production fallback rather
     # than padding a narration with invented or generic material.
+    if script_text and script_text.upper() != "INSUFFICIENT_EVIDENCE":
+        extended = append_valid_continuation(call_ollama, story_title, story_context, script_text)
+        if validate_script_length(extended):
+            print(f"Ollama continuation extension succeeded: {count_words(extended)} words")
+            return extended
+
     fallback = call_gemini_full_script(story_title, story_context)
     fallback_words = count_words(fallback)
+    if not validate_script_length(fallback) and fallback and fallback.upper() != "INSUFFICIENT_EVIDENCE":
+        fallback = append_valid_continuation(
+            lambda prompt: gemini_generate(prompt, model=GEMINI_SCRIPT_MODEL),
+            story_title,
+            story_context,
+            fallback,
+        )
+        fallback_words = count_words(fallback)
     if validate_script_length(fallback):
         print(f"Gemini script fallback succeeded: {fallback_words} words")
         return fallback
 
     print(
         f"ERROR: Could not produce a {MIN_WORDS}-{MAX_WORDS}-word script after "
-        f"Ollama retries and Gemini fallback; last Gemini draft had {fallback_words} words."
+        f"Ollama retries, continuation extension, and Gemini fallback; last draft had {fallback_words} words."
     )
     return None
 
