@@ -3,7 +3,7 @@ import ast
 import json
 from pathlib import Path
 
-BASE_DIR = Path(r"D:\YoutubeAutomation")
+BASE_DIR = Path(__file__).resolve().parent
 TARGET_DIRS = ["agent", "scripts", "visuals"]
 
 def get_python_files(base_path, target_dirs):
