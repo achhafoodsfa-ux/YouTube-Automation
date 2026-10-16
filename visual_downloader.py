@@ -29,6 +29,7 @@ TIMEOUT_DOWNLOAD = 35
 PER_PAGE = 32
 MAX_PAGES_PER_QUERY = 1
 MAX_SEARCHES_PER_SHOT = 2
+MAX_CANDIDATES_PER_SHOT = 3
 NEAR_DUP_DHASH = 20
 
 
@@ -89,6 +90,7 @@ def ffprobe_duration(path: Path) -> float:
                 str(path),
             ],
             text=True,
+            timeout=15,
         ).strip()
         return float(out)
     except Exception:
@@ -108,6 +110,7 @@ def video_frame_fingerprint(path: Path) -> bytes:
                     str(frame),
                 ],
                 check=True,
+                timeout=20,
             )
             return dhash_bytes(frame.read_bytes())
         except Exception:
@@ -323,6 +326,10 @@ def main() -> int:
             continue
 
         candidate_pool.sort(key=lambda x: x[0], reverse=True)
+        # Keep worst-case runtime bounded: downloading and probing a long list of
+        # candidates for every shot can stall a complete production run for hours.
+        candidate_pool = candidate_pool[:MAX_CANDIDATES_PER_SHOT]
+        print(f"    Candidate attempts capped at {len(candidate_pool)} for shot {shot_num}.")
         accepted = False
 
         # Try multiple real Pexels candidates until one passes the actual downloaded
