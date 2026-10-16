@@ -25,7 +25,7 @@ SUPPORTED_DURATIONS = (4, 6, 8)
 
 
 def run(cmd: list[str]) -> None:
-    subprocess.run(cmd, check=True)
+    subprocess.run(cmd, check=True, timeout=120)
 
 
 def veo_duration_for(estimated_duration: float) -> int:
@@ -147,7 +147,8 @@ def generate_video(prompt: str, duration_seconds: int, outfile: Path) -> None:
     if not name:
         raise RuntimeError(f"Veo operation name missing: {operation}")
 
-    deadline = time.time() + 900
+    operation_timeout = max(60, int(os.environ.get("VEO_OPERATION_TIMEOUT_SECONDS", "600")))
+    deadline = time.time() + operation_timeout
     while time.time() < deadline:
         status = requests.get(f"{API_BASE}/{name}", headers=headers, timeout=30)
         status.raise_for_status()
