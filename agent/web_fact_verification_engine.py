@@ -148,7 +148,7 @@ def extract_published_at(soup):
 
     for value in candidates:
         # Keep only a plausible ISO/RFC-like date token.
-        if re.search(r"\\b20\\d{2}[-/]\\d{1,2}[-/]\\d{1,2}\\b", value) or re.search(r"\\b20\\d{2}-\\d{2}-\\d{2}T", value):
+        if re.search(r"\b20\d{2}[-/]\d{1,2}[-/]\d{1,2}\b", value) or re.search(r"\b20\d{2}-\d{2}-\d{2}T", value):
             return value
     return candidates[0] if candidates else ""
 
