@@ -217,11 +217,11 @@ jobs:
 
       - name: Upload diagnostic artifacts
         if: always()
+        continue-on-error: true
         uses: actions/upload-artifact@v4
         with:
           name: agent-verification-run
           path: |
-            output/final_youtube_video.mp4
             output/youtube_publish_package.txt
             output/render_quality_report.json
             output/ai_video_review.json
@@ -233,4 +233,4 @@ jobs:
             visuals/production/visual_quality_report.json
             visuals/production/fallback_visual_report.json
           if-no-files-found: warn
-          retention-days: 3
+          retention-days: 1
