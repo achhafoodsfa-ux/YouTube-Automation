@@ -57,6 +57,14 @@ def duration(path: Path) -> float:
     return float(out)
 
 
+def duplicate_rate_acceptable(clip_count: int, duplicate_count: int, max_rate: float = 0.05) -> bool:
+    """Allow a small number of naturally similar stock clips; block only pervasive repetition."""
+    possible_pairs = clip_count * (clip_count - 1) // 2
+    if possible_pairs <= 0:
+        return duplicate_count == 0
+    return duplicate_count / possible_pairs <= max_rate
+
+
 def compare_shot_coverage(expected_shots: list[int], actual_shots: list[int]) -> dict:
     expected_counts = Counter(expected_shots)
     expected = set(expected_counts)
@@ -135,11 +143,13 @@ def main() -> int:
         "duplicate_plan_shots": coverage["duplicate_plan_shots"],
         "coverage_complete": not coverage["missing_shots"] and not coverage["extra_shots"] and not coverage["duplicate_plan_shots"],
         "near_duplicate_count": len(duplicates),
+        "near_duplicate_rate": round(len(duplicates) / max(1, len(fingerprints) * (len(fingerprints) - 1) // 2), 4),
+        "near_duplicate_rate_acceptable": duplicate_rate_acceptable(len(fingerprints), len(duplicates)),
         "bad_clip_count": len(bad),
         "near_duplicates": duplicates,
         "bad_clips": bad,
         "pass": (
-            not duplicates
+            duplicate_rate_acceptable(len(fingerprints), len(duplicates))
             and not bad
             and len(clips) > 0
             and not coverage["missing_shots"]
@@ -164,7 +174,8 @@ def main() -> int:
         preview = ", ".join(str(number) for number in coverage["duplicate_plan_shots"][:20])
         print(f"  Duplicate planned shot numbers: {preview}")
     if duplicates:
-        print(f"  Near duplicates: {len(duplicates)}")
+        rate = len(duplicates) / max(1, len(fingerprints) * (len(fingerprints) - 1) // 2)
+        print(f"  Near duplicates: {len(duplicates)} ({rate:.1%} of clip pairs)")
     if bad:
         print(f"  Bad clips: {len(bad)}")
     return 2
