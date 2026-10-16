@@ -87,7 +87,23 @@ jobs:
           OLLAMA_MODEL: "llama3.2"
         run: |
           set +e
-          MAX_BATCHES=2
+          queue_len=$(python - <<'PY'
+          import json
+          from pathlib import Path
+          path = Path("research/verified_story_research/verified_story_research_queue.json")
+          try:
+              queue = json.loads(path.read_text(encoding="utf-8")).get("research_queue", [])
+              print(len(queue))
+          except Exception:
+              print(0)
+          PY
+          )
+          BATCH_SIZE=5
+          MAX_BATCHES=$(( (queue_len + BATCH_SIZE - 1) / BATCH_SIZE ))
+          if [ "$MAX_BATCHES" -lt 1 ]; then
+            MAX_BATCHES=1
+          fi
+          echo "Verification queue: $queue_len stories; allowing up to $MAX_BATCHES batches."
           for batch_no in $(seq 1 $MAX_BATCHES); do
             echo "=== VERIFICATION PASS $batch_no/$MAX_BATCHES ==="
             python youtube_agent.py --part verification --rerun-from web_fact_verification_engine
