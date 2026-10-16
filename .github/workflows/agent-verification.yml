@@ -200,7 +200,7 @@ jobs:
           PEXELS_SECRET_CONFIGURED: ${{ secrets.PEXELS_API_KEY != '' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ENABLE_VEO: "true"
-          VEO_MAX_SHOTS: "8"
+          VEO_MAX_SHOTS: "3"
           ENABLE_AI_QC: "true"
           MAX_VISUAL_RETRIES: "2"
           ALLOW_DEMO_PRODUCTION: "false"
