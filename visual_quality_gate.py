@@ -14,7 +14,8 @@ ROOT = Path(__file__).resolve().parent
 VISUALS = ROOT / "visuals" / "production"
 PLAN = ROOT / "visuals" / "enriched_shot_plan.json"
 REPORT = VISUALS / "visual_quality_report.json"
-THRESHOLD = int(os.environ.get("VISUAL_NEAR_DUP_THRESHOLD", "20"))
+# 20/256 bits was too strict for unrelated stock footage; reject only very close matches by default.
+THRESHOLD = int(os.environ.get("VISUAL_NEAR_DUP_THRESHOLD", "10"))
 
 
 def frame_hash(path: Path) -> bytes:
@@ -23,7 +24,7 @@ def frame_hash(path: Path) -> bytes:
         subprocess.run(
             [
                 "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
-                "-ss", "0.7", "-i", str(path), "-frames:v", "1",
+                "-ss", "1.5", "-i", str(path), "-frames:v", "1",
                 "-vf", "scale=257:256",
                 str(frame),
             ],
