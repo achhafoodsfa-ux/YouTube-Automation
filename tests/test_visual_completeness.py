@@ -9,10 +9,15 @@ import fallback_visual_generator
 import production_pipeline
 import visual_quality_gate
 from fallback_visual_generator import shots_needing_fallback
-from visual_quality_gate import compare_shot_coverage
+from visual_quality_gate import compare_shot_coverage, duplicate_rate_acceptable
 
 
 class ShotCoverageTests(unittest.TestCase):
+    def test_visual_qc_allows_small_near_duplicate_rate_but_rejects_repetitive_output(self):
+        self.assertTrue(duplicate_rate_acceptable(112, 170))
+        self.assertFalse(duplicate_rate_acceptable(20, 100))
+        self.assertFalse(duplicate_rate_acceptable(1, 1))
+
     def test_quality_gate_detects_missing_shot_49(self):
         expected = list(range(1, 113))
         actual = [number for number in expected if number != 49]
