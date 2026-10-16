@@ -1,7 +1,7 @@
 name: Agent Verification Runner
 
 concurrency:
-  group: youtube-agent-main
+  group: youtube-agent-main-v2
   cancel-in-progress: true
 
 on:
