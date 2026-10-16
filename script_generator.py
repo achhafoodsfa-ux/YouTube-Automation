@@ -213,12 +213,21 @@ def call_ollama(prompt):
 def generate_valid_script(story_title, story_context):
     prompt = build_prompt(story_title, story_context)
     script_text = ""
+    previous_normalized_draft = None
+    repeated_draft = False
 
     for attempt in range(1, GENERATION_ATTEMPTS + 1):
         script_text = call_ollama(prompt).strip()
         if script_text.upper() == "INSUFFICIENT_EVIDENCE":
             print("ERROR: The verified evidence is insufficient for a full-length narration.")
             break
+
+        normalized_draft = " ".join(script_text.casefold().split())
+        if normalized_draft and normalized_draft == previous_normalized_draft:
+            repeated_draft = True
+            print("ERROR: The local model repeated the same draft; stopping retries instead of duplicating narration.")
+            break
+        previous_normalized_draft = normalized_draft
 
         words = count_words(script_text)
         print(f"Ollama script generation attempt {attempt}/{GENERATION_ATTEMPTS}: {words} words")
@@ -233,9 +242,8 @@ def generate_valid_script(story_title, story_context):
             )
 
     # CPU/local models can produce a short answer even after several retries.
-    # Use the already-configured Gemini client as a production fallback rather
-    # than padding a narration with invented or generic material.
-    if script_text and script_text.upper() != "INSUFFICIENT_EVIDENCE":
+    # Use continuation only when retries made progress; never duplicate a repeated draft.
+    if script_text and script_text.upper() != "INSUFFICIENT_EVIDENCE" and not repeated_draft:
         extended = append_valid_continuation(call_ollama, story_title, story_context, script_text)
         if validate_script_length(extended):
             print(f"Ollama continuation extension succeeded: {count_words(extended)} words")
