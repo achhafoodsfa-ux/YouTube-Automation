@@ -11,11 +11,26 @@ from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent
+CONFIG = ROOT / "agent" / "system_config.json"
 VISUALS = ROOT / "visuals" / "production"
 PLAN = ROOT / "visuals" / "enriched_shot_plan.json"
 REPORT = VISUALS / "visual_quality_report.json"
-# 20/256 bits was too strict for unrelated stock footage; reject only very close matches by default.
-THRESHOLD = int(os.environ.get("VISUAL_NEAR_DUP_THRESHOLD", "10"))
+
+
+def _load_visual_qc_defaults() -> tuple[int, float]:
+    try:
+        data = json.loads(CONFIG.read_text(encoding="utf-8"))
+        policy = data.get("visual_policy", {})
+        threshold = int(policy.get("near_duplicate_dhash_threshold", 10))
+        max_rate = float(policy.get("near_duplicate_max_rate", 0.05))
+        return threshold, max_rate
+    except Exception:
+        return 10, 0.05
+
+
+_DEFAULT_THRESHOLD, _DEFAULT_MAX_RATE = _load_visual_qc_defaults()
+# Read default from agent/system_config.json; env var still overrides for tuning.
+THRESHOLD = int(os.environ.get("VISUAL_NEAR_DUP_THRESHOLD", str(_DEFAULT_THRESHOLD)))
 
 
 def frame_hash(path: Path) -> bytes:
@@ -57,7 +72,7 @@ def duration(path: Path) -> float:
     return float(out)
 
 
-def duplicate_rate_acceptable(clip_count: int, duplicate_count: int, max_rate: float = 0.05) -> bool:
+def duplicate_rate_acceptable(clip_count: int, duplicate_count: int, max_rate: float = _DEFAULT_MAX_RATE) -> bool:
     """Allow a small number of naturally similar stock clips; block only pervasive repetition."""
     possible_pairs = clip_count * (clip_count - 1) // 2
     if possible_pairs <= 0:

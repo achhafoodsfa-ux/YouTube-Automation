@@ -35,7 +35,20 @@
     ],
     "language": "English",
     "style": "Faceless Documentary / Explainer",
-    "format": "Long-form YouTube"
+    "format": "Long-form YouTube",
+    "editorial_mission": "New developments in artificial intelligence — what is new, what does it do, and what can people actually use it for?",
+    "editorial_pillars": [
+      "What is new",
+      "What does it do",
+      "What can people actually use it for"
+    ],
+    "target_platforms": [
+      "youtube_long",
+      "youtube_shorts",
+      "instagram_reels",
+      "tiktok",
+      "facebook_reels"
+    ]
   },
   "channel_guardrails": {
     "niche_locked": true,
@@ -157,7 +170,8 @@
     "repeated_clip_within_video": false,
     "primary_source_required": true,
     "generic_procedural_fallback": "DISABLED_FOR_PRODUCTION",
-    "near_duplicate_dhash_threshold": 20,
+    "near_duplicate_dhash_threshold": 10,
+    "near_duplicate_max_rate": 0.05,
     "max_visual_retry_passes": 2,
     "pexels_attribution_required": true
   },
@@ -177,7 +191,7 @@
     "video_generation": {
       "provider": "Google Veo 3.1 Fast via Gemini API",
       "enabled_by_environment": "ENABLE_VEO=true",
-      "max_shots_per_video": 8,
+      "max_shots_per_video": 3,
       "resolution": "720p",
       "target_duration_seconds": [
         4,
@@ -225,5 +239,59 @@
     "reject_near_duplicates": true,
     "reject_same_core_event": true,
     "selected_topic_reservation": true
+  },
+  "short_form": {
+    "enabled": true,
+    "status": "ACTIVE",
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "fps": 30,
+    "target_duration_seconds": {
+      "minimum": 35,
+      "maximum": 55,
+      "hard_maximum": 60
+    },
+    "target_words": {
+      "minimum": 100,
+      "maximum": 165
+    },
+    "shot_duration_seconds": {
+      "preferred_minimum": 1.5,
+      "preferred_maximum": 3.0
+    },
+    "platforms": [
+      "youtube_shorts",
+      "instagram_reels",
+      "tiktok",
+      "facebook_reels"
+    ],
+    "require_verified_story": true,
+    "loudness_lufs": -14.0
+  },
+  "publishing": {
+    "dry_run_default": true,
+    "privacy_default": "private",
+    "require_qc_pass": true,
+    "require_verified_story": true,
+    "ledger_path": "logs/publish_ledger.json",
+    "platforms": [
+      "youtube_long",
+      "youtube_shorts",
+      "instagram_reels",
+      "tiktok",
+      "facebook_reels"
+    ]
+  },
+  "automation": {
+    "daily_cron_utc": "0 9 * * *",
+    "workflow": ".github/workflows/daily-studio.yml",
+    "lockfile": "logs/studio.lock",
+    "run_log": "logs/daily_studio_runs.jsonl",
+    "auto_publish_live": false
+  },
+  "analytics": {
+    "enabled": true,
+    "database": "analytics/studio_metrics.db",
+    "override_verification_gates": false
   }
 }

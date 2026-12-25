@@ -1,6 +1,5 @@
 import os
 import json
-import os
 import re
 import requests
 import xml.etree.ElementTree as ET
@@ -72,17 +71,19 @@ TARGET_COUNTRY = channel[
 
 def build_search_topics(sub_niches):
     templates = [
-        "{niche}",
-        "latest {niche}",
-        "new {niche} companies startups",
-        "{niche} funding business revenue",
+        "new {niche} release announcement",
+        "{niche} what it does how it works",
+        "how to use {niche} practical guide",
+        "{niche} tools features update",
+        "{niche} real world use cases",
         "{niche} launches products breakthroughs",
-        "{niche} market adoption trends",
     ]
     queries = []
     seen = set()
     for niche in sub_niches:
         niche = re.sub(r'\s+', ' ', str(niche or '').strip())
+        if not niche:
+            continue
         for template in templates:
             q = template.format(niche=niche)
             key = q.lower()
@@ -90,10 +91,10 @@ def build_search_topics(sub_niches):
                 seen.add(key)
                 queries.append(q)
     for q in [
-        "AI technology business United States",
-        "AI industry trends United States",
-        "AI startup funding United States",
-        "future technology business trends",
+        "new AI tools released what they do",
+        "how people use new AI agents",
+        "AI software update features release",
+        "practical AI automation workflow guide",
     ]:
         if q.lower() not in seen:
             seen.add(q.lower())

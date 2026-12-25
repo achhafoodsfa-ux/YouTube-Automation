@@ -1,0 +1,109 @@
+name: Daily AI Media Studio
+
+concurrency:
+  group: ai-media-studio-daily
+  cancel-in-progress: false
+
+on:
+  schedule:
+    # Daily run at 09:00 UTC (14:00 PKT). Keeps publishing strictly draft/dry-run.
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+    inputs:
+      run_short_form:
+        description: "Run short-form script + multi-platform metadata packaging"
+        required: false
+        default: "true"
+      publish_dry_run:
+        description: "Run publish dispatcher in safe dry-run mode"
+        required: false
+        default: "true"
+
+permissions:
+  contents: read
+
+jobs:
+  daily-studio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Validate config and run full regression suite
+        run: |
+          python agent/config_loader.py
+          python -m unittest discover -s tests -v
+
+      - name: Restore research and logs cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            research
+            logs
+            analytics
+          key: studio-state-${{ github.ref_name }}-${{ github.run_id }}
+          restore-keys: |
+            studio-state-${{ github.ref_name }}-
+
+      - name: Run short-form packager when verified story exists
+        if: ${{ github.event_name == 'schedule' || github.event.inputs.run_short_form == 'true' }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ALLOW_DEMO_SHORT: "false"
+        run: |
+          set +e
+          python short_pipeline.py
+          code=$?
+          if [ "$code" -eq 2 ]; then
+            echo "Safe stop: no VERIFIED story ready for short-form packaging."
+            exit 0
+          fi
+          exit "$code"
+
+      - name: Dry-run multi-platform publish dispatcher
+        if: ${{ (github.event_name == 'schedule' || github.event.inputs.publish_dry_run == 'true') && hashFiles('output/shorts/publish_package.json') != '' }}
+        run: |
+          set +e
+          python publish_dispatcher.py --package output/shorts/publish_package.json --platforms youtube_shorts instagram_reels tiktok facebook_reels
+          code=$?
+          if [ "$code" -eq 2 ]; then
+            echo "Safe stop: package blocked by verification/QC gate."
+            exit 0
+          fi
+          exit "$code"
+
+      - name: Save research and logs cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            research
+            logs
+            analytics
+          key: studio-state-${{ github.ref_name }}-${{ github.run_id }}
+
+      - name: Upload daily studio diagnostics
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-studio-diagnostics
+          path: |
+            output/shorts/short_script.txt
+            output/shorts/short_script_meta.json
+            output/shorts/publish_package.json
+            logs/publish_ledger.json
+            logs/daily_studio_runs.jsonl
+          if-no-files-found: warn
+          retention-days: 7
